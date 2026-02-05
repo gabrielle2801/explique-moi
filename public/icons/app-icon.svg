@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <!-- Rounded Star Shape (Matches previously defined style, clean vector) -->
+  <path d="M256 48.5L323.5 166.2L456.4 184.3C468.6 186 473.5 201.2 464.6 209.6L368.5 301.1L391.7 430.7C393.9 442.9 380.9 452.2 370 446.3L256 385.1L142 446.3C131.1 452.2 118.1 442.9 120.3 430.7L143.5 301.1L47.4 209.6C38.5 201.2 43.4 186 55.6 184.3L188.5 166.2L256 48.5Z" fill="#FDD835" stroke="#FBC02D" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/>
+  
+  <!-- Content -->
+  <!-- Using standard font shapes for ? and ! to ensure clean vector scaling -->
+  <!-- Color: Dark Purple/Brown #4A148C to match the Overlay Script -->
+  <text x="50%" y="70%" font-family="Arial, Helvetica, sans-serif" font-size="200" font-weight="bold" fill="#F0F4F8" text-anchor="middle" dominant-baseline="middle">?!</text>
+</svg>

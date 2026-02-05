@@ -1,0 +1,80 @@
+[
+    {
+        "id": "ciel_bleu",
+        "keywords": [
+            "ciel",
+            "bleu"
+        ],
+        "answers": {
+            "5": {
+                "text": "Imagine que le soleil nous envoie plein de lumières de toutes les couleurs (comme un arc-en-ciel). Mais la lumière bleue est un peu coquine : elle rebondit partout dans l'air ! C'est pour ça qu'on la voit partout quand on regarde en l'air.",
+                "activity": "Dessine un beau ciel bleu avec un grand soleil jaune et des nuages blancs !"
+            },
+            "6": {
+                "text": "La lumière du soleil cache toutes les couleurs de l'arc-en-ciel. Quand elle traverse l'atmosphère (l'air autour de la Terre), la couleur bleue se diffuse beaucoup plus que les autres. C'est comme si le ciel peignait tout en bleu !",
+                "activity": "Essaie de mélanger de la peinture bleue et blanche pour faire différentes nuances de ciel."
+            },
+            "7": {
+                "text": "C'est à cause de l'atmosphère ! La lumière blanche du soleil est composée de toutes les couleurs. Quand elle rencontre les gaz de l'air, la couleur bleue est éparpillée dans tous les sens. C'est ce qu'on appelle la 'diffusion'.",
+                "activity": "Regarde le ciel au coucher du soleil. Quelles couleurs vois-tu quand le bleu s'en va ?"
+            },
+            "8": {
+                "text": "La lumière voyage en ondes. La lumière bleue a des ondes courtes qui percutent plus facilement les molécules d'air (oxygène et azote). Résultat : elle s'éparpille partout ! Le soir, la lumière traverse plus d'air, donc le bleu disparait et laisse place au rouge.",
+                "activity": "Fais une recherche sur 'le spectre de la lumière' pour voir toutes les couleurs cachées."
+            }
+        }
+    },
+    {
+        "id": "chats_ronronnent",
+        "keywords": [
+            "chat",
+            "ronronne",
+            "ronronnent",
+            "bruit"
+        ],
+        "answers": {
+            "5": {
+                "text": "Les chats ronronnent souvent quand ils sont heureux et qu'ils veulent des câlins. C'est leur façon de dire 'Je t'aime' ou 'Je me sens bien'. C'est comme un petit moteur de bonheur dans leur ventre !",
+                "activity": "Si tu as un chat (ou une peluche), fais-lui un gros câlin et imagine qu'il ronronne."
+            },
+            "6": {
+                "text": "Le ronronnement du chat, c'est mystérieux ! Ils le font souvent quand ils sont contents, mais aussi pour se calmer s'ils ont peur. C'est une vibration qui les aide à se sentir mieux.",
+                "activity": "Essaie de faire 'Rrrrrrr' au fond de ta gorge comme un chat. C'est rigolo non ?"
+            },
+            "7": {
+                "text": "Les chats ronronnent grâce à leurs muscles de la gorge qui vibrent très vite. Ils le font pour communiquer avec leur maman quand ils sont bébés, et avec nous quand ils sont grands. Ça les apaise.",
+                "activity": "Observe un chat : est-ce qu'il ronronne seulement quand on le caresse ?"
+            },
+            "8": {
+                "text": "Le ronronnement est produit par la vibration rapide des cordes vocales. C'est un outil de communication puissant. Le plus étonnant, c'est que la fréquence de cette vibration (ce petit bruit grave) aide même leurs os à rester solides !",
+                "activity": "Sais-tu que les gros félins comme les lions ne ronronnent pas ? Cherche pourquoi !"
+            }
+        }
+    },
+    {
+        "id": "pluie",
+        "keywords": [
+            "pluie",
+            "pleut",
+            "eau"
+        ],
+        "answers": {
+            "5": {
+                "text": "La pluie, c'est l'eau des nuages qui retombe. Quand les nuages sont trop remplis de petites gouttes d'eau, ils deviennent tout gris et lourds. Hop, ils laissent tout tomber par terre !",
+                "activity": "Mets tes bottes et saute (doucement) dans une flaque s'il pleut !"
+            },
+            "6": {
+                "text": "Le soleil chauffe l'eau de la mer et des rivières, qui monte dans le ciel (c'est la vapeur). Là-haut, il fait froid, alors la vapeur redevient des petites gouttes qui forment les nuages. Quand elles sont trop grosses, ça fait la pluie !",
+                "activity": "Dessine le cycle de l'eau : la mer, le soleil, le nuage et la pluie."
+            },
+            "7": {
+                "text": "C'est le cycle de l'eau ! L'évaporation fait monter l'eau, la condensation crée les nuages, et les précipitations la font redescendre. C'est la même eau qui tourne en rond sur la Terre depuis toujours.",
+                "activity": "Place un bol dehors quand il pleut pour mesurer combien d'eau est tombée."
+            },
+            "8": {
+                "text": "La pluie est essentielle à la vie. Sans ce cycle perpétuel d'évaporation et de condensation, il n'y aurait pas d'eau douce pour boire ou faire pousser les plantes. Parfois, elle tombe sous forme de neige ou de grêle s'il fait très froid.",
+                "activity": "Cherche ce qu'est un 'pluviomètre' et comment ça marche."
+            }
+        }
+    }
+]
