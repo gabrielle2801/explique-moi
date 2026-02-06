@@ -7,7 +7,7 @@ import styles from './page.module.css';
 import { Age } from '../data/questions';
 import { useVoiceInput } from '../hooks/useVoiceInput';
 import { canAskQuestionToday, logLimitReached } from '../lib/dailyLimit';
-import { track } from '../lib/analytics';
+import { track, trackQuestionSubmitted, trackLimitReached, trackPremiumClick } from '../lib/analytics';
 import { useRef } from 'react';
 import Image from 'next/image';
 
@@ -29,10 +29,8 @@ export default function Home() {
             setLimitReached(true);
             logLimitReached();
 
-            if (!hasTrackedLimit.current) {
-                track('question_limit_reached');
-                hasTrackedLimit.current = true;
-            }
+            // Guarded at the session level in trackLimitReached
+            trackLimitReached();
         }
     }, []);
 
@@ -67,6 +65,8 @@ export default function Home() {
         // Slight artificial delay
         await new Promise(resolve => setTimeout(resolve, 500));
 
+        trackQuestionSubmitted();
+
         // Navigate to result page (LIMIT IS NOT MARKED HERE anymore)
         const params = new URLSearchParams();
         params.set('age', age.toString());
@@ -85,7 +85,7 @@ export default function Home() {
                 <Link
                     href="/premium"
                     className={styles.premiumLink}
-                    onClick={() => track('premium_cta_click', { source: 'header' })}
+                    onClick={() => trackPremiumClick({ source: 'header' })}
                 >
                     Passer Premium 👑
                 </Link>
@@ -156,7 +156,7 @@ export default function Home() {
                                 href="/premium"
                                 className="btn btn-primary"
                                 onClick={() => {
-                                    track('premium_cta_click', { source: 'limit' });
+                                    trackPremiumClick({ source: 'limit_ui' });
                                 }}
                             >
                                 Découvrir Premium
