@@ -19,7 +19,7 @@ import { findBestMatch, getAnswer, suggestQuestions } from '../../lib/questions'
 import { Age, QuestionItem } from '../../data/questions';
 import { useSpeech } from '../../hooks/useSpeech';
 import { canAskQuestionToday, markQuestionAskedToday, logLimitReached } from '../../lib/dailyLimit';
-import { track } from '../../lib/analytics';
+import { track, trackLimitReached, trackPremiumClick } from '../../lib/analytics';
 
 const formatQuestion = (text: string) => {
     if (!text) return '';
@@ -79,7 +79,7 @@ function ResultContent() {
                 // Limit reached AND different question
                 console.log('[Result] Limit reached for new question, redirecting home.');
                 logLimitReached();
-                track('question_limit_reached');
+                trackLimitReached();
                 router.push('/');
                 return;
             }
@@ -156,7 +156,7 @@ function ResultContent() {
                 <Link
                     href="/premium"
                     className={styles.premiumLink}
-                    onClick={() => track('premium_cta_click', { source: 'header' })}
+                    onClick={() => trackPremiumClick({ source: 'header' })}
                 >
                     Passer Premium 👑
                 </Link>
