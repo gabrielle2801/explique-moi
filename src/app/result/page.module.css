@@ -73,6 +73,15 @@
   animation: fadeIn 350ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+.directAnswerContainer {
+  max-width: 1000px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -98,6 +107,23 @@
   width: 100%;
 }
 
+.resultIllustrationWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  width: 100%;
+}
+
+.resultIllustration {
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.resultIllustration:hover {
+  transform: scale(1.05);
+}
+
 .categoryPill {
   background: #E6F4EA;
   color: #1E7F5C;
@@ -118,7 +144,8 @@
   color: #0F172A;
   font-weight: 800;
   max-width: 800px;
-  margin: 0;
+  margin: 0 auto;
+  text-align: center;
 }
 
 .questionPrefix {
@@ -126,14 +153,17 @@
   font-weight: 700;
   font-size: 1.1rem;
   display: block;
-  margin-bottom: 4px;
+  margin-bottom: 8px;
+  text-align: center;
 }
 
 .questionValue {
-  display: inline;
-  font-size: 1.8rem;
+  display: block;
+  font-size: 2.2rem;
   font-weight: 900;
-  color: #0F172A;
+  color: var(--primary-color);
+  text-align: center;
+  margin-top: 0.25rem;
 }
 
 .quotaIndicator {
@@ -325,9 +355,10 @@
 /* Audio button block */
 .audioBlock {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+  justify-content: center;
+  align-items: center;
   margin-top: 0.5rem;
+  width: 100%;
 }
 
 .listenBtn {
@@ -807,13 +838,276 @@
   animation: bounceIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) both;
 }
 
-@keyframes bounceIn {
-  from {
-    opacity: 0;
-    transform: scale(0.8) translateY(4px);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1) translateY(0);
-  }
+/* ==========================================================================
+   Mission Completion Card Styles
+   ========================================================================== */
+
+.missionCompletionCard {
+  background: #FFFDF5;
+  border: 2px solid var(--premium-gold);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-top: 1.5rem;
+  animation: fadeIn 350ms ease-out both;
+  position: relative;
+  overflow: hidden;
+}
+
+.missionCompletionCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(90deg, var(--premium-gold), #F59E0B);
+}
+
+.missionCompletionTitle {
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: #B45309;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.missionCompletionText {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #78350F;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.missionCompletionParentSection {
+  background: rgba(212, 175, 55, 0.08);
+  border: 1px dashed rgba(212, 175, 55, 0.3);
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.missionCompletionParentText {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #92400E;
+  margin: 0;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.missionCompletionActions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 0.5rem;
+  width: 100%;
+}
+
+.missionCompletionBackBtn {
+  width: 100%;
+  max-width: 360px;
+  background: linear-gradient(135deg, var(--accent-color) 0%, #D97706 100%);
+  color: #FFFFFF;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 14px 24px;
+  font-weight: 800;
+  font-size: 1.05rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.25);
+  transition: var(--transition-fast);
+}
+
+.missionCompletionBackBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(245, 158, 11, 0.4);
+  background: linear-gradient(135deg, var(--accent-hover) 0%, #B45309 100%);
+}
+
+.missionCompletionPremiumLink {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-decoration: underline;
+  transition: var(--transition-fast);
+}
+
+.missionCompletionPremiumLink:hover {
+  color: #B45309;
+}
+
+/* ==========================================================================
+   Limit Card Styles (Phase 19B-4d)
+   ========================================================================== */
+
+.limitCard {
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  padding: 2.5rem;
+  box-shadow: var(--shadow-md);
+  width: 100%;
+  max-width: 680px;
+  margin: 2rem auto;
+  animation: fadeIn 350ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  position: relative;
+  overflow: hidden;
+}
+
+.limitCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(90deg, var(--premium-gold), #F59E0B);
+}
+
+.limitTitle {
+  font-size: 1.6rem;
+  color: #B45309;
+  font-weight: 900;
+  margin-top: 0;
+  margin-bottom: 1.2rem;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.limitText {
+  color: #78350F;
+  font-size: 1.15rem;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.limitActivityBox {
+  background: #FFFDF5;
+  border: 2px dashed rgba(245, 158, 11, 0.3);
+  padding: 16px 20px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 2rem;
+}
+
+.limitActivityText {
+  margin: 0;
+  color: #92400E;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.limitParentBox {
+  background: linear-gradient(135deg, #FFFDF5 0%, #FFFBEB 100%);
+  border: 2px solid var(--premium-gold);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(212, 175, 55, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.limitParentTitle {
+  font-weight: 900;
+  color: #B7791F;
+  font-size: 1.25rem;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.limitParentIntro {
+  font-size: 0.95rem;
+  color: #7c5a16;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.limitParentFeatures {
+  list-style: none;
+  padding: 0;
+  margin: 4px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.limitParentFeatures li {
+  font-size: 0.9rem;
+  color: #92400E;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.limitParentFeatures li::before {
+  content: "✨";
+  font-size: 0.8rem;
+}
+
+.limitParentActions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 0.8rem;
+  width: 100%;
+}
+
+.limitPremiumBtn {
+  width: 100%;
+  max-width: 360px;
+  background: linear-gradient(135deg, var(--premium-gold) 0%, #B7791F 100%);
+  color: #FFFFFF !important;
+  text-align: center;
+  font-weight: 800;
+  font-size: 1.05rem;
+  padding: 14px 24px;
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.25);
+  transition: var(--transition-fast);
+  text-decoration: none;
+  display: block;
+}
+
+.limitPremiumBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(212, 175, 55, 0.4);
+  background: linear-gradient(135deg, #E5BA42 0%, #C78D2B 100%);
+}
+
+.limitBackBtn {
+  background: none;
+  border: none;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: 700;
+  transition: var(--transition-fast);
+}
+
+.limitBackBtn:hover {
+  color: #B45309;
 }

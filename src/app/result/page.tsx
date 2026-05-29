@@ -12,31 +12,31 @@ import styles from "./page.module.css";
 function getCategoryMeta(category: string) {
   switch (category) {
     case "nature_meteo":
-      return { label: "Nature", emoji: "🌿" };
+      return { label: "Nature", emoji: "🌿", image: "/illustrations/Image 1.png" };
     case "animaux":
-      return { label: "Animaux", emoji: "🐾" };
+      return { label: "Animaux", emoji: "🐾", image: "/illustrations/Image 2.png" };
     case "espace":
-      return { label: "Espace", emoji: "🌌" };
+      return { label: "Espace", emoji: "🌌", image: "/illustrations/Image 3.png" };
     case "corps_humain":
-      return { label: "Corps humain", emoji: "🧠" };
+      return { label: "Corps humain", emoji: "🧠", image: "/illustrations/Image 4.png" };
     case "sciences":
-      return { label: "Sciences", emoji: "🔬" };
+      return { label: "Sciences", emoji: "🔬", image: "/illustrations/Image 5.png" };
     case "technologies":
-      return { label: "Technologie", emoji: "🤖" };
+      return { label: "Technologie", emoji: "🤖", image: "/illustrations/Image 6.png" };
     case "plantes":
-      return { label: "Plantes", emoji: "🌱" };
+      return { label: "Plantes", emoji: "🌱", image: "/illustrations/Image 7.png" };
     case "transports":
-      return { label: "Transports", emoji: "🚗" };
+      return { label: "Transports", emoji: "🚗", image: "/illustrations/Image 8.png" };
     case "emotions_societe":
-      return { label: "Émotions", emoji: "💛" };
+      return { label: "Émotions", emoji: "💛", image: "/illustrations/Image 9.png" };
     case "histoire":
-      return { label: "Histoire", emoji: "🏰" };
+      return { label: "Histoire", emoji: "🏰", image: "/illustrations/Image 11.png" };
     case "geographie_cultures":
-      return { label: "Géographie", emoji: "🌍" };
+      return { label: "Géographie", emoji: "🌍", image: "/illustrations/Image 12.png" };
     case "objets_quotidien":
-      return { label: "Objets", emoji: "🧩" };
+      return { label: "Objets", emoji: "🧩", image: "/illustrations/Image 10.png" };
     default:
-      return { label: category, emoji: "✨" };
+      return { label: category, emoji: "✨", image: "/illustrations/Image 1.png" };
   }
 }
 
@@ -161,6 +161,9 @@ function ResultContent() {
 
   const qParam = searchParams.get("q") || "";
   const ageParam = searchParams.get("age") || "";
+  const missionParam = searchParams.get("mission") || "";
+  const missionThemeParam = searchParams.get("missionTheme") || "";
+  const missionStepParam = searchParams.get("missionStep") || "";
 
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -250,6 +253,47 @@ function ResultContent() {
     ? `${match.question}. ${answerText}. Petite activité : ${activityTitle}. ${activityText}`
     : "";
 
+  if (!loading && !error && isLimited && !match) {
+    return (
+      <div className={styles.resultCardWrapper}>
+        <div className={styles.limitCard}>
+          <h2 className={styles.limitTitle}>La découverte gratuite d’aujourd’hui est terminée ☀️</h2>
+          <div className={styles.limitCardBody}>
+            <p className={styles.limitText}>
+              Tu pourras revenir demain pour poser une nouvelle question.
+            </p>
+            <div className={styles.limitActivityBox}>
+              <span style={{ fontSize: '1.4rem' }}>🧩</span>
+              <p className={styles.limitActivityText}>
+                En attendant, tu peux refaire une activité déjà proposée avec un adulte. 🧩
+              </p>
+            </div>
+            
+            <div className={styles.limitParentBox}>
+              <h4 className={styles.limitParentTitle}>👑 Version Premium</h4>
+              <p className={styles.limitParentIntro}>
+                Avec Premium, les familles peuvent continuer à explorer sans limite.
+              </p>
+              <ul className={styles.limitParentFeatures}>
+                <li>Questions illimitées</li>
+                <li>Missions thématiques</li>
+                <li>Activités simples</li>
+              </ul>
+              <div className={styles.limitParentActions}>
+                <Link href="/premium" className={styles.limitPremiumBtn}>
+                  Découvrir Premium
+                </Link>
+                <button onClick={() => router.push("/")} className={styles.limitBackBtn}>
+                  Retour à l’accueil
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className={styles.resultCardWrapper}>
       {loading && <p className={styles.messageText}>Je cherche...</p>}
@@ -314,6 +358,16 @@ function ResultContent() {
           
           {/* Header Area */}
           <div className={styles.resultHeader}>
+            <div className={styles.resultIllustrationWrapper}>
+              <Image
+                src={getCategoryMeta(match.category).image}
+                alt={getCategoryMeta(match.category).label}
+                width={120}
+                height={120}
+                className={styles.resultIllustration}
+                priority
+              />
+            </div>
             <div className={styles.categoryPill}>
               {getCategoryMeta(match.category).emoji} {getCategoryMeta(match.category).label}
             </div>
@@ -323,7 +377,7 @@ function ResultContent() {
             </div>
             {isLimited && (
               <div className={styles.quotaIndicator}>
-                <span>💡</span> C’est ta dernière découverte gratuite du jour ! Voici ton explication offerte avec plaisir. Pour continuer à explorer sans limite en famille, vous pouvez découvrir notre Version Premium.
+                <span>💡</span> C’est la dernière découverte gratuite du jour ☀️ Voici l’explication offerte avec plaisir. Pour continuer à explorer sans limite en famille, les parents peuvent découvrir Premium.
               </div>
             )}
           </div>
@@ -342,6 +396,9 @@ function ResultContent() {
                   {a} ans
                 </button>
               ))}
+            </div>
+            <div style={{ marginTop: '12px', width: '100%', display: 'flex', justifyContent: 'center' }}>
+              <SpeakButton text={speakText} />
             </div>
           </div>
 
@@ -364,9 +421,6 @@ function ResultContent() {
                 )}
 
                 <p className={styles.answerText}>{answerText}</p>
-
-                {/* Speak TTS component */}
-                <SpeakButton text={speakText} />
               </div>
 
               {/* Activity Card */}
@@ -379,6 +433,32 @@ function ResultContent() {
                   
                   {activityTitle && <h4 className={styles.activityItemTitle}>{activityTitle}</h4>}
                   {activityText && <p className={styles.activityText}>{activityText}</p>}
+                </div>
+              )}
+
+              {/* Mission Step Completion Card */}
+              {missionParam === "moment" && (
+                <div className={styles.missionCompletionCard}>
+                  <h3 className={styles.missionCompletionTitle}>Bravo, tu as terminé l’étape du jour ☀️</h3>
+                  <p className={styles.missionCompletionText}>
+                    Tu pourras revenir demain pour continuer la mission.
+                  </p>
+                  
+                  <div className={styles.missionCompletionParentSection}>
+                    <span style={{ fontSize: '1.1rem' }}>👑</span>
+                    <p className={styles.missionCompletionParentText}>
+                      Avec Premium, les familles peuvent continuer les explorations sans attendre.
+                    </p>
+                  </div>
+
+                  <div className={styles.missionCompletionActions}>
+                    <button onClick={() => router.push("/")} className={styles.missionCompletionBackBtn}>
+                      Retour à la mission du moment
+                    </button>
+                    <Link href="/premium" className={styles.missionCompletionPremiumLink}>
+                      Découvrir Premium
+                    </Link>
+                  </div>
                 </div>
               )}
             </div>

@@ -1,115 +1,69 @@
 "use client";
 
-import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { useMissionProgress } from "../hooks/useMissionProgress";
-
-import { QuestionItem } from "../data/questions/types";
+import Link from "next/link";
 import styles from "./MissionCard.module.css";
 
-export default function MissionCard() {
-    const router = useRouter();
-    const { missionState, isLoaded, isGenerating, startNewMission } = useMissionProgress();
-    const [currentQuestion, setCurrentQuestion] = useState<QuestionItem | null>(null);
+interface MissionCardProps {
+  age?: number;
+}
 
-    useEffect(() => {
-        if (missionState && missionState.step <= 5) {
-            const currentSlug = missionState.questionSlugs[missionState.step - 1];
-            if (currentSlug) {
-                fetch(`/api/question?id=${currentSlug}`)
-                    .then(res => res.json())
-                    .then(q => setQuestionData(q))
-                    .catch(() => setQuestionData(null));
-            }
-        }
-    }, [missionState]);
+export default function MissionCard({ age = 7 }: MissionCardProps) {
+  const router = useRouter();
 
-    const setQuestionData = (q: QuestionItem | null) => {
-        setCurrentQuestion(q);
-    };
+  const missionTheme = "Le ciel et l’espace";
+  const missionQuestions = [
+    "Pourquoi le ciel est bleu ?",
+    "Pourquoi la Lune change de forme tout le temps ?",
+    "Pourquoi le Soleil part se cacher le soir ?",
+    "Pourquoi la lune brille la nuit ?",
+    "Pourquoi la Lune ne tombe pas sur nous ?"
+  ];
 
-    if (!isLoaded) return null;
+  // Simple daily rotation logic
+  const dayStamp = Math.floor(Date.now() / 86400000);
+  const dayIndex = dayStamp % missionQuestions.length;
+  const currentQuestion = missionQuestions[dayIndex];
+  const currentStep = (dayIndex % 5) + 1;
 
-    if (!missionState) {
-        return (
-            <div className={styles.missionCard}>
-                <h3 className={styles.missionTitle}>
-                    🚀 Mission du moment
-                </h3>
-                <p className={styles.missionDesc}>
-                    Découvre 5 questions d&apos;affilée sur un thème surprenant.
-                </p>
-                <button
-                    onClick={() => startNewMission()}
-                    disabled={isGenerating}
-                    className={styles.missionActionBtn}
-                >
-                    {isGenerating ? "Création en cours..." : "Commencer l'aventure"}
-                </button>
-            </div>
-        );
-    }
+  const handleStartStep = () => {
+    const params = new URLSearchParams();
+    params.set("age", age.toString());
+    params.set("q", currentQuestion);
+    params.set("mission", "moment");
+    params.set("missionTheme", missionTheme);
+    params.set("missionStep", currentStep.toString());
 
-    const { step, questionSlugs } = missionState;
+    router.push(`/result?${params.toString()}`);
+  };
 
-    if (step > 5) {
-        return (
-            <div className={styles.missionCard}>
-                <h3 className={`${styles.missionTitle} ${styles.missionTitleGreen}`}>🎉 Mission accomplie !</h3>
-                <p className={styles.missionDesc}>Bravo, tu as terminé cette aventure avec succès.</p>
-                <button
-                    onClick={() => startNewMission(questionSlugs)}
-                    disabled={isGenerating}
-                    className={styles.missionActionBtn}
-                >
-                    {isGenerating ? "Création en cours..." : "Découvrir une nouvelle mission"}
-                </button>
-            </div>
-        );
-    }
+  return (
+    <div className={styles.missionCard}>
+      <div className={styles.missionAccent}></div>
+      
+      <h3 className={styles.missionTitle}>Mission du moment ✨</h3>
+      <p className={styles.missionThemeSubtitle}>
+        Aujourd’hui, on explore : <strong>{missionTheme}</strong>
+      </p>
 
-    const remaining = 5 - step + 1;
+      <div className={styles.stepContainer}>
+        <span className={styles.stepBadge}>Étape du jour</span>
+        <p className={styles.stepQuestion}>« {currentQuestion} »</p>
+      </div>
 
-    return (
-        <div className={styles.missionCard}>
-            {/* Yellow accent bar at top */}
-            <div className={styles.missionAccent}></div>
+      <div className={styles.missionInfoText}>
+        <p className={styles.infoLine}>💡 Gratuit : une nouvelle étape chaque jour.</p>
+        <p className={styles.infoLine}>👑 Premium : les familles peuvent continuer les explorations sans attendre.</p>
+      </div>
 
-            <div className={styles.missionHeader}>
-                <h3 className={styles.sectionTitle} style={{ margin: 0 }}>
-                    <span>🚀</span> Mission en cours
-                </h3>
-                <span className={styles.missionBadge}>
-                    {step} / 5
-                </span>
-            </div>
-
-            <div className={styles.progressBarContainer}>
-                <div
-                    className={styles.progressBarFill}
-                    style={{ width: `${(step / 5) * 100}%` }}
-                ></div>
-            </div>
-
-            <p className={styles.missionRemaining}>
-                {remaining > 1 ? `Encore ${remaining} questions pour terminer la mission !` : "Dernière question de la mission !"}
-            </p>
-
-            <p className={styles.missionCurrentQuestion}>
-                {currentQuestion ? currentQuestion.question : "Chargement de la question..."}
-            </p>
-
-            <button
-                onClick={() => {
-                    if (currentQuestion) {
-                        router.push(`/question/${currentQuestion.id}`);
-                    }
-                }}
-                disabled={!currentQuestion}
-                className={styles.missionContinueBtn}
-            >
-                Continuer la mission
-            </button>
-        </div>
-    );
+      <div className={styles.actionArea}>
+        <button onClick={handleStartStep} className={styles.missionActionBtn}>
+          Découvrir l’étape du jour
+        </button>
+        <Link href="/premium" className={styles.parentPremiumLink}>
+          Découvrir Premium
+        </Link>
+      </div>
+    </div>
+  );
 }

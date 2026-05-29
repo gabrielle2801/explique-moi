@@ -124,6 +124,10 @@ Dans les réglages de votre projet Vercel (ou autre hébergeur de production), v
 | `KV_REST_API_TOKEN` | **Serveur uniquement** | Token d'accès Vercel KV / Redis (pour le quota IP gratuit). |
 | `DAILY_SALT` | **Serveur uniquement** | Grain de sel pour l'anonymisation cryptographique des IP (optionnel). |
 
+> [!IMPORTANT]
+> En production, `KV_REST_API_URL`, `KV_REST_API_TOKEN` et `DAILY_SALT` sont **strictement obligatoires** pour appliquer de façon robuste la limite gratuite de 1 question/jour.
+> Le fallback mémoire (`memoryKV` / `memorySets`) est **réservé exclusivement au développement local** (pour tester avec `ENABLE_QUOTA_IN_DEV=true`) et n'est jamais exécuté en production afin d'éviter toute déviation du modèle économique.
+
 ---
 
 ## 9. Protocole de Tests finaux de Mise en Ligne
