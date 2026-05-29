@@ -5,14 +5,18 @@ import "./globals.css";
 import AnalyticsProvider from "./AnalyticsProvider";
 import Footer from "../components/Footer";
 
+import type { Viewport } from "next";
+
 const outfit = Outfit({ subsets: ["latin"] });
 
+export const viewport: Viewport = {
+  themeColor: "#4f46e5",
+};
 
 export const metadata = {
   title: "Explique-moi 🌟",
   description: "Réponses adaptées pour les enfants curieux",
-  manifest: "/manifest.webmanifest",
-  themeColor: "#4fc3f7",
+  manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
@@ -33,20 +37,20 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
   return (
     <html lang="fr">
-      <head>
+      <body className={outfit.className}>
         {sanitizedUrl ? (
           <Script
- 		id="goatcounter-script"
-  		strategy="afterInteractive"
-  		src="https://gc.zgo.at/count.js"
- 		data-goatcounter="https://explique-moi.goatcounter.com/count"
-	/>
+            id="goatcounter-script"
+            strategy="afterInteractive"
+            src="https://gc.zgo.at/count.js"
+            data-goatcounter={`${sanitizedUrl}/count`}
+          />
         ) : null}
-      </head>
-      <body className={outfit.className}>
+
         <AnalyticsProvider />
         <main className="container">{children}</main>
         <Footer />
+
       </body>
     </html>
   );

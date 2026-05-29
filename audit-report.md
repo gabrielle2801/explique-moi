@@ -1,0 +1,1032 @@
+# Audit chunks — Ultra Premium — QUALITY (pilotage)
+- Généré: 2026-03-04T07:44:43.375Z
+- Root: `C:/Users/Xavier/.gemini/antigravity/scratch/explique-moi/src/data/questions/chunks/emotions_societe`
+
+## Totaux
+- Fichiers: **10** (OK: **0**)
+- Erreurs: **490** | Warnings: **454**
+- Score moyen: **0** | Score min: **0**
+
+## src/data/questions/chunks/emotions_societe/emotions_societe_amities.ts
+- Score: **0.00** — **Needs work**
+- OK: **non**
+- Exports: emotionsSocieteAmities
+- Erreurs: **60**, Warnings: **43**
+
+### Findings
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=0, field=answers.5) - Item 0: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=0, field=answers.6) - Item 0: réponse niveau 6 trop courte (7 mots, min 8).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=0, field=answers.7) - Item 0: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=0, field=answers.8) - Item 0: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=0, field=answers.8) - Item 0: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=0, field=activity.prompt) - Item 0: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=1, field=answers.7) - Item 1: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=1, field=answers.8) - Item 1: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=1, field=answers.8) - Item 1: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=1, field=activity.prompt) - Item 1: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=2, field=answers.5) - Item 2: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=2, field=answers.8) - Item 2: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=2, field=answers.8) - Item 2: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=2, field=activity.prompt) - Item 2: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=3, field=answers.5) - Item 3: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=3, field=answers.7) - Item 3: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=3, field=answers.8) - Item 3: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=3, field=answers.8) - Item 3: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=3, field=activity.prompt) - Item 3: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=4, field=answers.5) - Item 4: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=4, field=answers.7) - Item 4: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=4, field=answers.8) - Item 4: réponse niveau 8 trop courte (6 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=4, field=answers.8) - Item 4: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=4, field=activity.prompt) - Item 4: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=5, field=answers.5) - Item 5: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=5, field=answers.7) - Item 5: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=5, field=answers.8) - Item 5: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=5, field=answers.8) - Item 5: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=5, field=activity.prompt) - Item 5: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=6, field=answers.5) - Item 6: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=6, field=answers.7) - Item 6: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=6, field=answers.8) - Item 6: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=6, field=answers.8) - Item 6: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=6, field=activity.prompt) - Item 6: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=7, field=answers.5) - Item 7: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=7, field=answers.7) - Item 7: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=7, field=answers.8) - Item 7: réponse niveau 8 trop courte (6 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=7, field=answers.8) - Item 7: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=7, field=activity.prompt) - Item 7: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=8, field=answers.5) - Item 8: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=8, field=answers.7) - Item 8: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=8, field=answers.8) - Item 8: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=8, field=activity.prompt) - Item 8: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=9, field=answers.5) - Item 9: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=9, field=answers.7) - Item 9: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=9, field=answers.8) - Item 9: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=9, field=answers.8) - Item 9: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=9, field=activity.prompt) - Item 9: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=10, field=answers.5) - Item 10: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=10, field=answers.7) - Item 10: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=10, field=answers.8) - Item 10: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=10, field=answers.8) - Item 10: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=10, field=activity.prompt) - Item 10: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=11, field=answers.5) - Item 11: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=11, field=answers.7) - Item 11: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=11, field=answers.8) - Item 11: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=11, field=activity.prompt) - Item 11: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=12, field=answers.5) - Item 12: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=12, field=answers.7) - Item 12: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=12, field=answers.8) - Item 12: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=12, field=answers.8) - Item 12: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=12, field=activity.prompt) - Item 12: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=13, field=answers.5) - Item 13: réponse niveau 5 trop courte (3 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=13, field=answers.7) - Item 13: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=13, field=answers.8) - Item 13: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=13, field=answers.8) - Item 13: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=13, field=activity.prompt) - Item 13: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=14, field=answers.5) - Item 14: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=14, field=answers.7) - Item 14: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=14, field=answers.8) - Item 14: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=14, field=activity.prompt) - Item 14: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=15, field=answers.5) - Item 15: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=15, field=answers.6) - Item 15: réponse niveau 6 trop courte (7 mots, min 8).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=15, field=answers.7) - Item 15: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=15, field=answers.8) - Item 15: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=15, field=answers.8) - Item 15: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=15, field=activity.prompt) - Item 15: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=16, field=answers.5) - Item 16: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=16, field=answers.7) - Item 16: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=16, field=answers.8) - Item 16: réponse niveau 8 trop courte (6 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=16, field=answers.8) - Item 16: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=16, field=activity.prompt) - Item 16: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=17, field=answers.5) - Item 17: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=17, field=answers.7) - Item 17: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=17, field=answers.8) - Item 17: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=17, field=activity.prompt) - Item 17: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=18, field=answers.5) - Item 18: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=18, field=answers.7) - Item 18: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=18, field=answers.8) - Item 18: réponse niveau 8 trop courte (6 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=18, field=answers.8) - Item 18: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=18, field=activity.prompt) - Item 18: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=19, field=answers.5) - Item 19: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=19, field=answers.7) - Item 19: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteAmities, idx=19, field=answers.8) - Item 19: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteAmities, idx=19, field=answers.8) - Item 19: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteAmities, idx=19, field=activity.prompt) - Item 19: intention non détectée dans activity.prompt.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteAmities) - Export "emotionsSocieteAmities": intention "DÉCOUVRIR" attendu 4, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteAmities) - Export "emotionsSocieteAmities": intention "OBSERVER & DÉCRIRE" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteAmities) - Export "emotionsSocieteAmities": intention "EXPLIQUER" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteAmities) - Export "emotionsSocieteAmities": intention "COMPARER & RESPECTER" attendu 4, reçu 0.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteAmities) - Export "emotionsSocieteAmities": activité "discussion" attendu 5, reçu 6.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteAmities) - Export "emotionsSocieteAmities": activité "dessin" attendu 5, reçu 4.
+- **WARN** `KEYWORD_OVERUSE` (export=emotionsSocieteAmities) - Export "emotionsSocieteAmities": keyword sur-utilisé "ami" (10 occurrences).
+
+## src/data/questions/chunks/emotions_societe/emotions_societe_colere.ts
+- Score: **0.00** — **Needs work**
+- OK: **non**
+- Exports: emotionsSocieteColere
+- Erreurs: **60**, Warnings: **45**
+
+### Findings
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=0, field=answers.5) - Item 0: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=0, field=answers.8) - Item 0: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=0, field=answers.8) - Item 0: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=0, field=activity.prompt) - Item 0: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=1, field=answers.5) - Item 1: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=1, field=answers.6) - Item 1: réponse niveau 6 trop courte (7 mots, min 8).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=1, field=answers.7) - Item 1: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=1, field=answers.8) - Item 1: réponse niveau 8 trop courte (6 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=1, field=activity.prompt) - Item 1: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=2, field=answers.5) - Item 2: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=2, field=answers.6) - Item 2: réponse niveau 6 trop courte (7 mots, min 8).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=2, field=answers.7) - Item 2: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=2, field=answers.8) - Item 2: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=2, field=answers.8) - Item 2: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=2, field=activity.prompt) - Item 2: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=3, field=answers.5) - Item 3: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=3, field=answers.7) - Item 3: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=3, field=answers.8) - Item 3: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=3, field=answers.8) - Item 3: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=3, field=activity.prompt) - Item 3: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=4, field=answers.5) - Item 4: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=4, field=answers.6) - Item 4: réponse niveau 6 trop courte (7 mots, min 8).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=4, field=answers.7) - Item 4: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=4, field=answers.8) - Item 4: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=4, field=answers.8) - Item 4: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=4, field=activity.prompt) - Item 4: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=5, field=answers.5) - Item 5: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=5, field=answers.6) - Item 5: réponse niveau 6 trop courte (7 mots, min 8).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=5, field=answers.7) - Item 5: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=5, field=answers.8) - Item 5: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=5, field=answers.8) - Item 5: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=5, field=activity.prompt) - Item 5: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=6, field=answers.5) - Item 6: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=6, field=answers.6) - Item 6: réponse niveau 6 trop courte (7 mots, min 8).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=6, field=answers.7) - Item 6: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=6, field=answers.8) - Item 6: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=6, field=answers.8) - Item 6: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=6, field=activity.prompt) - Item 6: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=7, field=answers.5) - Item 7: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=7, field=answers.7) - Item 7: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=7, field=answers.8) - Item 7: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=7, field=activity.prompt) - Item 7: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=8, field=answers.5) - Item 8: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=8, field=answers.7) - Item 8: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=8, field=answers.8) - Item 8: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=8, field=answers.8) - Item 8: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=8, field=activity.prompt) - Item 8: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=9, field=answers.5) - Item 9: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=9, field=answers.8) - Item 9: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=9, field=answers.8) - Item 9: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=9, field=activity.prompt) - Item 9: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=10, field=answers.5) - Item 10: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=10, field=answers.8) - Item 10: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=10, field=answers.8) - Item 10: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=10, field=activity.prompt) - Item 10: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=11, field=answers.5) - Item 11: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=11, field=answers.7) - Item 11: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=11, field=answers.8) - Item 11: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=11, field=answers.8) - Item 11: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=11, field=activity.prompt) - Item 11: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=12, field=answers.5) - Item 12: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=12, field=answers.7) - Item 12: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=12, field=answers.8) - Item 12: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=12, field=answers.8) - Item 12: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=12, field=activity.prompt) - Item 12: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=13, field=answers.5) - Item 13: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=13, field=answers.7) - Item 13: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=13, field=answers.8) - Item 13: réponse niveau 8 trop courte (6 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=13, field=answers.8) - Item 13: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=13, field=activity.prompt) - Item 13: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=14, field=answers.5) - Item 14: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=14, field=answers.6) - Item 14: réponse niveau 6 trop courte (7 mots, min 8).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=14, field=answers.8) - Item 14: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=14, field=answers.8) - Item 14: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=14, field=activity.prompt) - Item 14: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=15, field=answers.5) - Item 15: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=15, field=answers.7) - Item 15: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=15, field=answers.8) - Item 15: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=15, field=answers.8) - Item 15: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=15, field=activity.prompt) - Item 15: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=16, field=answers.5) - Item 16: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=16, field=answers.7) - Item 16: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=16, field=answers.8) - Item 16: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=16, field=activity.prompt) - Item 16: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=17, field=answers.5) - Item 17: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=17, field=answers.8) - Item 17: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=17, field=answers.8) - Item 17: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=17, field=activity.prompt) - Item 17: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=18, field=answers.5) - Item 18: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=18, field=answers.7) - Item 18: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=18, field=answers.8) - Item 18: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=18, field=answers.8) - Item 18: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=18, field=activity.prompt) - Item 18: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=19, field=answers.5) - Item 19: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteColere, idx=19, field=answers.8) - Item 19: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteColere, idx=19, field=answers.8) - Item 19: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteColere, idx=19, field=activity.prompt) - Item 19: intention non détectée dans activity.prompt.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteColere) - Export "emotionsSocieteColere": intention "DÉCOUVRIR" attendu 4, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteColere) - Export "emotionsSocieteColere": intention "OBSERVER & DÉCRIRE" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteColere) - Export "emotionsSocieteColere": intention "EXPLIQUER" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteColere) - Export "emotionsSocieteColere": intention "COMPARER & RESPECTER" attendu 4, reçu 0.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteColere) - Export "emotionsSocieteColere": activité "observation" attendu 5, reçu 3.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteColere) - Export "emotionsSocieteColere": activité "mini-defi" attendu 5, reçu 8.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteColere) - Export "emotionsSocieteColere": activité "dessin" attendu 5, reçu 4.
+- **WARN** `KEYWORD_OVERUSE` (export=emotionsSocieteColere) - Export "emotionsSocieteColere": keyword sur-utilisé "colere" (9 occurrences).
+
+## src/data/questions/chunks/emotions_societe/emotions_societe_confiance.ts
+- Score: **0.00** — **Needs work**
+- OK: **non**
+- Exports: emotionsSocieteConfiance
+- Erreurs: **46**, Warnings: **45**
+
+### Findings
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=0, field=answers.5) - Item 0: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=0, field=answers.7) - Item 0: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=0, field=answers.8) - Item 0: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=0, field=activity.prompt) - Item 0: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=1, field=answers.5) - Item 1: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=1, field=answers.7) - Item 1: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=1, field=answers.8) - Item 1: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=1, field=activity.prompt) - Item 1: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=2, field=answers.5) - Item 2: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=2, field=answers.7) - Item 2: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=2, field=answers.8) - Item 2: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=2, field=answers.8) - Item 2: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=2, field=activity.prompt) - Item 2: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=3, field=answers.5) - Item 3: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=3, field=answers.8) - Item 3: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=3, field=answers.8) - Item 3: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=3, field=activity.prompt) - Item 3: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=4, field=answers.5) - Item 4: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=4, field=answers.8) - Item 4: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=4, field=answers.8) - Item 4: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=4, field=activity.prompt) - Item 4: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=5, field=answers.5) - Item 5: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=5, field=answers.8) - Item 5: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=5, field=answers.8) - Item 5: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=5, field=activity.prompt) - Item 5: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=6, field=answers.5) - Item 6: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=6, field=answers.8) - Item 6: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=6, field=answers.8) - Item 6: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=6, field=activity.prompt) - Item 6: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=7, field=answers.5) - Item 7: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=7, field=answers.8) - Item 7: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=7, field=answers.8) - Item 7: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=7, field=activity.prompt) - Item 7: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=8, field=answers.5) - Item 8: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=8, field=answers.8) - Item 8: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=8, field=answers.8) - Item 8: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=8, field=activity.prompt) - Item 8: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=9, field=answers.5) - Item 9: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=9, field=answers.8) - Item 9: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=9, field=answers.8) - Item 9: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=9, field=activity.prompt) - Item 9: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=10, field=answers.5) - Item 10: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=10, field=answers.8) - Item 10: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=10, field=answers.8) - Item 10: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=10, field=activity.prompt) - Item 10: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=11, field=answers.5) - Item 11: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=11, field=answers.8) - Item 11: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=11, field=answers.8) - Item 11: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=11, field=activity.prompt) - Item 11: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=12, field=answers.5) - Item 12: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=12, field=answers.7) - Item 12: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=12, field=answers.8) - Item 12: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=12, field=answers.8) - Item 12: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=12, field=activity.prompt) - Item 12: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=13, field=answers.5) - Item 13: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=13, field=answers.7) - Item 13: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=13, field=answers.8) - Item 13: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=13, field=answers.8) - Item 13: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=13, field=activity.prompt) - Item 13: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=14, field=answers.8) - Item 14: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=14, field=answers.8) - Item 14: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=14, field=activity.prompt) - Item 14: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=15, field=answers.5) - Item 15: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=15, field=answers.8) - Item 15: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=15, field=answers.8) - Item 15: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=15, field=activity.prompt) - Item 15: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=16, field=answers.5) - Item 16: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=16, field=answers.7) - Item 16: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=16, field=answers.8) - Item 16: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=16, field=answers.8) - Item 16: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=16, field=activity.prompt) - Item 16: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=17, field=answers.5) - Item 17: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=17, field=answers.8) - Item 17: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=17, field=answers.8) - Item 17: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=17, field=activity.prompt) - Item 17: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=18, field=answers.5) - Item 18: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=18, field=answers.8) - Item 18: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=18, field=answers.8) - Item 18: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=18, field=activity.prompt) - Item 18: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=19, field=answers.5) - Item 19: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=19, field=answers.7) - Item 19: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteConfiance, idx=19, field=answers.8) - Item 19: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteConfiance, idx=19, field=answers.8) - Item 19: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteConfiance, idx=19, field=activity.prompt) - Item 19: intention non détectée dans activity.prompt.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteConfiance) - Export "emotionsSocieteConfiance": intention "DÉCOUVRIR" attendu 4, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteConfiance) - Export "emotionsSocieteConfiance": intention "OBSERVER & DÉCRIRE" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteConfiance) - Export "emotionsSocieteConfiance": intention "EXPLIQUER" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteConfiance) - Export "emotionsSocieteConfiance": intention "COMPARER & RESPECTER" attendu 4, reçu 0.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteConfiance) - Export "emotionsSocieteConfiance": activité "observation" attendu 5, reçu 3.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteConfiance) - Export "emotionsSocieteConfiance": activité "mini-defi" attendu 5, reçu 9.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteConfiance) - Export "emotionsSocieteConfiance": activité "dessin" attendu 5, reçu 3.
+
+## src/data/questions/chunks/emotions_societe/emotions_societe_ecole_vivre_ensemble.ts
+- Score: **0.00** — **Needs work**
+- OK: **non**
+- Exports: emotionsSocieteEcoleVivreEnsemble
+- Erreurs: **45**, Warnings: **45**
+
+### Findings
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=0, field=answers.5) - Item 0: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=0, field=answers.8) - Item 0: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=0, field=activity.prompt) - Item 0: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=1, field=answers.5) - Item 1: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=1, field=answers.7) - Item 1: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=1, field=answers.8) - Item 1: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=1, field=answers.8) - Item 1: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=1, field=activity.prompt) - Item 1: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=2, field=answers.5) - Item 2: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=2, field=answers.7) - Item 2: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=2, field=answers.8) - Item 2: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=2, field=answers.8) - Item 2: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=2, field=activity.prompt) - Item 2: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=3, field=answers.5) - Item 3: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=3, field=answers.7) - Item 3: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=3, field=answers.8) - Item 3: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=3, field=answers.8) - Item 3: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=3, field=activity.prompt) - Item 3: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=4, field=answers.5) - Item 4: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=4, field=answers.8) - Item 4: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=4, field=activity.prompt) - Item 4: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=5, field=answers.5) - Item 5: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=5, field=answers.8) - Item 5: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=5, field=answers.8) - Item 5: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=5, field=activity.prompt) - Item 5: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=6, field=answers.5) - Item 6: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=6, field=answers.7) - Item 6: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=6, field=answers.8) - Item 6: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=6, field=answers.8) - Item 6: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=6, field=activity.prompt) - Item 6: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=7, field=answers.5) - Item 7: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=7, field=answers.7) - Item 7: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=7, field=answers.8) - Item 7: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=7, field=answers.8) - Item 7: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=7, field=activity.prompt) - Item 7: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=8, field=answers.5) - Item 8: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=8, field=answers.8) - Item 8: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=8, field=answers.8) - Item 8: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=8, field=activity.prompt) - Item 8: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=9, field=answers.5) - Item 9: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=9, field=answers.8) - Item 9: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=9, field=answers.8) - Item 9: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=9, field=activity.prompt) - Item 9: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=10, field=answers.5) - Item 10: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=10, field=answers.8) - Item 10: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=10, field=answers.8) - Item 10: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=10, field=activity.prompt) - Item 10: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=11, field=answers.5) - Item 11: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=11, field=answers.8) - Item 11: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=11, field=answers.8) - Item 11: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=11, field=activity.prompt) - Item 11: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=12, field=answers.5) - Item 12: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=12, field=answers.8) - Item 12: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=12, field=answers.8) - Item 12: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=12, field=activity.prompt) - Item 12: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=13, field=answers.5) - Item 13: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=13, field=answers.8) - Item 13: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=13, field=answers.8) - Item 13: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=13, field=activity.prompt) - Item 13: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=14, field=answers.5) - Item 14: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=14, field=answers.8) - Item 14: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=14, field=answers.8) - Item 14: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=14, field=activity.prompt) - Item 14: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=15, field=answers.5) - Item 15: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=15, field=answers.8) - Item 15: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=15, field=answers.8) - Item 15: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=15, field=activity.prompt) - Item 15: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=16, field=answers.5) - Item 16: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=16, field=answers.8) - Item 16: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=16, field=answers.8) - Item 16: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=16, field=activity.prompt) - Item 16: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=17, field=answers.5) - Item 17: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=17, field=answers.8) - Item 17: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=17, field=answers.8) - Item 17: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=17, field=activity.prompt) - Item 17: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=18, field=answers.5) - Item 18: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=18, field=answers.8) - Item 18: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteEcoleVivreEnsemble, idx=18, field=answers.8) - Item 18: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=18, field=activity.prompt) - Item 18: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=19, field=answers.5) - Item 19: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteEcoleVivreEnsemble, idx=19, field=answers.8) - Item 19: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteEcoleVivreEnsemble, idx=19, field=activity.prompt) - Item 19: intention non détectée dans activity.prompt.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteEcoleVivreEnsemble) - Export "emotionsSocieteEcoleVivreEnsemble": intention "DÉCOUVRIR" attendu 4, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteEcoleVivreEnsemble) - Export "emotionsSocieteEcoleVivreEnsemble": intention "OBSERVER & DÉCRIRE" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteEcoleVivreEnsemble) - Export "emotionsSocieteEcoleVivreEnsemble": intention "EXPLIQUER" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteEcoleVivreEnsemble) - Export "emotionsSocieteEcoleVivreEnsemble": intention "COMPARER & RESPECTER" attendu 4, reçu 0.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteEcoleVivreEnsemble) - Export "emotionsSocieteEcoleVivreEnsemble": activité "discussion" attendu 5, reçu 4.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteEcoleVivreEnsemble) - Export "emotionsSocieteEcoleVivreEnsemble": activité "observation" attendu 5, reçu 4.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteEcoleVivreEnsemble) - Export "emotionsSocieteEcoleVivreEnsemble": activité "mini-defi" attendu 5, reçu 10.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteEcoleVivreEnsemble) - Export "emotionsSocieteEcoleVivreEnsemble": activité "dessin" attendu 5, reçu 2.
+
+## src/data/questions/chunks/emotions_societe/emotions_societe_jalousie.ts
+- Score: **0.00** — **Needs work**
+- OK: **non**
+- Exports: emotionsSocieteJalousie
+- Erreurs: **38**, Warnings: **46**
+
+### Findings
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=0, field=answers.5) - Item 0: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=0, field=answers.6) - Item 0: réponse niveau 6 trop courte (6 mots, min 8).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=0, field=answers.7) - Item 0: réponse niveau 7 trop courte (7 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=0, field=answers.8) - Item 0: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=0, field=answers.8) - Item 0: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=0, field=activity.prompt) - Item 0: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=1, field=answers.5) - Item 1: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=1, field=answers.7) - Item 1: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=1, field=answers.8) - Item 1: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=1, field=answers.8) - Item 1: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=1, field=activity.prompt) - Item 1: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=2, field=answers.5) - Item 2: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=2, field=answers.8) - Item 2: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=2, field=answers.8) - Item 2: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=2, field=activity.prompt) - Item 2: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=3, field=answers.5) - Item 3: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=3, field=answers.8) - Item 3: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=3, field=answers.8) - Item 3: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=3, field=activity.prompt) - Item 3: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=4, field=answers.5) - Item 4: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=4, field=answers.8) - Item 4: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=4, field=answers.8) - Item 4: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=4, field=activity.prompt) - Item 4: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=5, field=answers.5) - Item 5: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=5, field=answers.8) - Item 5: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=5, field=answers.8) - Item 5: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=5, field=activity.prompt) - Item 5: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=6, field=answers.5) - Item 6: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=6, field=answers.8) - Item 6: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=6, field=answers.8) - Item 6: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=6, field=activity.prompt) - Item 6: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=7, field=answers.5) - Item 7: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=7, field=answers.8) - Item 7: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=7, field=answers.8) - Item 7: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=7, field=activity.prompt) - Item 7: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=8, field=answers.8) - Item 8: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=8, field=answers.8) - Item 8: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=8, field=activity.prompt) - Item 8: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=9, field=answers.5) - Item 9: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=9, field=answers.8) - Item 9: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=9, field=answers.8) - Item 9: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=9, field=activity.prompt) - Item 9: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=10, field=answers.5) - Item 10: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=10, field=answers.8) - Item 10: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=10, field=answers.8) - Item 10: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=10, field=activity.prompt) - Item 10: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=11, field=answers.5) - Item 11: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=11, field=answers.8) - Item 11: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=11, field=answers.8) - Item 11: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=11, field=activity.prompt) - Item 11: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=12, field=answers.5) - Item 12: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=12, field=answers.8) - Item 12: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=12, field=activity.prompt) - Item 12: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=13, field=answers.8) - Item 13: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=13, field=answers.8) - Item 13: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=13, field=activity.prompt) - Item 13: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=14, field=answers.8) - Item 14: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=14, field=answers.8) - Item 14: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=14, field=activity.prompt) - Item 14: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=15, field=answers.5) - Item 15: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=15, field=answers.8) - Item 15: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=15, field=activity.prompt) - Item 15: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=16, field=answers.8) - Item 16: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=16, field=answers.8) - Item 16: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=16, field=activity.prompt) - Item 16: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=17, field=answers.5) - Item 17: réponse niveau 5 trop courte (5 mots, min 6).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=17, field=answers.8) - Item 17: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=17, field=activity.prompt) - Item 17: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=18, field=answers.5) - Item 18: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=18, field=answers.8) - Item 18: réponse niveau 8 trop courte (11 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=18, field=answers.8) - Item 18: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=18, field=activity.prompt) - Item 18: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=19, field=answers.5) - Item 19: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJalousie, idx=19, field=answers.8) - Item 19: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJalousie, idx=19, field=answers.8) - Item 19: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJalousie, idx=19, field=activity.prompt) - Item 19: intention non détectée dans activity.prompt.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteJalousie) - Export "emotionsSocieteJalousie": intention "DÉCOUVRIR" attendu 4, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteJalousie) - Export "emotionsSocieteJalousie": intention "OBSERVER & DÉCRIRE" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteJalousie) - Export "emotionsSocieteJalousie": intention "EXPLIQUER" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteJalousie) - Export "emotionsSocieteJalousie": intention "COMPARER & RESPECTER" attendu 4, reçu 0.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteJalousie) - Export "emotionsSocieteJalousie": activité "discussion" attendu 5, reçu 6.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteJalousie) - Export "emotionsSocieteJalousie": activité "observation" attendu 5, reçu 6.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteJalousie) - Export "emotionsSocieteJalousie": activité "mini-defi" attendu 5, reçu 6.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteJalousie) - Export "emotionsSocieteJalousie": activité "dessin" attendu 5, reçu 2.
+
+## src/data/questions/chunks/emotions_societe/emotions_societe_joie.ts
+- Score: **0.00** — **Needs work**
+- OK: **non**
+- Exports: emotionsSocieteJoie
+- Erreurs: **61**, Warnings: **46**
+
+### Findings
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=0, field=answers.5) - Item 0: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=0, field=answers.6) - Item 0: réponse niveau 6 trop courte (7 mots, min 8).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=0, field=answers.7) - Item 0: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=0, field=answers.8) - Item 0: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=0, field=answers.8) - Item 0: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=0, field=activity.prompt) - Item 0: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=1, field=answers.5) - Item 1: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=1, field=answers.6) - Item 1: réponse niveau 6 trop courte (7 mots, min 8).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=1, field=answers.7) - Item 1: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=1, field=answers.8) - Item 1: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=1, field=answers.8) - Item 1: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=1, field=activity.prompt) - Item 1: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=2, field=answers.5) - Item 2: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=2, field=answers.7) - Item 2: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=2, field=answers.8) - Item 2: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=2, field=answers.8) - Item 2: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=2, field=activity.prompt) - Item 2: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=3, field=answers.5) - Item 3: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=3, field=answers.6) - Item 3: réponse niveau 6 trop courte (7 mots, min 8).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=3, field=answers.7) - Item 3: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=3, field=answers.8) - Item 3: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=3, field=answers.8) - Item 3: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=3, field=activity.prompt) - Item 3: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=4, field=answers.5) - Item 4: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=4, field=answers.7) - Item 4: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=4, field=answers.8) - Item 4: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=4, field=answers.8) - Item 4: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=4, field=activity.prompt) - Item 4: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=5, field=answers.5) - Item 5: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=5, field=answers.7) - Item 5: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=5, field=answers.8) - Item 5: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=5, field=answers.8) - Item 5: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=5, field=activity.prompt) - Item 5: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=6, field=answers.5) - Item 6: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=6, field=answers.7) - Item 6: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=6, field=answers.8) - Item 6: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=6, field=answers.8) - Item 6: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=6, field=activity.prompt) - Item 6: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=7, field=answers.5) - Item 7: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=7, field=answers.7) - Item 7: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=7, field=answers.8) - Item 7: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=7, field=answers.8) - Item 7: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=7, field=activity.prompt) - Item 7: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=8, field=answers.5) - Item 8: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=8, field=answers.7) - Item 8: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=8, field=answers.8) - Item 8: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=8, field=answers.8) - Item 8: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=8, field=activity.prompt) - Item 8: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=9, field=answers.5) - Item 9: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=9, field=answers.7) - Item 9: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=9, field=answers.8) - Item 9: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=9, field=activity.prompt) - Item 9: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=10, field=answers.5) - Item 10: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=10, field=answers.7) - Item 10: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=10, field=answers.8) - Item 10: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=10, field=answers.8) - Item 10: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=10, field=activity.prompt) - Item 10: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=11, field=answers.5) - Item 11: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=11, field=answers.7) - Item 11: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=11, field=answers.8) - Item 11: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=11, field=answers.8) - Item 11: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=11, field=activity.prompt) - Item 11: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=12, field=answers.5) - Item 12: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=12, field=answers.7) - Item 12: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=12, field=answers.8) - Item 12: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=12, field=answers.8) - Item 12: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=12, field=activity.prompt) - Item 12: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=13, field=answers.5) - Item 13: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=13, field=answers.7) - Item 13: réponse niveau 7 trop courte (8 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=13, field=answers.8) - Item 13: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=13, field=answers.8) - Item 13: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=13, field=activity.prompt) - Item 13: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=14, field=answers.5) - Item 14: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=14, field=answers.8) - Item 14: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=14, field=answers.8) - Item 14: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=15, field=answers.5) - Item 15: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=15, field=answers.7) - Item 15: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=15, field=answers.8) - Item 15: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=15, field=answers.8) - Item 15: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=15, field=activity.prompt) - Item 15: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=16, field=answers.5) - Item 16: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=16, field=answers.7) - Item 16: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=16, field=answers.8) - Item 16: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=16, field=answers.8) - Item 16: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=16, field=activity.prompt) - Item 16: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=17, field=answers.5) - Item 17: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=17, field=answers.7) - Item 17: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=17, field=answers.8) - Item 17: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=17, field=answers.8) - Item 17: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=17, field=activity.prompt) - Item 17: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=18, field=answers.5) - Item 18: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=18, field=answers.8) - Item 18: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=18, field=answers.8) - Item 18: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=18, field=activity.prompt) - Item 18: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=19, field=answers.5) - Item 19: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=19, field=answers.7) - Item 19: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteJoie, idx=19, field=answers.8) - Item 19: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteJoie, idx=19, field=answers.8) - Item 19: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteJoie, idx=19, field=activity.prompt) - Item 19: intention non détectée dans activity.prompt.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteJoie) - Export "emotionsSocieteJoie": intention "DÉCOUVRIR" attendu 4, reçu 1.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteJoie) - Export "emotionsSocieteJoie": intention "OBSERVER & DÉCRIRE" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteJoie) - Export "emotionsSocieteJoie": intention "EXPLIQUER" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteJoie) - Export "emotionsSocieteJoie": intention "COMPARER & RESPECTER" attendu 4, reçu 0.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteJoie) - Export "emotionsSocieteJoie": activité "discussion" attendu 5, reçu 6.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteJoie) - Export "emotionsSocieteJoie": activité "mini-defi" attendu 5, reçu 7.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteJoie) - Export "emotionsSocieteJoie": activité "dessin" attendu 5, reçu 2.
+- **WARN** `KEYWORD_OVERUSE` (export=emotionsSocieteJoie) - Export "emotionsSocieteJoie": keyword sur-utilisé "joie" (9 occurrences).
+
+## src/data/questions/chunks/emotions_societe/emotions_societe_partage.ts
+- Score: **0.00** — **Needs work**
+- OK: **non**
+- Exports: emotionsSocietePartage
+- Erreurs: **43**, Warnings: **49**
+
+### Findings
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=0, field=answers.5) - Item 0: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=0, field=answers.8) - Item 0: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=0, field=answers.8) - Item 0: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=0, field=activity.prompt) - Item 0: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=1, field=answers.5) - Item 1: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=1, field=answers.8) - Item 1: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=1, field=answers.8) - Item 1: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=1, field=activity.prompt) - Item 1: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=2, field=answers.5) - Item 2: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=2, field=answers.8) - Item 2: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=2, field=answers.8) - Item 2: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=2, field=activity.prompt) - Item 2: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=3, field=answers.5) - Item 3: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=3, field=answers.8) - Item 3: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=3, field=answers.8) - Item 3: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=3, field=activity.prompt) - Item 3: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=4, field=answers.5) - Item 4: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=4, field=answers.8) - Item 4: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=4, field=answers.8) - Item 4: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=4, field=activity.prompt) - Item 4: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=5, field=answers.5) - Item 5: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=5, field=answers.8) - Item 5: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=5, field=answers.8) - Item 5: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=5, field=activity.prompt) - Item 5: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=6, field=answers.5) - Item 6: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=6, field=answers.8) - Item 6: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=6, field=answers.8) - Item 6: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=6, field=activity.prompt) - Item 6: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=7, field=answers.5) - Item 7: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=7, field=answers.8) - Item 7: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=7, field=answers.8) - Item 7: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=7, field=activity.prompt) - Item 7: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=8, field=answers.5) - Item 8: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=8, field=answers.7) - Item 8: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=8, field=answers.8) - Item 8: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=8, field=answers.8) - Item 8: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=8, field=activity.prompt) - Item 8: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=9, field=answers.5) - Item 9: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=9, field=answers.8) - Item 9: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=9, field=answers.8) - Item 9: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=9, field=activity.prompt) - Item 9: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=10, field=answers.5) - Item 10: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=10, field=answers.8) - Item 10: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=10, field=answers.8) - Item 10: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=10, field=activity.prompt) - Item 10: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=11, field=answers.5) - Item 11: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=11, field=answers.8) - Item 11: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=11, field=answers.8) - Item 11: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=11, field=activity.prompt) - Item 11: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=12, field=answers.5) - Item 12: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=12, field=answers.7) - Item 12: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=12, field=answers.8) - Item 12: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=12, field=answers.8) - Item 12: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=12, field=activity.prompt) - Item 12: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=13, field=answers.5) - Item 13: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=13, field=answers.8) - Item 13: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=13, field=answers.8) - Item 13: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=13, field=activity.prompt) - Item 13: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=14, field=answers.5) - Item 14: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=14, field=answers.7) - Item 14: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=14, field=answers.8) - Item 14: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=14, field=answers.8) - Item 14: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=14, field=activity.prompt) - Item 14: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=15, field=answers.5) - Item 15: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=15, field=answers.8) - Item 15: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=15, field=answers.8) - Item 15: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=15, field=activity.prompt) - Item 15: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=16, field=answers.5) - Item 16: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=16, field=answers.8) - Item 16: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=16, field=answers.8) - Item 16: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=16, field=activity.prompt) - Item 16: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=17, field=answers.5) - Item 17: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=17, field=answers.8) - Item 17: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=17, field=activity.prompt) - Item 17: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=18, field=answers.5) - Item 18: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=18, field=answers.8) - Item 18: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=18, field=answers.8) - Item 18: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=18, field=activity.prompt) - Item 18: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=19, field=answers.5) - Item 19: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePartage, idx=19, field=answers.8) - Item 19: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePartage, idx=19, field=answers.8) - Item 19: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePartage, idx=19, field=activity.prompt) - Item 19: intention non détectée dans activity.prompt.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocietePartage) - Export "emotionsSocietePartage": intention "DÉCOUVRIR" attendu 4, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocietePartage) - Export "emotionsSocietePartage": intention "OBSERVER & DÉCRIRE" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocietePartage) - Export "emotionsSocietePartage": intention "EXPLIQUER" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocietePartage) - Export "emotionsSocietePartage": intention "COMPARER & RESPECTER" attendu 4, reçu 0.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocietePartage) - Export "emotionsSocietePartage": activité "discussion" attendu 5, reçu 3.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocietePartage) - Export "emotionsSocietePartage": activité "observation" attendu 5, reçu 3.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocietePartage) - Export "emotionsSocietePartage": activité "mini-defi" attendu 5, reçu 10.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocietePartage) - Export "emotionsSocietePartage": activité "dessin" attendu 5, reçu 4.
+- **WARN** `KEYWORD_OVERUSE` (export=emotionsSocietePartage) - Export "emotionsSocietePartage": keyword sur-utilisé "partager" (13 occurrences).
+- **WARN** `KEYWORD_OVERUSE` (export=emotionsSocietePartage) - Export "emotionsSocietePartage": keyword sur-utilisé "donner" (6 occurrences).
+
+## src/data/questions/chunks/emotions_societe/emotions_societe_peur.ts
+- Score: **0.00** — **Needs work**
+- OK: **non**
+- Exports: emotionsSocietePeur
+- Erreurs: **44**, Warnings: **44**
+
+### Findings
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=0, field=answers.5) - Item 0: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=0, field=answers.7) - Item 0: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=0, field=answers.8) - Item 0: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=0, field=answers.8) - Item 0: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=0, field=activity.prompt) - Item 0: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=1, field=answers.5) - Item 1: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=1, field=answers.8) - Item 1: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=1, field=answers.8) - Item 1: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=1, field=activity.prompt) - Item 1: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=2, field=answers.5) - Item 2: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=2, field=answers.7) - Item 2: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=2, field=answers.8) - Item 2: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=2, field=answers.8) - Item 2: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=2, field=activity.prompt) - Item 2: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=3, field=answers.5) - Item 3: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=3, field=answers.8) - Item 3: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=3, field=activity.prompt) - Item 3: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=4, field=answers.5) - Item 4: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=4, field=answers.8) - Item 4: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=4, field=answers.8) - Item 4: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=4, field=activity.prompt) - Item 4: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=5, field=answers.5) - Item 5: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=5, field=answers.8) - Item 5: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=5, field=answers.8) - Item 5: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=5, field=activity.prompt) - Item 5: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=6, field=answers.5) - Item 6: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=6, field=answers.8) - Item 6: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=6, field=answers.8) - Item 6: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=6, field=activity.prompt) - Item 6: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=7, field=answers.5) - Item 7: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=7, field=answers.8) - Item 7: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=7, field=answers.8) - Item 7: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=7, field=activity.prompt) - Item 7: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=8, field=answers.5) - Item 8: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=8, field=answers.8) - Item 8: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=8, field=answers.8) - Item 8: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=8, field=activity.prompt) - Item 8: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=9, field=answers.5) - Item 9: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=9, field=answers.8) - Item 9: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=9, field=answers.8) - Item 9: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=9, field=activity.prompt) - Item 9: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=10, field=answers.5) - Item 10: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=10, field=answers.8) - Item 10: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=10, field=activity.prompt) - Item 10: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=11, field=answers.5) - Item 11: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=11, field=answers.7) - Item 11: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=11, field=answers.8) - Item 11: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=11, field=answers.8) - Item 11: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=11, field=activity.prompt) - Item 11: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=12, field=answers.5) - Item 12: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=12, field=answers.8) - Item 12: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=12, field=answers.8) - Item 12: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=12, field=activity.prompt) - Item 12: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=13, field=answers.5) - Item 13: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=13, field=answers.8) - Item 13: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=13, field=activity.prompt) - Item 13: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=14, field=answers.5) - Item 14: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=14, field=answers.8) - Item 14: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=14, field=activity.prompt) - Item 14: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=15, field=answers.7) - Item 15: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=15, field=answers.8) - Item 15: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=15, field=answers.8) - Item 15: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=15, field=activity.prompt) - Item 15: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=16, field=answers.5) - Item 16: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=16, field=answers.8) - Item 16: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=16, field=activity.prompt) - Item 16: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=17, field=answers.5) - Item 17: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=17, field=answers.8) - Item 17: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=17, field=answers.8) - Item 17: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=17, field=activity.prompt) - Item 17: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=18, field=answers.5) - Item 18: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=18, field=answers.7) - Item 18: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=18, field=answers.8) - Item 18: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=18, field=answers.8) - Item 18: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=18, field=activity.prompt) - Item 18: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=19, field=answers.5) - Item 19: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocietePeur, idx=19, field=answers.8) - Item 19: réponse niveau 8 trop courte (10 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocietePeur, idx=19, field=answers.8) - Item 19: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocietePeur, idx=19, field=activity.prompt) - Item 19: intention non détectée dans activity.prompt.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocietePeur) - Export "emotionsSocietePeur": intention "DÉCOUVRIR" attendu 4, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocietePeur) - Export "emotionsSocietePeur": intention "OBSERVER & DÉCRIRE" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocietePeur) - Export "emotionsSocietePeur": intention "EXPLIQUER" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocietePeur) - Export "emotionsSocietePeur": intention "COMPARER & RESPECTER" attendu 4, reçu 0.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocietePeur) - Export "emotionsSocietePeur": activité "discussion" attendu 5, reçu 3.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocietePeur) - Export "emotionsSocietePeur": activité "observation" attendu 5, reçu 7.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocietePeur) - Export "emotionsSocietePeur": activité "mini-defi" attendu 5, reçu 9.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocietePeur) - Export "emotionsSocietePeur": activité "dessin" attendu 5, reçu 1.
+- **WARN** `KEYWORD_OVERUSE` (export=emotionsSocietePeur) - Export "emotionsSocietePeur": keyword sur-utilisé "peur" (9 occurrences).
+
+## src/data/questions/chunks/emotions_societe/emotions_societe_regles.ts
+- Score: **0.00** — **Needs work**
+- OK: **non**
+- Exports: emotionsSocieteRegles
+- Erreurs: **50**, Warnings: **48**
+
+### Findings
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=0, field=answers.5) - Item 0: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=0, field=answers.7) - Item 0: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=0, field=answers.8) - Item 0: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=0, field=answers.8) - Item 0: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=0, field=activity.prompt) - Item 0: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=1, field=answers.5) - Item 1: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=1, field=answers.8) - Item 1: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=1, field=answers.8) - Item 1: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=1, field=activity.prompt) - Item 1: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=2, field=answers.5) - Item 2: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=2, field=answers.7) - Item 2: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=2, field=answers.8) - Item 2: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=2, field=answers.8) - Item 2: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=2, field=activity.prompt) - Item 2: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=3, field=answers.5) - Item 3: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=3, field=answers.7) - Item 3: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=3, field=answers.8) - Item 3: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=3, field=answers.8) - Item 3: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=3, field=activity.prompt) - Item 3: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=4, field=answers.5) - Item 4: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=4, field=answers.7) - Item 4: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=4, field=answers.8) - Item 4: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=4, field=answers.8) - Item 4: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=4, field=activity.prompt) - Item 4: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=5, field=answers.5) - Item 5: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=5, field=answers.6) - Item 5: réponse niveau 6 trop courte (7 mots, min 8).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=5, field=answers.8) - Item 5: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=5, field=answers.8) - Item 5: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=5, field=activity.prompt) - Item 5: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=6, field=answers.5) - Item 6: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=6, field=answers.7) - Item 6: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=6, field=answers.8) - Item 6: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=6, field=answers.8) - Item 6: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=6, field=activity.prompt) - Item 6: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=7, field=answers.5) - Item 7: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=7, field=answers.7) - Item 7: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=7, field=answers.8) - Item 7: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=7, field=answers.8) - Item 7: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=7, field=activity.prompt) - Item 7: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=8, field=answers.5) - Item 8: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=8, field=answers.7) - Item 8: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=8, field=answers.8) - Item 8: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=8, field=answers.8) - Item 8: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=8, field=activity.prompt) - Item 8: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=9, field=answers.5) - Item 9: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=9, field=answers.8) - Item 9: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=9, field=answers.8) - Item 9: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=9, field=activity.prompt) - Item 9: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=10, field=answers.5) - Item 10: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=10, field=answers.8) - Item 10: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=10, field=answers.8) - Item 10: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=10, field=activity.prompt) - Item 10: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=11, field=answers.5) - Item 11: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=11, field=answers.8) - Item 11: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=11, field=answers.8) - Item 11: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=11, field=activity.prompt) - Item 11: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=12, field=answers.5) - Item 12: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=12, field=answers.7) - Item 12: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=12, field=answers.8) - Item 12: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=12, field=answers.8) - Item 12: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=12, field=activity.prompt) - Item 12: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=13, field=answers.5) - Item 13: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=13, field=answers.8) - Item 13: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=13, field=answers.8) - Item 13: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=13, field=activity.prompt) - Item 13: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=14, field=answers.5) - Item 14: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=14, field=answers.7) - Item 14: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=14, field=answers.8) - Item 14: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=14, field=answers.8) - Item 14: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=14, field=activity.prompt) - Item 14: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=15, field=answers.5) - Item 15: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=15, field=answers.8) - Item 15: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=15, field=answers.8) - Item 15: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=15, field=activity.prompt) - Item 15: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=16, field=answers.5) - Item 16: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=16, field=answers.8) - Item 16: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=16, field=answers.8) - Item 16: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=16, field=activity.prompt) - Item 16: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=17, field=answers.5) - Item 17: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=17, field=answers.8) - Item 17: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=17, field=answers.8) - Item 17: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=17, field=activity.prompt) - Item 17: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=18, field=answers.5) - Item 18: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=18, field=answers.8) - Item 18: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=18, field=answers.8) - Item 18: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=18, field=activity.prompt) - Item 18: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=19, field=answers.5) - Item 19: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteRegles, idx=19, field=answers.8) - Item 19: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteRegles, idx=19, field=answers.8) - Item 19: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteRegles, idx=19, field=activity.prompt) - Item 19: intention non détectée dans activity.prompt.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteRegles) - Export "emotionsSocieteRegles": intention "DÉCOUVRIR" attendu 4, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteRegles) - Export "emotionsSocieteRegles": intention "OBSERVER & DÉCRIRE" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteRegles) - Export "emotionsSocieteRegles": intention "EXPLIQUER" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteRegles) - Export "emotionsSocieteRegles": intention "COMPARER & RESPECTER" attendu 4, reçu 0.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteRegles) - Export "emotionsSocieteRegles": activité "discussion" attendu 5, reçu 3.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteRegles) - Export "emotionsSocieteRegles": activité "observation" attendu 5, reçu 4.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteRegles) - Export "emotionsSocieteRegles": activité "mini-defi" attendu 5, reçu 13.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteRegles) - Export "emotionsSocieteRegles": activité "dessin" attendu 5, reçu 0.
+
+## src/data/questions/chunks/emotions_societe/emotions_societe_tristesse.ts
+- Score: **0.00** — **Needs work**
+- OK: **non**
+- Exports: emotionsSocieteTristesse
+- Erreurs: **43**, Warnings: **43**
+
+### Findings
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=0, field=answers.5) - Item 0: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=0, field=answers.7) - Item 0: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=0, field=answers.8) - Item 0: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=0, field=answers.8) - Item 0: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=0, field=activity.prompt) - Item 0: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=1, field=answers.5) - Item 1: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=1, field=answers.8) - Item 1: réponse niveau 8 trop courte (7 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=1, field=activity.prompt) - Item 1: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=2, field=answers.5) - Item 2: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=2, field=answers.8) - Item 2: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=2, field=answers.8) - Item 2: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=2, field=activity.prompt) - Item 2: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=3, field=answers.5) - Item 3: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=3, field=answers.8) - Item 3: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=3, field=answers.8) - Item 3: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=3, field=activity.prompt) - Item 3: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=4, field=answers.5) - Item 4: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=4, field=answers.8) - Item 4: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=4, field=answers.8) - Item 4: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=4, field=activity.prompt) - Item 4: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=5, field=answers.5) - Item 5: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=5, field=answers.8) - Item 5: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=5, field=answers.8) - Item 5: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=5, field=activity.prompt) - Item 5: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=6, field=answers.5) - Item 6: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=6, field=answers.8) - Item 6: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=6, field=answers.8) - Item 6: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=6, field=activity.prompt) - Item 6: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=7, field=answers.5) - Item 7: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=7, field=answers.8) - Item 7: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=7, field=answers.8) - Item 7: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=7, field=activity.prompt) - Item 7: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=8, field=answers.5) - Item 8: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=8, field=answers.8) - Item 8: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=8, field=answers.8) - Item 8: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=8, field=activity.prompt) - Item 8: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=9, field=answers.5) - Item 9: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=9, field=answers.8) - Item 9: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=9, field=activity.prompt) - Item 9: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=10, field=answers.5) - Item 10: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=10, field=answers.8) - Item 10: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=10, field=activity.prompt) - Item 10: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=11, field=answers.5) - Item 11: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=11, field=answers.8) - Item 11: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=11, field=answers.8) - Item 11: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=11, field=activity.prompt) - Item 11: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=12, field=answers.5) - Item 12: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=12, field=answers.8) - Item 12: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=12, field=answers.8) - Item 12: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=12, field=activity.prompt) - Item 12: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=13, field=answers.5) - Item 13: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=13, field=answers.8) - Item 13: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=13, field=answers.8) - Item 13: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=13, field=activity.prompt) - Item 13: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=14, field=answers.5) - Item 14: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=14, field=answers.7) - Item 14: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=14, field=answers.8) - Item 14: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=14, field=activity.prompt) - Item 14: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=15, field=answers.5) - Item 15: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=15, field=answers.7) - Item 15: réponse niveau 7 trop courte (9 mots, min 10).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=15, field=answers.8) - Item 15: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=15, field=answers.8) - Item 15: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=15, field=activity.prompt) - Item 15: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=16, field=answers.5) - Item 16: réponse niveau 5 trop courte (4 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=16, field=answers.8) - Item 16: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=16, field=answers.8) - Item 16: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=16, field=activity.prompt) - Item 16: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=17, field=answers.5) - Item 17: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=17, field=answers.8) - Item 17: réponse niveau 8 trop courte (8 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=17, field=answers.8) - Item 17: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=17, field=activity.prompt) - Item 17: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=18, field=answers.5) - Item 18: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=18, field=answers.8) - Item 18: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=18, field=activity.prompt) - Item 18: intention non détectée dans activity.prompt.
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=19, field=answers.5) - Item 19: réponse niveau 5 trop courte (5 mots, min 6).
+- **ERROR** `ANSWERS_TOO_SHORT` (export=emotionsSocieteTristesse, idx=19, field=answers.8) - Item 19: réponse niveau 8 trop courte (9 mots, min 12).
+- **WARN** `LEVEL8_NO_CAUSALITY` (export=emotionsSocieteTristesse, idx=19, field=answers.8) - Item 19: réponse niveau 8 sans marqueur de causalité (parce que/donc/si…).
+- **WARN** `INTENTION_UNDETECTED` (export=emotionsSocieteTristesse, idx=19, field=activity.prompt) - Item 19: intention non détectée dans activity.prompt.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteTristesse) - Export "emotionsSocieteTristesse": intention "DÉCOUVRIR" attendu 4, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteTristesse) - Export "emotionsSocieteTristesse": intention "OBSERVER & DÉCRIRE" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteTristesse) - Export "emotionsSocieteTristesse": intention "EXPLIQUER" attendu 6, reçu 0.
+- **WARN** `INTENTION_DISTRIBUTION` (export=emotionsSocieteTristesse) - Export "emotionsSocieteTristesse": intention "COMPARER & RESPECTER" attendu 4, reçu 0.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteTristesse) - Export "emotionsSocieteTristesse": activité "discussion" attendu 5, reçu 4.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteTristesse) - Export "emotionsSocieteTristesse": activité "mini-defi" attendu 5, reçu 9.
+- **WARN** `ACTIVITY_DISTRIBUTION` (export=emotionsSocieteTristesse) - Export "emotionsSocieteTristesse": activité "dessin" attendu 5, reçu 2.
+- **WARN** `KEYWORD_OVERUSE` (export=emotionsSocieteTristesse) - Export "emotionsSocieteTristesse": keyword sur-utilisé "peine" (8 occurrences).

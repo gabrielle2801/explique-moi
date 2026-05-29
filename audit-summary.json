@@ -1,0 +1,76 @@
+{
+  "generatedAt": "2026-03-04T07:44:43.421Z",
+  "mode": "quality",
+  "rootDir": "C:/Users/Xavier/.gemini/antigravity/scratch/explique-moi/src/data/questions/chunks/emotions_societe",
+  "totals": {
+    "files": 10,
+    "filesOk": 0,
+    "errors": 490,
+    "warnings": 454,
+    "scoreAverage": 0,
+    "scoreMin": 0
+  },
+  "categories": [
+    {
+      "category": "emotions_societe",
+      "files": 10,
+      "ok": 0,
+      "errors": 490,
+      "warnings": 454,
+      "scoreAverage": 0,
+      "scoreMin": 0,
+      "topCodes": [
+        [
+          "error:ANSWERS_TOO_SHORT",
+          490
+        ],
+        [
+          "warn:INTENTION_UNDETECTED",
+          199
+        ],
+        [
+          "warn:LEVEL8_NO_CAUSALITY",
+          174
+        ],
+        [
+          "warn:INTENTION_DISTRIBUTION",
+          40
+        ],
+        [
+          "warn:ACTIVITY_DISTRIBUTION",
+          34
+        ],
+        [
+          "warn:KEYWORD_OVERUSE",
+          7
+        ]
+      ]
+    }
+  ],
+  "globalTopCodes": [
+    [
+      "error:ANSWERS_TOO_SHORT",
+      490
+    ],
+    [
+      "warn:INTENTION_UNDETECTED",
+      199
+    ],
+    [
+      "warn:LEVEL8_NO_CAUSALITY",
+      174
+    ],
+    [
+      "warn:INTENTION_DISTRIBUTION",
+      40
+    ],
+    [
+      "warn:ACTIVITY_DISTRIBUTION",
+      34
+    ],
+    [
+      "warn:KEYWORD_OVERUSE",
+      7
+    ]
+  ]
+}

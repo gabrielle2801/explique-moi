@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import styles from './page.module.css';
-import { Age } from '../data/questions';
+import type { Age } from '../data/questions/types';
 import { useVoiceInput } from '../hooks/useVoiceInput';
 import { canAskQuestionToday, logLimitReached } from '../lib/dailyLimit';
 import { track, trackQuestionSubmitted, trackLimitReached, trackPremiumClick } from '../lib/analytics';
@@ -133,41 +133,71 @@ export default function Home() {
             {/* Main Interaction (Question Form) */}
             <div id="question-form">
                 {limitReached ? (
-                    <div className="card fade-in" style={{ textAlign: 'center', border: '2px solid #ddd' }}>
+                    <div className="card fade-in" style={{ textAlign: 'center', border: '2px solid var(--border)', maxWidth: '550px', margin: '-4rem auto 0', position: 'relative', zIndex: 10 }}>
 
-                        <div style={{ marginBottom: '15px' }}>
+                        {/* Child UX Section */}
+                        <div style={{ marginBottom: '20px' }}>
                             <Image
                                 src="/illustrations/Image 10.png"
-                                alt="Limite quotidienne atteinte"
-                                width={150}
-                                height={150}
-                                style={{ objectFit: 'contain' }}
+                                alt="Découverte terminée pour aujourd’hui"
+                                width={140}
+                                height={140}
+                                style={{ objectFit: 'contain', margin: '0 auto' }}
                             />
                         </div>
 
-                        <h2>La question du jour est terminée 🌙</h2>
-                        <p style={{ margin: '15px 0', lineHeight: '1.6' }}>
-                            Tu as utilisé ta question gratuite du jour.<br />
-                            Reviens demain pour continuer,<br />
-                            ou découvre Explique-moi Premium.
+                        <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: 'var(--text-main)', marginBottom: '10px' }}>
+                            La découverte gratuite d’aujourd’hui est terminée ☀️
+                        </h2>
+                        <p style={{ margin: '10px 0 15px', lineHeight: '1.6', color: 'var(--text-muted)', fontSize: '1.05rem', fontWeight: 600 }}>
+                            Tu pourras revenir demain pour poser une nouvelle question.
                         </p>
-                        <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginTop: '20px' }}>
-                            <Link
-                                href="/premium"
-                                className="btn btn-primary"
-                                onClick={() => {
-                                    trackPremiumClick({ source: 'limit_ui' });
-                                }}
-                            >
-                                Découvrir Premium
-                            </Link>
-                            <button
-                                onClick={() => router.push('/')} // Just refresh/stay
-                                className="btn"
-                                style={{ background: 'transparent', border: '1px solid #ccc', color: '#666' }}
-                            >
-                                Revenir demain
-                            </button>
+                        
+                        <p style={{ fontStyle: 'italic', color: '#78350F', fontSize: '0.95rem', background: '#FFFDF5', padding: '12px 16px', borderRadius: '16px', border: '1px dashed var(--accent-color)', margin: '1.5rem 0', lineHeight: '1.5', fontWeight: 500 }}>
+                            En attendant, tu peux refaire la petite activité proposée avec un adulte. 🧩
+                        </p>
+
+                        {/* Parents Premium Conversion Section */}
+                        <div style={{ borderTop: '2px solid #F1F5F9', marginTop: '24px', paddingTop: '24px', textAlign: 'left' }}>
+                            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
+                                <span style={{ fontSize: '1.25rem' }}>👑</span>
+                                <h3 style={{ fontSize: '1rem', fontWeight: 800, color: '#B7791F', margin: 0 }}>Coin des Parents</h3>
+                            </div>
+                            <p style={{ fontSize: '0.92rem', color: '#7c5a16', fontWeight: 700, margin: '0 0 12px 0', lineHeight: '1.5' }}>
+                                Avec Premium, les familles peuvent continuer à explorer sans limite.
+                            </p>
+                            <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap', marginBottom: '18px' }}>
+                                <span style={{ fontSize: '0.8rem', background: '#FFFDF5', color: '#92400E', padding: '4px 10px', borderRadius: '12px', border: '1px solid rgba(212, 175, 55, 0.2)', fontWeight: 700 }}>Questions illimitées</span>
+                                <span style={{ fontSize: '0.8rem', background: '#FFFDF5', color: '#92400E', padding: '4px 10px', borderRadius: '12px', border: '1px solid rgba(212, 175, 55, 0.2)', fontWeight: 700 }}>Missions thématiques</span>
+                                <span style={{ fontSize: '0.8rem', background: '#FFFDF5', color: '#92400E', padding: '4px 10px', borderRadius: '12px', border: '1px solid rgba(212, 175, 55, 0.2)', fontWeight: 700 }}>Activités simples</span>
+                            </div>
+                            <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+                                <Link
+                                    href="/premium"
+                                    className="btn btn-primary"
+                                    style={{
+                                        background: 'linear-gradient(135deg, var(--premium-gold) 0%, #B7791F 100%)',
+                                        borderColor: 'var(--premium-gold)',
+                                        color: '#FFF',
+                                        boxShadow: '0 4px 12px rgba(212, 175, 55, 0.25)',
+                                        fontWeight: 800,
+                                        fontSize: '1rem',
+                                        padding: '14px 24px'
+                                    }}
+                                    onClick={() => {
+                                        trackPremiumClick({ source: 'limit_ui' });
+                                    }}
+                                >
+                                    Découvrir Premium
+                                </Link>
+                                <button
+                                    onClick={() => router.push('/')}
+                                    className="btn"
+                                    style={{ background: 'transparent', border: '1px solid var(--border)', color: 'var(--text-muted)', fontSize: '0.95rem', padding: '12px 24px' }}
+                                >
+                                    Revenir demain
+                                </button>
+                            </div>
                         </div>
                     </div>
                 ) : (
@@ -278,8 +308,8 @@ export default function Home() {
                         <div className={styles.sectionContent}>
                             <h2>Une application à partager</h2>
                             <p style={{ lineHeight: '1.6', color: '#555', fontSize: '1.05rem' }}>
-                                Cette application est conçue pour créer un moment de calme et d'échange entre le parent et l'enfant.
-                                Prenez le temps de <strong>discuter</strong>, d'<strong>observer</strong> autour de vous ou de faire un petit <strong>dessin</strong> ensemble.
+                                Cette application est conçue pour créer un moment de calme et d’échange entre le parent et l’enfant.
+                                Prenez le temps de <strong>discuter</strong>, d’<strong>observer</strong> autour de vous ou de faire un petit <strong>dessin</strong> ensemble.
                             </p>
                         </div>
                         <div className={styles.sectionVisual}>

@@ -1,0 +1,61 @@
+.popularSection {
+    width: 100%;
+}
+
+.sectionTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+    margin-top: 0;
+    color: var(--text-main);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.popularGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.popularCard {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 16px;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+}
+
+.popularCardText {
+    color: var(--text-main);
+    font-weight: 600;
+    transition: color 0.15s ease;
+}
+
+.popularCardIcon {
+    width: 20px;
+    height: 20px;
+    color: var(--text-muted);
+    flex-shrink: 0;
+    transition: color 0.15s ease;
+}
+
+.popularCard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    border-color: var(--primary-color);
+}
+
+.popularCard:hover .popularCardText {
+    color: var(--primary-color);
+}
+
+.popularCard:hover .popularCardIcon {
+    color: var(--primary-color);
+}

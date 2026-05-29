@@ -1,0 +1,65 @@
+[
+  {
+    "query": "Pourquoi il pleut ?",
+    "type": "DIRECT_ANSWER",
+    "questionReturned": "Pourquoi il pleut de l'eau ?",
+    "suggestions": [],
+    "expandedTokens": [
+      "pleut",
+      "eau",
+      "liquide",
+      "nuage"
+    ],
+    "reason": "DIRECT_CHILD_QUERY"
+  },
+  {
+    "query": "Pourquoi les avions volent ?",
+    "type": "AMBIGUITY",
+    "questionReturned": null,
+    "suggestions": [
+      "Comment les oiseaux volent si la gravité tire en bas ?",
+      "Pourquoi les avions ne tombent pas ?",
+      "Pourquoi l'avion fait autant de bruit ?"
+    ],
+    "expandedTokens": [
+      "vol",
+      "air",
+      "aile"
+    ],
+    "reason": "AMBIGUITY_LOW_RELATIVE_SEPARATION_STRICT"
+  },
+  {
+    "query": "Comment on respire ?",
+    "type": "DIRECT_ANSWER",
+    "questionReturned": "Est-ce que la peau respire ?",
+    "suggestions": [],
+    "expandedTokens": [
+      "respiration",
+      "poumon",
+      "poumons",
+      "oxygene",
+      "air"
+    ],
+    "reason": "DIRECT_CHILD_QUERY"
+  },
+  {
+    "query": "C’est quoi un trou noir ?",
+    "type": "DIRECT_ANSWER",
+    "questionReturned": "C’est quoi un trou noir ?",
+    "suggestions": [],
+    "expandedTokens": [],
+    "reason": "DIRECT_HIGH_CONFIDENCE"
+  },
+  {
+    "query": "blablabla asdf",
+    "type": "FALLBACK",
+    "questionReturned": null,
+    "suggestions": [
+      "Est-ce que les microbes sont vivants ?",
+      "Est-ce que les dents sont des os ?",
+      "Est-ce que le Soleil est une étoile ?"
+    ],
+    "expandedTokens": [],
+    "reason": "FALLBACK_PARTIAL_TOKEN_MATCH"
+  }
+]

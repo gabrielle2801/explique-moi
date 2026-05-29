@@ -1,0 +1,78 @@
+[
+  {
+    "rawText": "Pourquoi il pleut ?",
+    "normalizedText": "pourquoi il pleut",
+    "rawTokens": [
+      "pourquoi",
+      "il",
+      "pleut"
+    ],
+    "filteredTokens": [
+      "pourquoi",
+      "pleut"
+    ],
+    "morphologyTokens": [
+      "pourquoi",
+      "pluie"
+    ],
+    "finalTokens": [
+      "pourquoi",
+      "pluie"
+    ],
+    "detectedPhrases": [],
+    "conceptTokens": [],
+    "anchorToken": "pluie",
+    "queryIntent": "WHY",
+    "tokenWeights": {},
+    "weakTokens": [
+      "pourquoi"
+    ],
+    "strongTokens": [
+      "pluie"
+    ],
+    "expandedTokens": []
+  },
+  {
+    "rawText": "Pourquoi les avions volent ?",
+    "normalizedText": "pourquoi les avions volent",
+    "rawTokens": [
+      "pourquoi",
+      "les",
+      "avions",
+      "volent"
+    ],
+    "filteredTokens": [
+      "pourquoi",
+      "avions",
+      "volent"
+    ],
+    "morphologyTokens": [
+      "pourquoi",
+      "avion",
+      "volent"
+    ],
+    "finalTokens": [
+      "pourquoi",
+      "avion",
+      "volent"
+    ],
+    "detectedPhrases": [],
+    "conceptTokens": [
+      "vol",
+      "avion"
+    ],
+    "anchorToken": "avion",
+    "queryIntent": "WHY",
+    "tokenWeights": {},
+    "weakTokens": [
+      "pourquoi"
+    ],
+    "strongTokens": [
+      "avion",
+      "volent"
+    ],
+    "expandedTokens": [
+      "vol"
+    ]
+  }
+]

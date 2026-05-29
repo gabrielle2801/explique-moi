@@ -1,0 +1,4996 @@
+{
+  "meta": {
+    "inputFile": "C:\\Users\\Xavier\\.gemini\\antigravity\\scratch\\explique-moi\\src\\data\\questions\\export.json",
+    "generatedAt": "2026-03-13T14:51:24.280Z",
+    "totalQuestions": 2400,
+    "totalPairsAnalyzed": 238800,
+    "exportedTopPairs": 200,
+    "thresholds": {
+      "quasiDuplicate": 0.72,
+      "strongCollision": 0.58,
+      "moderateCollision": 0.45
+    }
+  },
+  "topPairs": [
+    {
+      "aId": "geographie_cultures__geographie_cultures_deserts__0800",
+      "bId": "geographie_cultures__geographie_cultures_deserts__0816",
+      "aQuestion": "Pourquoi il y a du sable dans le désert ?",
+      "bQuestion": "Pourquoi il y a des tempêtes de sable dans le désert ?",
+      "category": "geographie_cultures",
+      "subTheme": "geographie_cultures_deserts",
+      "tokenJaccard": 0.75,
+      "stringDice": 0.8089887640449438,
+      "keywordOverlap": 0.5714285714285714,
+      "globalScore": 0.7379614767255217,
+      "sharedTokens": [
+        "pourquoi",
+        "sable",
+        "desert"
+      ],
+      "aOnlyTokens": [],
+      "bOnlyTokens": [
+        "tempete"
+      ],
+      "relation": "QUASI_DUPLICATE"
+    },
+    {
+      "aId": "objets_quotidien__objets_salle_de_bain__1527",
+      "bId": "objets_quotidien__objets_salle_de_bain__1590",
+      "aQuestion": "Pourquoi le rideau de douche colle à la peau ?",
+      "bQuestion": "Pourquoi le rideau de douche se colle sur moi ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_salle_de_bain",
+      "tokenJaccard": 0.6666666666666666,
+      "stringDice": 0.7816091954022989,
+      "keywordOverlap": 0.7142857142857143,
+      "globalScore": 0.7025451559934318,
+      "sharedTokens": [
+        "pourquoi",
+        "rideau",
+        "douche",
+        "colle"
+      ],
+      "aOnlyTokens": [
+        "peau"
+      ],
+      "bOnlyTokens": [
+        "moi"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_outils__1496",
+      "bId": "objets_quotidien__objets_outils__1581",
+      "aQuestion": "Pourquoi le papier de verre gratte ?",
+      "bQuestion": "Pourquoi le papier de verre gratte si fort ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_outils",
+      "tokenJaccard": 0.6666666666666666,
+      "stringDice": 0.8918918918918919,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.672972972972973,
+      "sharedTokens": [
+        "pourquoi",
+        "papier",
+        "verre",
+        "gratte"
+      ],
+      "aOnlyTokens": [],
+      "bOnlyTokens": [
+        "si",
+        "fort"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_arc_en_ciel__1200",
+      "bId": "nature_meteo__nature_meteo_arc_en_ciel__1204",
+      "aQuestion": "Pourquoi il y a un arc-en-ciel dans le ciel ?",
+      "bQuestion": "Pourquoi l'arc-en-ciel a plusieurs couleurs ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_arc_en_ciel",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.6666666666666666,
+      "keywordOverlap": 0.7142857142857143,
+      "globalScore": 0.6338095238095237,
+      "sharedTokens": [
+        "pourquoi",
+        "arc",
+        "ciel"
+      ],
+      "aOnlyTokens": [],
+      "bOnlyTokens": [
+        "plusieur",
+        "couleur"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_arc_en_ciel__1209",
+      "bId": "nature_meteo__nature_meteo_arc_en_ciel__1214",
+      "aQuestion": "Est-ce qu'on peut marcher sur un arc-en-ciel ?",
+      "bQuestion": "Est-ce qu'on peut passer sous un arc-en-ciel ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_arc_en_ciel",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.7906976744186046,
+      "keywordOverlap": 0.5,
+      "globalScore": 0.6326744186046511,
+      "sharedTokens": [
+        "peut",
+        "arc",
+        "ciel"
+      ],
+      "aOnlyTokens": [
+        "marcher"
+      ],
+      "bOnlyTokens": [
+        "passer"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_materiaux__1471",
+      "bId": "objets_quotidien__objets_securite__1545",
+      "aQuestion": "Pourquoi le bois flotte sur l'eau ?",
+      "bQuestion": "Pourquoi la bouée flotte sur l'eau ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_materiaux",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.8615384615384616,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.6316346153846154,
+      "sharedTokens": [
+        "pourquoi",
+        "flotte",
+        "eau"
+      ],
+      "aOnlyTokens": [
+        "bois"
+      ],
+      "bOnlyTokens": [
+        "bouee"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_peau__0302",
+      "bId": "corps_humain__corps_respiration__0332",
+      "aQuestion": "À quoi servent les poils ?",
+      "bQuestion": "À quoi servent les poils dans le nez ?",
+      "category": "corps_humain",
+      "subTheme": "corps_peau",
+      "tokenJaccard": 0.6666666666666666,
+      "stringDice": 0.7931034482758621,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.6316091954022988,
+      "sharedTokens": [
+        "servent",
+        "poil"
+      ],
+      "aOnlyTokens": [],
+      "bOnlyTokens": [
+        "nez"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_jalousie__0469",
+      "bId": "emotions_societe__emotions_societe_jalousie__0478",
+      "aQuestion": "Est-ce qu'on peut arrêter d'être jaloux ?",
+      "bQuestion": "Est-ce qu'on peut être jaloux d'un chien ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_jalousie",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.7792207792207793,
+      "keywordOverlap": 0.5,
+      "globalScore": 0.6298051948051948,
+      "sharedTokens": [
+        "peut",
+        "etre",
+        "jaloux"
+      ],
+      "aOnlyTokens": [
+        "arreter"
+      ],
+      "bOnlyTokens": [
+        "chien"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "espace__espace_jour_nuit__0703",
+      "bId": "espace__espace_jour_nuit__0714",
+      "aQuestion": "Pourquoi il fait noir la nuit ?",
+      "bQuestion": "Pourquoi il fait plus froid la nuit ?",
+      "category": "espace",
+      "subTheme": "espace_jour_nuit",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.7741935483870968,
+      "keywordOverlap": 0.5,
+      "globalScore": 0.6285483870967741,
+      "sharedTokens": [
+        "pourquoi",
+        "fait",
+        "nuit"
+      ],
+      "aOnlyTokens": [
+        "noir"
+      ],
+      "bOnlyTokens": [
+        "froid"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_air_vent__1825",
+      "bId": "sciences__sciences_sons__1967",
+      "aQuestion": "Pourquoi il n'y a pas d'air dans l'espace ?",
+      "bQuestion": "Pourquoi il n'y a pas de bruit dans l'espace ?",
+      "category": "sciences",
+      "subTheme": "sciences_air_vent",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.8433734939759037,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.627093373493976,
+      "sharedTokens": [
+        "pourquoi",
+        "n",
+        "espace"
+      ],
+      "aOnlyTokens": [
+        "air"
+      ],
+      "bOnlyTokens": [
+        "bruit"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_arc_en_ciel__1203",
+      "bId": "nature_meteo__nature_meteo_arc_en_ciel__1209",
+      "aQuestion": "Est-ce qu'on peut toucher un arc-en-ciel ?",
+      "bQuestion": "Est-ce qu'on peut marcher sur un arc-en-ciel ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_arc_en_ciel",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.8536585365853658,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.6234146341463415,
+      "sharedTokens": [
+        "peut",
+        "arc",
+        "ciel"
+      ],
+      "aOnlyTokens": [
+        "toucher"
+      ],
+      "bOnlyTokens": [
+        "marcher"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_photosynthese__1740",
+      "bId": "plantes__plantes_photosynthese__1752",
+      "aQuestion": "Pourquoi les plantes mangent de la lumière ?",
+      "bQuestion": "Pourquoi les plantes ne mangent pas de sandwichs ?",
+      "category": "plantes",
+      "subTheme": "plantes_photosynthese",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.7045454545454546,
+      "keywordOverlap": 0.5714285714285714,
+      "globalScore": 0.6218506493506494,
+      "sharedTokens": [
+        "pourquoi",
+        "plante",
+        "mangent"
+      ],
+      "aOnlyTokens": [
+        "lumiere"
+      ],
+      "bOnlyTokens": [
+        "sandwich"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "espace__espace_fusees__0647",
+      "bId": "espace__espace_meteores__0720",
+      "aQuestion": "Pourquoi les fusées vont si vite ?",
+      "bQuestion": "Pourquoi les étoiles filantes vont si vite ?",
+      "category": "espace",
+      "subTheme": "espace_fusees",
+      "tokenJaccard": 0.6666666666666666,
+      "stringDice": 0.75,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.6208333333333332,
+      "sharedTokens": [
+        "pourquoi",
+        "vont",
+        "si",
+        "vite"
+      ],
+      "aOnlyTokens": [
+        "fusee"
+      ],
+      "bOnlyTokens": [
+        "etoile_filante"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_aimants__1800",
+      "bId": "sciences__sciences_aimants__1801",
+      "aQuestion": "Pourquoi l'aimant colle au frigo ?",
+      "bQuestion": "Pourquoi l'aimant ne colle pas sur le bois ?",
+      "category": "sciences",
+      "subTheme": "sciences_aimants",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.6388888888888888,
+      "keywordOverlap": 0.6666666666666666,
+      "globalScore": 0.6197222222222222,
+      "sharedTokens": [
+        "pourquoi",
+        "aimant",
+        "colle"
+      ],
+      "aOnlyTokens": [
+        "frigo"
+      ],
+      "bOnlyTokens": [
+        "bois"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_arc_en_ciel__1203",
+      "bId": "nature_meteo__nature_meteo_arc_en_ciel__1214",
+      "aQuestion": "Est-ce qu'on peut toucher un arc-en-ciel ?",
+      "bQuestion": "Est-ce qu'on peut passer sous un arc-en-ciel ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_arc_en_ciel",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.8292682926829268,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.6173170731707317,
+      "sharedTokens": [
+        "peut",
+        "arc",
+        "ciel"
+      ],
+      "aOnlyTokens": [
+        "toucher"
+      ],
+      "bOnlyTokens": [
+        "passer"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_amities__0580",
+      "bId": "emotions_societe__emotions_societe_amities__0587",
+      "aQuestion": "Est-ce qu'on peut être ami avec un chat ?",
+      "bQuestion": "Est-ce qu'on peut être ami avec un adulte ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_amities",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.8717948717948718,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.6154487179487179,
+      "sharedTokens": [
+        "peut",
+        "etre",
+        "ami"
+      ],
+      "aOnlyTokens": [
+        "chat"
+      ],
+      "bOnlyTokens": [
+        "adulte"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_monde__1724",
+      "bId": "plantes__plantes_saisons__1789",
+      "aQuestion": "Comment les plantes survivent là où il neige ?",
+      "bQuestion": "Comment les graines survivent sous la neige ?",
+      "category": "plantes",
+      "subTheme": "plantes_monde",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.7529411764705882,
+      "keywordOverlap": 0.42857142857142855,
+      "globalScore": 0.6125210084033613,
+      "sharedTokens": [
+        "comment",
+        "survivent",
+        "neige"
+      ],
+      "aOnlyTokens": [
+        "plante"
+      ],
+      "bOnlyTokens": [
+        "graine"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_photosynthese__1740",
+      "bId": "plantes__plantes_photosynthese__1759",
+      "aQuestion": "Pourquoi les plantes mangent de la lumière ?",
+      "bQuestion": "Pourquoi les animaux ne mangent pas de lumière ?",
+      "category": "plantes",
+      "subTheme": "plantes_photosynthese",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.7674418604651163,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.6081104651162791,
+      "sharedTokens": [
+        "pourquoi",
+        "mangent",
+        "lumiere"
+      ],
+      "aOnlyTokens": [
+        "plante"
+      ],
+      "bOnlyTokens": [
+        "animal"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_tristesse__0559",
+      "bId": "emotions_societe__emotions_societe_tristesse__0573",
+      "aQuestion": "Pourquoi on pleure quand on a de la peine ?",
+      "bQuestion": "Pourquoi on soupire quand on a de la peine ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_tristesse",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.8641975308641975,
+      "keywordOverlap": 0.2,
+      "globalScore": 0.6060493827160494,
+      "sharedTokens": [
+        "pourquoi",
+        "quand",
+        "peine"
+      ],
+      "aOnlyTokens": [
+        "pleure"
+      ],
+      "bOnlyTokens": [
+        "soupire"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_air_vent__1830",
+      "bId": "sciences__sciences_eau_etats__1860",
+      "aQuestion": "Comment les poissons respirent sous l'eau ?",
+      "bQuestion": "Comment on pourrait respirer sous l'eau ?",
+      "category": "sciences",
+      "subTheme": "sciences_air_vent",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.717948717948718,
+      "keywordOverlap": 0.42857142857142855,
+      "globalScore": 0.6037728937728938,
+      "sharedTokens": [
+        "comment",
+        "respirer",
+        "eau"
+      ],
+      "aOnlyTokens": [
+        "poisson"
+      ],
+      "bOnlyTokens": [
+        "pourrait"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "histoire__histoire_prehistoire__1140",
+      "bId": "histoire__histoire_prehistoire__1142",
+      "aQuestion": "Pourquoi les hommes préhistoriques vivaient dans des grottes ?",
+      "bQuestion": "Pourquoi les hommes préhistoriques dessinaient sur les murs des grottes ?",
+      "category": "histoire",
+      "subTheme": "histoire_prehistoire",
+      "tokenJaccard": 0.5714285714285714,
+      "stringDice": 0.8062015503875969,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.600657530454042,
+      "sharedTokens": [
+        "pourquoi",
+        "homme",
+        "prehistorique",
+        "grotte"
+      ],
+      "aOnlyTokens": [
+        "vivaient"
+      ],
+      "bOnlyTokens": [
+        "dessinaient",
+        "murs"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_muscles_os__0280",
+      "bId": "corps_humain__corps_muscles_os__0282",
+      "aQuestion": "Pourquoi on a des os ?",
+      "bQuestion": "Pourquoi les os sont durs ?",
+      "category": "corps_humain",
+      "subTheme": "corps_muscles_os",
+      "tokenJaccard": 0.6666666666666666,
+      "stringDice": 0.6511627906976745,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.6002906976744186,
+      "sharedTokens": [
+        "pourquoi",
+        "os"
+      ],
+      "aOnlyTokens": [],
+      "bOnlyTokens": [
+        "durs"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_photosynthese__1740",
+      "bId": "plantes__plantes_photosynthese__1747",
+      "aQuestion": "Pourquoi les plantes mangent de la lumière ?",
+      "bQuestion": "Pourquoi les plantes meurent sans lumière ?",
+      "category": "plantes",
+      "subTheme": "plantes_photosynthese",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7901234567901234,
+      "keywordOverlap": 0.6666666666666666,
+      "globalScore": 0.5975308641975309,
+      "sharedTokens": [
+        "pourquoi",
+        "plante",
+        "lumiere"
+      ],
+      "aOnlyTokens": [
+        "mangent"
+      ],
+      "bOnlyTokens": [
+        "meurent",
+        "sans"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "espace__espace_astronautes__0605",
+      "bId": "espace__espace_astronautes__0606",
+      "aQuestion": "Comment les astronautes dorment dans l'espace ?",
+      "bQuestion": "Comment les astronautes respirent dans l'espace ?",
+      "category": "espace",
+      "subTheme": "espace_astronautes",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.8666666666666667,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.5933333333333334,
+      "sharedTokens": [
+        "comment",
+        "astronaute",
+        "espace"
+      ],
+      "aOnlyTokens": [
+        "dormir"
+      ],
+      "bOnlyTokens": [
+        "respirer"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_fleurs__1650",
+      "bId": "plantes__plantes_fleurs__1652",
+      "aQuestion": "Pourquoi le milieu des fleurs est jaune ?",
+      "bQuestion": "Pourquoi il y a de la poussière jaune sur les fleurs ?",
+      "category": "plantes",
+      "subTheme": "plantes_fleurs",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.6292134831460674,
+      "keywordOverlap": 0.5,
+      "globalScore": 0.5923033707865168,
+      "sharedTokens": [
+        "pourquoi",
+        "fleur",
+        "jaune"
+      ],
+      "aOnlyTokens": [
+        "milieu"
+      ],
+      "bOnlyTokens": [
+        "poussiere"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_pluie__1280",
+      "bId": "nature_meteo__nature_meteo_pluie__1288",
+      "aQuestion": "Pourquoi il pleut de l'eau ?",
+      "bQuestion": "Pourquoi il ne pleut jamais de l'eau salée ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_pluie",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.7575757575757576,
+      "keywordOverlap": 0.2857142857142857,
+      "globalScore": 0.5922510822510821,
+      "sharedTokens": [
+        "pourquoi",
+        "pleut",
+        "eau"
+      ],
+      "aOnlyTokens": [],
+      "bOnlyTokens": [
+        "jamai",
+        "salee"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_aimants__1804",
+      "bId": "sciences__sciences_aimants__1810",
+      "aQuestion": "Comment un aimant marche sous l'eau ?",
+      "bQuestion": "Comment marche la boussole avec son aimant ?",
+      "category": "sciences",
+      "subTheme": "sciences_aimants",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.6933333333333334,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.5895833333333333,
+      "sharedTokens": [
+        "comment",
+        "aimant",
+        "marche"
+      ],
+      "aOnlyTokens": [
+        "eau"
+      ],
+      "bOnlyTokens": [
+        "boussole"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "espace__espace_fusees__0650",
+      "bId": "espace__espace_soleil_lune__0785",
+      "aQuestion": "Est-ce qu'une fusée peut aller sur le Soleil ?",
+      "bQuestion": "Est-ce qu'on peut aller sur le Soleil en vaisseau ?",
+      "category": "espace",
+      "subTheme": "espace_fusees",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.7472527472527473,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.5843131868131868,
+      "sharedTokens": [
+        "peut",
+        "aller",
+        "soleil"
+      ],
+      "aOnlyTokens": [
+        "fusee"
+      ],
+      "bOnlyTokens": [
+        "vaisseau"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_recyclage__1511",
+      "bId": "objets_quotidien__objets_recyclage__1513",
+      "aQuestion": "Comment on recycle le vieux carton ?",
+      "bQuestion": "Comment on recycle les vieux vêtements ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_recyclage",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.7428571428571429,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.5832142857142857,
+      "sharedTokens": [
+        "comment",
+        "recycle",
+        "vieux"
+      ],
+      "aOnlyTokens": [
+        "carton"
+      ],
+      "bOnlyTokens": [
+        "vetement"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "geographie_cultures__geographie_cultures_ecoles_monde__0828",
+      "bId": "geographie_cultures__geographie_cultures_fetes__0848",
+      "aQuestion": "Comment sont les classes dans les pays où il fait très froid ?",
+      "bQuestion": "Comment on fait la fête dehors dans les pays très froids ?",
+      "category": "geographie_cultures",
+      "subTheme": "geographie_cultures_ecoles_monde",
+      "tokenJaccard": 0.625,
+      "stringDice": 0.7192982456140351,
+      "keywordOverlap": 0.18181818181818182,
+      "globalScore": 0.582097288676236,
+      "sharedTokens": [
+        "comment",
+        "pays",
+        "fait",
+        "tres",
+        "froid"
+      ],
+      "aOnlyTokens": [
+        "classe"
+      ],
+      "bOnlyTokens": [
+        "fete",
+        "dehor"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "espace__espace_saisons__0765",
+      "bId": "espace__espace_saisons__0771",
+      "aQuestion": "Est-ce qu'il y a des saisons dans les autres pays ?",
+      "bQuestion": "Est-ce qu'il y a des saisons sur les autres planètes ?",
+      "category": "espace",
+      "subTheme": "espace_saisons",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.8282828282828283,
+      "keywordOverlap": 0.5,
+      "globalScore": 0.582070707070707,
+      "sharedTokens": [
+        "saison",
+        "autre"
+      ],
+      "aOnlyTokens": [
+        "pays"
+      ],
+      "bOnlyTokens": [
+        "planete"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_air_vent__1833",
+      "bId": "sciences__sciences_lumiere_couleurs__1922",
+      "aQuestion": "Pourquoi on ne peut pas attraper le vent ?",
+      "bQuestion": "Pourquoi on ne peut pas attraper la lumière ?",
+      "category": "sciences",
+      "subTheme": "sciences_air_vent",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.8148148148148148,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.5803703703703704,
+      "sharedTokens": [
+        "pourquoi",
+        "peut",
+        "attraper"
+      ],
+      "aOnlyTokens": [
+        "vent"
+      ],
+      "bOnlyTokens": [
+        "lumiere"
+      ],
+      "relation": "STRONG_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_digestion__0250",
+      "bId": "corps_humain__corps_peau__0304",
+      "aQuestion": "Pourquoi le caca change de couleur ?",
+      "bQuestion": "Pourquoi la peau change de couleur ?",
+      "category": "corps_humain",
+      "subTheme": "corps_digestion",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.8181818181818182,
+      "keywordOverlap": 0.09090909090909091,
+      "globalScore": 0.5781818181818182,
+      "sharedTokens": [
+        "pourquoi",
+        "change",
+        "couleur"
+      ],
+      "aOnlyTokens": [
+        "caca"
+      ],
+      "bOnlyTokens": [
+        "peau"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_arc_en_ciel__1200",
+      "bId": "nature_meteo__nature_meteo_arc_en_ciel__1215",
+      "aQuestion": "Pourquoi il y a un arc-en-ciel dans le ciel ?",
+      "bQuestion": "Pourquoi l'arc-en-ciel ne tombe pas par terre ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_arc_en_ciel",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.5581395348837209,
+      "keywordOverlap": 0.5,
+      "globalScore": 0.5745348837209302,
+      "sharedTokens": [
+        "pourquoi",
+        "arc",
+        "ciel"
+      ],
+      "aOnlyTokens": [],
+      "bOnlyTokens": [
+        "tombe",
+        "terre"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "animaux__animaux_sauvage__0163",
+      "bId": "animaux__animaux_savane__0183",
+      "aQuestion": "Pourquoi le tigre a des rayures ?",
+      "bQuestion": "Pourquoi le zèbre a des rayures ?",
+      "category": "animaux",
+      "subTheme": "animaux_sauvage",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.8666666666666667,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.5729166666666666,
+      "sharedTokens": [
+        "pourquoi",
+        "rayure"
+      ],
+      "aOnlyTokens": [
+        "tigre"
+      ],
+      "bOnlyTokens": [
+        "zebre"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_microbes__0261",
+      "bId": "corps_humain__corps_microbes__0275",
+      "aQuestion": "Comment les microbes entrent dans le corps ?",
+      "bQuestion": "Comment les microbes entrent par un bobo ?",
+      "category": "corps_humain",
+      "subTheme": "corps_microbes",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.7,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.5724999999999999,
+      "sharedTokens": [
+        "comment",
+        "microbe",
+        "entrent"
+      ],
+      "aOnlyTokens": [
+        "corp"
+      ],
+      "bOnlyTokens": [
+        "bobo"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_cuisine__1411",
+      "bId": "objets_quotidien__objets_maison__1460",
+      "aQuestion": "Pourquoi l'éponge garde l'eau ?",
+      "bQuestion": "Pourquoi la gouttière garde l'eau ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_cuisine",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.7,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.5724999999999999,
+      "sharedTokens": [
+        "pourquoi",
+        "garde",
+        "eau"
+      ],
+      "aOnlyTokens": [
+        "eponge"
+      ],
+      "bOnlyTokens": [
+        "gouttiere"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "geographie_cultures__geographie_cultures_montagnes__0881",
+      "bId": "geographie_cultures__geographie_cultures_montagnes__0887",
+      "aQuestion": "Pourquoi il y a de la neige tout en haut des montagnes ?",
+      "bQuestion": "Pourquoi les arbres ne poussent pas tout en haut des montagnes ?",
+      "category": "geographie_cultures",
+      "subTheme": "geographie_cultures_montagnes",
+      "tokenJaccard": 0.5714285714285714,
+      "stringDice": 0.6842105263157895,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.5701597744360902,
+      "sharedTokens": [
+        "pourquoi",
+        "tout",
+        "haut",
+        "montagne"
+      ],
+      "aOnlyTokens": [
+        "neige"
+      ],
+      "bOnlyTokens": [
+        "arbre",
+        "poussent"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_microbes__0261",
+      "bId": "corps_humain__corps_microbes__0268",
+      "aQuestion": "Comment les microbes entrent dans le corps ?",
+      "bQuestion": "Comment le corps tue les microbes ?",
+      "category": "corps_humain",
+      "subTheme": "corps_microbes",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.7671232876712328,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.5684474885844749,
+      "sharedTokens": [
+        "comment",
+        "microbe",
+        "corp"
+      ],
+      "aOnlyTokens": [
+        "entrent"
+      ],
+      "bOnlyTokens": [
+        "tue"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_fruits_legumes__1675",
+      "bId": "plantes__plantes_monde__1721",
+      "aQuestion": "Comment les ananas poussent sur la plante ?",
+      "bQuestion": "Comment les plantes poussent dans le désert ?",
+      "category": "plantes",
+      "subTheme": "plantes_fruits_legumes",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.7073170731707317,
+      "keywordOverlap": 0.2,
+      "globalScore": 0.566829268292683,
+      "sharedTokens": [
+        "comment",
+        "poussent",
+        "plante"
+      ],
+      "aOnlyTokens": [
+        "anana"
+      ],
+      "bOnlyTokens": [
+        "desert"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_saisons__0760",
+      "bId": "espace__espace_saisons__0766",
+      "aQuestion": "Pourquoi il fait froid en hiver et chaud en été ?",
+      "bQuestion": "Pourquoi il fait chaud en Australie quand on est en hiver ?",
+      "category": "espace",
+      "subTheme": "espace_saisons",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7058823529411765,
+      "keywordOverlap": 0.5714285714285714,
+      "globalScore": 0.5621848739495798,
+      "sharedTokens": [
+        "pourquoi",
+        "fait",
+        "hiver",
+        "chaud"
+      ],
+      "aOnlyTokens": [
+        "froid",
+        "ete"
+      ],
+      "bOnlyTokens": [
+        "australie",
+        "quand"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_graines__1682",
+      "bId": "plantes__plantes_graines__1696",
+      "aQuestion": "Pourquoi les graines ont besoin d'eau pour sortir ?",
+      "bQuestion": "Pourquoi les graines ont besoin de terre ?",
+      "category": "plantes",
+      "subTheme": "plantes_graines",
+      "tokenJaccard": 0.5714285714285714,
+      "stringDice": 0.735632183908046,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.5600985221674876,
+      "sharedTokens": [
+        "pourquoi",
+        "graine",
+        "ont",
+        "besoin"
+      ],
+      "aOnlyTokens": [
+        "eau",
+        "sortir"
+      ],
+      "bOnlyTokens": [
+        "terre"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_etoiles__0636",
+      "bId": "espace__espace_galaxies__0661",
+      "aQuestion": "Comment les étoiles tiennent dans le ciel ?",
+      "bQuestion": "Comment les étoiles tiennent ensemble dans une galaxie ?",
+      "category": "espace",
+      "subTheme": "espace_etoiles",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7741935483870968,
+      "keywordOverlap": 0.42857142857142855,
+      "globalScore": 0.5578341013824885,
+      "sharedTokens": [
+        "comment",
+        "etoile",
+        "tiennent"
+      ],
+      "aOnlyTokens": [
+        "ciel"
+      ],
+      "bOnlyTokens": [
+        "ensemble",
+        "galaxie"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_microbes__0276",
+      "bId": "corps_humain__corps_sport_sante__0381",
+      "aQuestion": "Pourquoi on ne doit pas manger par terre ?",
+      "bQuestion": "Pourquoi on doit manger des légumes ?",
+      "category": "corps_humain",
+      "subTheme": "corps_microbes",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.6575342465753424,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.5577168949771689,
+      "sharedTokens": [
+        "pourquoi",
+        "doit",
+        "manger"
+      ],
+      "aOnlyTokens": [
+        "terre"
+      ],
+      "bOnlyTokens": [
+        "legume"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_arc_en_ciel__1200",
+      "bId": "nature_meteo__nature_meteo_arc_en_ciel__1206",
+      "aQuestion": "Pourquoi il y a un arc-en-ciel dans le ciel ?",
+      "bQuestion": "Pourquoi l'arc-en-ciel est toujours courbé ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_arc_en_ciel",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.5783132530120482,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.5545783132530121,
+      "sharedTokens": [
+        "pourquoi",
+        "arc",
+        "ciel"
+      ],
+      "aOnlyTokens": [],
+      "bOnlyTokens": [
+        "toujour",
+        "courbe"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_arc_en_ciel__1203",
+      "bId": "nature_meteo__nature_meteo_arc_en_ciel__1219",
+      "aQuestion": "Est-ce qu'on peut toucher un arc-en-ciel ?",
+      "bQuestion": "Est-ce qu'on peut fabriquer un arc-en-ciel à la maison ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_arc_en_ciel",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.717391304347826,
+      "keywordOverlap": 0.5,
+      "globalScore": 0.5543478260869564,
+      "sharedTokens": [
+        "peut",
+        "arc",
+        "ciel"
+      ],
+      "aOnlyTokens": [
+        "toucher"
+      ],
+      "bOnlyTokens": [
+        "fabriquer",
+        "maison"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_monde__1723",
+      "bId": "plantes__plantes_photosynthese__1746",
+      "aQuestion": "Est-ce que les plantes mangent des mouches ?",
+      "bQuestion": "Est-ce que les plantes mangent de la terre ?",
+      "category": "plantes",
+      "subTheme": "plantes_monde",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7804878048780488,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.5513719512195122,
+      "sharedTokens": [
+        "plante",
+        "mangent"
+      ],
+      "aOnlyTokens": [
+        "mouche"
+      ],
+      "bOnlyTokens": [
+        "terre"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_moteurs__2280",
+      "bId": "transports__transports_voiture__2381",
+      "aQuestion": "Comment le moteur fait tourner les roues ?",
+      "bQuestion": "Comment le volant fait tourner les roues devant ?",
+      "category": "transports",
+      "subTheme": "transports_moteurs",
+      "tokenJaccard": 0.5714285714285714,
+      "stringDice": 0.7529411764705882,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.5477591036414565,
+      "sharedTokens": [
+        "comment",
+        "fait",
+        "tourner",
+        "roue"
+      ],
+      "aOnlyTokens": [
+        "moteur"
+      ],
+      "bOnlyTokens": [
+        "volant",
+        "devant"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_air_vent__1822",
+      "bId": "sciences__sciences_sons__1966",
+      "aQuestion": "Où va le vent quand il s'arrête de souffler ?",
+      "bQuestion": "Où va le son quand on s'arrête de parler ?",
+      "category": "sciences",
+      "subTheme": "sciences_air_vent",
+      "tokenJaccard": 0.5714285714285714,
+      "stringDice": 0.7407407407407407,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.5447089947089947,
+      "sharedTokens": [
+        "va",
+        "quand",
+        "s",
+        "arrete"
+      ],
+      "aOnlyTokens": [
+        "vent",
+        "souffler"
+      ],
+      "bOnlyTokens": [
+        "parler"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_muscles_os__0292",
+      "bId": "corps_humain__corps_sport_sante__0385",
+      "aQuestion": "Comment on devient plus fort ?",
+      "bQuestion": "Comment on devient plus souple ?",
+      "category": "corps_humain",
+      "subTheme": "corps_muscles_os",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.8214285714285714,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.5428571428571428,
+      "sharedTokens": [
+        "comment",
+        "devient"
+      ],
+      "aOnlyTokens": [
+        "fort"
+      ],
+      "bOnlyTokens": [
+        "souple"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_chaleur_froid__1845",
+      "bId": "sciences__sciences_eau_etats__1866",
+      "aQuestion": "Pourquoi l'eau bout quand on la chauffe ?",
+      "bQuestion": "Pourquoi ça fait des bulles quand l'eau bout ?",
+      "category": "sciences",
+      "subTheme": "sciences_chaleur_froid",
+      "tokenJaccard": 0.5714285714285714,
+      "stringDice": 0.6666666666666666,
+      "keywordOverlap": 0.2,
+      "globalScore": 0.5395238095238095,
+      "sharedTokens": [
+        "pourquoi",
+        "eau",
+        "bout",
+        "quand"
+      ],
+      "aOnlyTokens": [
+        "chauffer"
+      ],
+      "bOnlyTokens": [
+        "fait",
+        "bulle"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_arc_en_ciel__1201",
+      "bId": "nature_meteo__nature_meteo_orage__1261",
+      "aQuestion": "Comment se fabrique l'arc-en-ciel ?",
+      "bQuestion": "Comment se fabrique la foudre dans le ciel ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_arc_en_ciel",
+      "tokenJaccard": 0.6,
+      "stringDice": 0.6575342465753424,
+      "keywordOverlap": 0.09090909090909091,
+      "globalScore": 0.5380199252801993,
+      "sharedTokens": [
+        "comment",
+        "fabrique",
+        "ciel"
+      ],
+      "aOnlyTokens": [
+        "arc"
+      ],
+      "bOnlyTokens": [
+        "foudre"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_chaleur_froid__1845",
+      "bId": "sciences__sciences_eau_etats__1988",
+      "aQuestion": "Pourquoi l'eau bout quand on la chauffe ?",
+      "bQuestion": "Pourquoi l'eau des pâtes déborde quand elle bout ?",
+      "category": "sciences",
+      "subTheme": "sciences_chaleur_froid",
+      "tokenJaccard": 0.5714285714285714,
+      "stringDice": 0.5647058823529412,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.5340336134453781,
+      "sharedTokens": [
+        "pourquoi",
+        "eau",
+        "bout",
+        "quand"
+      ],
+      "aOnlyTokens": [
+        "chauffer"
+      ],
+      "bOnlyTokens": [
+        "pate",
+        "deborde"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_arc_en_ciel__1209",
+      "bId": "nature_meteo__nature_meteo_arc_en_ciel__1219",
+      "aQuestion": "Est-ce qu'on peut marcher sur un arc-en-ciel ?",
+      "bQuestion": "Est-ce qu'on peut fabriquer un arc-en-ciel à la maison ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_arc_en_ciel",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7291666666666666,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.5322916666666667,
+      "sharedTokens": [
+        "peut",
+        "arc",
+        "ciel"
+      ],
+      "aOnlyTokens": [
+        "marcher"
+      ],
+      "bOnlyTokens": [
+        "fabriquer",
+        "maison"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "technologies__technologies_gps__2067",
+      "bId": "technologies__technologies_gps__2072",
+      "aQuestion": "Comment le satellite fait pour nous voir d'en haut ?",
+      "bQuestion": "Comment le satellite fait pour parler au GPS ?",
+      "category": "technologies",
+      "subTheme": "technologies_gps",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.6956521739130435,
+      "keywordOverlap": 0.6666666666666666,
+      "globalScore": 0.531055900621118,
+      "sharedTokens": [
+        "comment",
+        "satellite",
+        "fait"
+      ],
+      "aOnlyTokens": [
+        "voir",
+        "haut"
+      ],
+      "bOnlyTokens": [
+        "parler",
+        "gps"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_etoiles__0634",
+      "bId": "espace__espace_jour_nuit__0719",
+      "aQuestion": "Pourquoi on voit mieux les étoiles à la campagne ?",
+      "bQuestion": "Pourquoi on ne voit pas les étoiles le jour ?",
+      "category": "espace",
+      "subTheme": "espace_etoiles",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6966292134831461,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.5304073033707866,
+      "sharedTokens": [
+        "pourquoi",
+        "voit",
+        "etoile"
+      ],
+      "aOnlyTokens": [
+        "mieux",
+        "campagne"
+      ],
+      "bOnlyTokens": [
+        "jour"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_jalousie__0463",
+      "bId": "emotions_societe__emotions_societe_jalousie__0469",
+      "aQuestion": "Est-ce qu'on peut être jaloux de son meilleur ami ?",
+      "bQuestion": "Est-ce qu'on peut arrêter d'être jaloux ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_jalousie",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7209302325581395,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.5302325581395348,
+      "sharedTokens": [
+        "peut",
+        "etre",
+        "jaloux"
+      ],
+      "aOnlyTokens": [
+        "meilleur",
+        "ami"
+      ],
+      "bOnlyTokens": [
+        "arreter"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "geographie_cultures__geographie_cultures_deserts__0803",
+      "bId": "geographie_cultures__geographie_cultures_deserts__0808",
+      "aQuestion": "Pourquoi il fait si chaud dans le désert ?",
+      "bQuestion": "Pourquoi la nuit il fait froid dans le désert ?",
+      "category": "geographie_cultures",
+      "subTheme": "geographie_cultures_deserts",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7469879518072289,
+      "keywordOverlap": 0.5714285714285714,
+      "globalScore": 0.5296041308089501,
+      "sharedTokens": [
+        "pourquoi",
+        "fait",
+        "desert"
+      ],
+      "aOnlyTokens": [
+        "si",
+        "chaud"
+      ],
+      "bOnlyTokens": [
+        "nuit",
+        "froid"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_astronautes__0600",
+      "bId": "espace__espace_astronautes__0606",
+      "aQuestion": "Comment les astronautes font pipi dans l'espace ?",
+      "bQuestion": "Comment les astronautes respirent dans l'espace ?",
+      "category": "espace",
+      "subTheme": "espace_astronautes",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.8478260869565217,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.5286231884057971,
+      "sharedTokens": [
+        "comment",
+        "astronaute",
+        "espace"
+      ],
+      "aOnlyTokens": [
+        "font",
+        "pipi"
+      ],
+      "bOnlyTokens": [
+        "respirer"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_eau_etats__1855",
+      "bId": "sciences__sciences_eau_etats__1861",
+      "aQuestion": "Comment l'eau devient de la neige ?",
+      "bQuestion": "Comment l'eau de la mer devient salée ?",
+      "category": "sciences",
+      "subTheme": "sciences_eau_etats",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7941176470588235,
+      "keywordOverlap": 0.2,
+      "globalScore": 0.5285294117647059,
+      "sharedTokens": [
+        "comment",
+        "eau",
+        "devient"
+      ],
+      "aOnlyTokens": [
+        "neige"
+      ],
+      "bOnlyTokens": [
+        "mer",
+        "salee"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_jalousie__0463",
+      "bId": "emotions_societe__emotions_societe_jalousie__0478",
+      "aQuestion": "Est-ce qu'on peut être jaloux de son meilleur ami ?",
+      "bQuestion": "Est-ce qu'on peut être jaloux d'un chien ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_jalousie",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7126436781609196,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.5281609195402299,
+      "sharedTokens": [
+        "peut",
+        "etre",
+        "jaloux"
+      ],
+      "aOnlyTokens": [
+        "meilleur",
+        "ami"
+      ],
+      "bOnlyTokens": [
+        "chien"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_astronautes__0600",
+      "bId": "espace__espace_astronautes__0605",
+      "aQuestion": "Comment les astronautes font pipi dans l'espace ?",
+      "bQuestion": "Comment les astronautes dorment dans l'espace ?",
+      "category": "espace",
+      "subTheme": "espace_astronautes",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.8444444444444444,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.5277777777777778,
+      "sharedTokens": [
+        "comment",
+        "astronaute",
+        "espace"
+      ],
+      "aOnlyTokens": [
+        "font",
+        "pipi"
+      ],
+      "bOnlyTokens": [
+        "dormir"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_arc_en_ciel__1214",
+      "bId": "nature_meteo__nature_meteo_arc_en_ciel__1219",
+      "aQuestion": "Est-ce qu'on peut passer sous un arc-en-ciel ?",
+      "bQuestion": "Est-ce qu'on peut fabriquer un arc-en-ciel à la maison ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_arc_en_ciel",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7083333333333334,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.5270833333333333,
+      "sharedTokens": [
+        "peut",
+        "arc",
+        "ciel"
+      ],
+      "aOnlyTokens": [
+        "passer"
+      ],
+      "bOnlyTokens": [
+        "fabriquer",
+        "maison"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_arbres__1607",
+      "bId": "plantes__plantes_monde__1738",
+      "aQuestion": "Est-ce que les arbres se parlent entre eux ?",
+      "bQuestion": "Est-ce que les forêts se parlent entre elles ?",
+      "category": "plantes",
+      "subTheme": "plantes_arbres",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.8333333333333334,
+      "keywordOverlap": 0.5,
+      "globalScore": 0.5233333333333333,
+      "sharedTokens": [
+        "parlent",
+        "entre"
+      ],
+      "aOnlyTokens": [
+        "arbre",
+        "eux"
+      ],
+      "bOnlyTokens": [
+        "foret"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "animaux__animaux_marins__0084",
+      "bId": "animaux__animaux_polaire__0124",
+      "aQuestion": "Où va le dauphin pour dormir dans l'eau ?",
+      "bQuestion": "Où va le morse pour dormir dans l'eau froide ?",
+      "category": "animaux",
+      "subTheme": "animaux_marins",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7407407407407407,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.5226851851851851,
+      "sharedTokens": [
+        "va",
+        "dormir",
+        "eau"
+      ],
+      "aOnlyTokens": [
+        "dauphin"
+      ],
+      "bOnlyTokens": [
+        "morse",
+        "froide"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_arbres__1605",
+      "bId": "plantes__plantes_monde__1737",
+      "aQuestion": "Pourquoi certains arbres restent verts en hiver ?",
+      "bQuestion": "Pourquoi les arbres tropicaux restent verts ?",
+      "category": "plantes",
+      "subTheme": "plantes_arbres",
+      "tokenJaccard": 0.5714285714285714,
+      "stringDice": 0.6590909090909091,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.5226298701298701,
+      "sharedTokens": [
+        "pourquoi",
+        "arbre",
+        "restent",
+        "vert"
+      ],
+      "aOnlyTokens": [
+        "certain",
+        "hiver"
+      ],
+      "bOnlyTokens": [
+        "tropicaux"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_photosynthese__1744",
+      "bId": "plantes__plantes_photosynthese__1758",
+      "aQuestion": "Comment le soleil aide les plantes à grandir ?",
+      "bQuestion": "Comment le soleil donne des forces aux plantes ?",
+      "category": "plantes",
+      "subTheme": "plantes_photosynthese",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.6818181818181818,
+      "keywordOverlap": 0.625,
+      "globalScore": 0.5213474025974025,
+      "sharedTokens": [
+        "comment",
+        "soleil",
+        "plante"
+      ],
+      "aOnlyTokens": [
+        "aide",
+        "grandir"
+      ],
+      "bOnlyTokens": [
+        "donne",
+        "force"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_tristesse__0559",
+      "bId": "emotions_societe__emotions_societe_amities__0598",
+      "aQuestion": "Pourquoi on pleure quand on a de la peine ?",
+      "bQuestion": "Pourquoi on pleure quand un copain déménage ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_tristesse",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6829268292682927,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.5207317073170732,
+      "sharedTokens": [
+        "pourquoi",
+        "pleure",
+        "quand"
+      ],
+      "aOnlyTokens": [
+        "peine"
+      ],
+      "bOnlyTokens": [
+        "copain",
+        "demenage"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_rivieres_mer__1301",
+      "bId": "nature_meteo__nature_meteo_rivieres_mer__1312",
+      "aQuestion": "Comment l'eau fait pour arriver dans le lit de la rivière ?",
+      "bQuestion": "Comment l'eau de la rivière fait pour creuser la terre ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_rivieres_mer",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7522935779816514,
+      "keywordOverlap": 0.2,
+      "globalScore": 0.5180733944954129,
+      "sharedTokens": [
+        "comment",
+        "eau",
+        "fait",
+        "riviere"
+      ],
+      "aOnlyTokens": [
+        "arriver",
+        "lit"
+      ],
+      "bOnlyTokens": [
+        "creuser",
+        "terre"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_cuisine__1416",
+      "bId": "objets_quotidien__objets_materiaux__1479",
+      "aQuestion": "Pourquoi le verre se casse ?",
+      "bQuestion": "Pourquoi la céramique se casse vite ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_cuisine",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.711864406779661,
+      "keywordOverlap": 0.6666666666666666,
+      "globalScore": 0.5179661016949152,
+      "sharedTokens": [
+        "pourquoi",
+        "casse"
+      ],
+      "aOnlyTokens": [
+        "verre"
+      ],
+      "bOnlyTokens": [
+        "ceramique",
+        "vite"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_fruits_legumes__1674",
+      "bId": "plantes__plantes_racines__1775",
+      "aQuestion": "Pourquoi les pêches ont des poils ?",
+      "bQuestion": "Pourquoi les racines ont des petits poils ?",
+      "category": "plantes",
+      "subTheme": "plantes_fruits_legumes",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.8055555555555556,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.5163888888888889,
+      "sharedTokens": [
+        "pourquoi",
+        "ont",
+        "poil"
+      ],
+      "aOnlyTokens": [
+        "peche"
+      ],
+      "bOnlyTokens": [
+        "racine",
+        "petit"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_vent__1360",
+      "bId": "nature_meteo__nature_meteo_vent__1366",
+      "aQuestion": "Pourquoi il y a du vent dans l'air ?",
+      "bQuestion": "Pourquoi l'air chaud aide à faire du vent ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_vent",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6027397260273972,
+      "keywordOverlap": 0.42857142857142855,
+      "globalScore": 0.5149706457925636,
+      "sharedTokens": [
+        "pourquoi",
+        "vent",
+        "air"
+      ],
+      "aOnlyTokens": [],
+      "bOnlyTokens": [
+        "chaud",
+        "aide",
+        "faire"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_jardin__1715",
+      "bId": "plantes__plantes_monde__1721",
+      "aQuestion": "Comment les plantes poussent à travers le goudron ?",
+      "bQuestion": "Comment les plantes poussent dans le désert ?",
+      "category": "plantes",
+      "subTheme": "plantes_jardin",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7333333333333333,
+      "keywordOverlap": 0.2,
+      "globalScore": 0.5133333333333333,
+      "sharedTokens": [
+        "comment",
+        "plante",
+        "poussent"
+      ],
+      "aOnlyTokens": [
+        "traver",
+        "goudron"
+      ],
+      "bOnlyTokens": [
+        "desert"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_avion__2203",
+      "bId": "transports__transports_moteurs__2284",
+      "aQuestion": "Pourquoi l'avion fait autant de bruit ?",
+      "bQuestion": "Pourquoi le moteur fait du bruit ?",
+      "category": "transports",
+      "subTheme": "transports_avion",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6268656716417911,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.5129664179104477,
+      "sharedTokens": [
+        "pourquoi",
+        "fait",
+        "bruit"
+      ],
+      "aOnlyTokens": [
+        "avion",
+        "autant"
+      ],
+      "bOnlyTokens": [
+        "moteur"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_train__2340",
+      "bId": "transports__transports_train__2346",
+      "aQuestion": "Comment le train reste sur les rails ?",
+      "bQuestion": "Comment on fait changer le train de rail ?",
+      "category": "transports",
+      "subTheme": "transports_train",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.5945945945945946,
+      "keywordOverlap": 0.42857142857142855,
+      "globalScore": 0.5129343629343629,
+      "sharedTokens": [
+        "comment",
+        "train",
+        "rail"
+      ],
+      "aOnlyTokens": [
+        "reste"
+      ],
+      "bOnlyTokens": [
+        "fait",
+        "changer"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_colere__0416",
+      "bId": "emotions_societe__emotions_societe_jalousie__0466",
+      "aQuestion": "Pourquoi on ne peut pas toujours avoir ce qu'on veut ?",
+      "bQuestion": "Pourquoi on veut toujours ce qu'on n'a pas ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_colere",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.8478260869565217,
+      "keywordOverlap": 0,
+      "globalScore": 0.5119565217391304,
+      "sharedTokens": [
+        "pourquoi",
+        "toujour",
+        "veut"
+      ],
+      "aOnlyTokens": [
+        "peut",
+        "avoir"
+      ],
+      "bOnlyTokens": [
+        "n"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_avion__2201",
+      "bId": "transports__transports_avion__2215",
+      "aQuestion": "Comment l'avion fait pour reculer ?",
+      "bQuestion": "Comment l'avion fait pour voler dans les nuages ?",
+      "category": "transports",
+      "subTheme": "transports_avion",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6923076923076923,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.510576923076923,
+      "sharedTokens": [
+        "comment",
+        "avion",
+        "fait"
+      ],
+      "aOnlyTokens": [
+        "reculer"
+      ],
+      "bOnlyTokens": [
+        "voler",
+        "nuage"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_peur__0538",
+      "bId": "emotions_societe__emotions_societe_peur__0599",
+      "aQuestion": "Pourquoi on frissonne quand on a peur ?",
+      "bQuestion": "Pourquoi on crie quand on a très peur ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_peur",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7777777777777778,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.5094444444444445,
+      "sharedTokens": [
+        "pourquoi",
+        "quand",
+        "peur"
+      ],
+      "aOnlyTokens": [
+        "frissonne"
+      ],
+      "bOnlyTokens": [
+        "crie",
+        "tres"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_aimants__1804",
+      "bId": "sciences__sciences_aimants__1809",
+      "aQuestion": "Comment un aimant marche sous l'eau ?",
+      "bQuestion": "Comment marche un aimant cassé en deux ?",
+      "category": "sciences",
+      "subTheme": "sciences_aimants",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.704225352112676,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.5093896713615024,
+      "sharedTokens": [
+        "comment",
+        "aimant",
+        "marche"
+      ],
+      "aOnlyTokens": [
+        "eau"
+      ],
+      "bOnlyTokens": [
+        "casse",
+        "deux"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_routes__2303",
+      "bId": "transports__transports_routes__2318",
+      "aQuestion": "Comment on fait les lignes blanches sur la route ?",
+      "bQuestion": "Comment on efface les anciennes lignes sur la route ?",
+      "category": "transports",
+      "subTheme": "transports_routes",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7835051546391752,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.5092691458026509,
+      "sharedTokens": [
+        "comment",
+        "ligne",
+        "route"
+      ],
+      "aOnlyTokens": [
+        "fait",
+        "blanche"
+      ],
+      "bOnlyTokens": [
+        "efface",
+        "ancienne"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_futur__2270",
+      "bId": "transports__transports_futur__2273",
+      "aQuestion": "Comment les avions voleront dans l'espace ?",
+      "bQuestion": "Comment les avions voleront sans pilote ?",
+      "category": "transports",
+      "subTheme": "transports_futur",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7692307692307693,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.508974358974359,
+      "sharedTokens": [
+        "comment",
+        "avion",
+        "voleront"
+      ],
+      "aOnlyTokens": [
+        "espace"
+      ],
+      "bOnlyTokens": [
+        "sans",
+        "pilote"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_fruits_legumes__1675",
+      "bId": "plantes__plantes_jardin__1715",
+      "aQuestion": "Comment les ananas poussent sur la plante ?",
+      "bQuestion": "Comment les plantes poussent à travers le goudron ?",
+      "category": "plantes",
+      "subTheme": "plantes_fruits_legumes",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6818181818181818,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.5079545454545454,
+      "sharedTokens": [
+        "comment",
+        "poussent",
+        "plante"
+      ],
+      "aOnlyTokens": [
+        "anana"
+      ],
+      "bOnlyTokens": [
+        "traver",
+        "goudron"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_eau_etats__1866",
+      "bId": "sciences__sciences_eau_etats__1988",
+      "aQuestion": "Pourquoi ça fait des bulles quand l'eau bout ?",
+      "bQuestion": "Pourquoi l'eau des pâtes déborde quand elle bout ?",
+      "category": "sciences",
+      "subTheme": "sciences_eau_etats",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7111111111111111,
+      "keywordOverlap": 0.2,
+      "globalScore": 0.5077777777777778,
+      "sharedTokens": [
+        "pourquoi",
+        "quand",
+        "eau",
+        "bout"
+      ],
+      "aOnlyTokens": [
+        "fait",
+        "bulle"
+      ],
+      "bOnlyTokens": [
+        "pate",
+        "deborde"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_confiance__0428",
+      "bId": "emotions_societe__emotions_societe_amities__0595",
+      "aQuestion": "Est-ce qu'on peut perdre son courage ?",
+      "bQuestion": "Est-ce qu'on peut perdre un ami ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_confiance",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7692307692307693,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.5073076923076923,
+      "sharedTokens": [
+        "peut",
+        "perdre"
+      ],
+      "aOnlyTokens": [
+        "courage"
+      ],
+      "bOnlyTokens": [
+        "ami"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_planetes__0754",
+      "bId": "espace__espace_saisons__0771",
+      "aQuestion": "Est-ce qu'il pleut sur les autres planètes ?",
+      "bQuestion": "Est-ce qu'il y a des saisons sur les autres planètes ?",
+      "category": "espace",
+      "subTheme": "espace_planetes",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7608695652173914,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.5068840579710145,
+      "sharedTokens": [
+        "autre",
+        "planete"
+      ],
+      "aOnlyTokens": [
+        "pleut"
+      ],
+      "bOnlyTokens": [
+        "saison"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_arc_en_ciel__1204",
+      "bId": "nature_meteo__nature_meteo_arc_en_ciel__1206",
+      "aQuestion": "Pourquoi l'arc-en-ciel a plusieurs couleurs ?",
+      "bQuestion": "Pourquoi l'arc-en-ciel est toujours courbé ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_arc_en_ciel",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.6987951807228916,
+      "keywordOverlap": 0.5,
+      "globalScore": 0.50684165232358,
+      "sharedTokens": [
+        "pourquoi",
+        "arc",
+        "ciel"
+      ],
+      "aOnlyTokens": [
+        "plusieur",
+        "couleur"
+      ],
+      "bOnlyTokens": [
+        "toujour",
+        "courbe"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_photosynthese__1743",
+      "bId": "plantes__plantes_photosynthese__1748",
+      "aQuestion": "Comment les plantes nettoient l'air ?",
+      "bQuestion": "Comment les plantes transforment l'air en sucre ?",
+      "category": "plantes",
+      "subTheme": "plantes_photosynthese",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.675,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.50625,
+      "sharedTokens": [
+        "comment",
+        "plante",
+        "air"
+      ],
+      "aOnlyTokens": [
+        "nettoient"
+      ],
+      "bOnlyTokens": [
+        "transforment",
+        "sucre"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_photosynthese__1743",
+      "bId": "plantes__plantes_photosynthese__1756",
+      "aQuestion": "Comment les plantes nettoient l'air ?",
+      "bQuestion": "C'est quoi l'air que les plantes respirent ?",
+      "category": "plantes",
+      "subTheme": "plantes_photosynthese",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.56,
+      "keywordOverlap": 0.8333333333333334,
+      "globalScore": 0.505,
+      "sharedTokens": [
+        "plante",
+        "air"
+      ],
+      "aOnlyTokens": [
+        "comment",
+        "nettoient"
+      ],
+      "bOnlyTokens": [
+        "respirer"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_train__2348",
+      "bId": "transports__transports_train__2353",
+      "aQuestion": "Est-ce que le train peut dérailler ?",
+      "bQuestion": "Est-ce qu'un train peut reculer ?",
+      "category": "transports",
+      "subTheme": "transports_train",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6666666666666666,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.5041666666666667,
+      "sharedTokens": [
+        "train",
+        "peut"
+      ],
+      "aOnlyTokens": [
+        "derailler"
+      ],
+      "bOnlyTokens": [
+        "reculer"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_respiration__0325",
+      "bId": "corps_humain__corps_sommeil__0369",
+      "aQuestion": "Pourquoi on baille quand on est fatigué ?",
+      "bQuestion": "Pourquoi on frotte ses yeux quand on est fatigué ?",
+      "category": "corps_humain",
+      "subTheme": "corps_respiration",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7529411764705882,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.503235294117647,
+      "sharedTokens": [
+        "pourquoi",
+        "quand",
+        "fatigue"
+      ],
+      "aOnlyTokens": [
+        "baille"
+      ],
+      "bOnlyTokens": [
+        "frotte",
+        "yeux"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_cuisine__1416",
+      "bId": "objets_quotidien__objets_recyclage__1506",
+      "aQuestion": "Pourquoi le verre se casse ?",
+      "bQuestion": "Pourquoi on sépare le verre ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_cuisine",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7450980392156863,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.5029411764705882,
+      "sharedTokens": [
+        "pourquoi",
+        "verre"
+      ],
+      "aOnlyTokens": [
+        "casse"
+      ],
+      "bOnlyTokens": [
+        "separe"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_muscles_os__0299",
+      "bId": "corps_humain__corps_sport_sante__0380",
+      "aQuestion": "Pourquoi on a mal aux muscles après le sport ?",
+      "bQuestion": "Pourquoi le sport muscle le corps ?",
+      "category": "corps_humain",
+      "subTheme": "corps_muscles_os",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.5866666666666667,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.5029166666666667,
+      "sharedTokens": [
+        "pourquoi",
+        "muscle",
+        "sport"
+      ],
+      "aOnlyTokens": [
+        "mal",
+        "apre"
+      ],
+      "bOnlyTokens": [
+        "corp"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_amities__0580",
+      "bId": "emotions_societe__emotions_societe_amities__0591",
+      "aQuestion": "Est-ce qu'on peut être ami avec un chat ?",
+      "bQuestion": "Est-ce qu'on peut être ami avec quelqu'un de différent ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_amities",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7472527472527473,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.5018131868131868,
+      "sharedTokens": [
+        "peut",
+        "etre",
+        "ami"
+      ],
+      "aOnlyTokens": [
+        "chat"
+      ],
+      "bOnlyTokens": [
+        "quelqu",
+        "different"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_peur__0530",
+      "bId": "emotions_societe__emotions_societe_peur__0599",
+      "aQuestion": "Pourquoi on ferme les yeux quand on a peur ?",
+      "bQuestion": "Pourquoi on crie quand on a très peur ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_peur",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7532467532467533,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.5017045454545455,
+      "sharedTokens": [
+        "pourquoi",
+        "quand",
+        "peur"
+      ],
+      "aOnlyTokens": [
+        "ferme",
+        "yeux"
+      ],
+      "bOnlyTokens": [
+        "crie",
+        "tres"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_electricite__1448",
+      "bId": "objets_quotidien__objets_maison__1458",
+      "aQuestion": "Comment le ventilateur tourne tout seul ?",
+      "bQuestion": "Comment le volet monte tout seul ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_electricite",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.6666666666666666,
+      "keywordOverlap": 0.5,
+      "globalScore": 0.49880952380952376,
+      "sharedTokens": [
+        "comment",
+        "tout",
+        "seul"
+      ],
+      "aOnlyTokens": [
+        "ventilateur",
+        "tourne"
+      ],
+      "bOnlyTokens": [
+        "volet",
+        "monte"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_amities__0587",
+      "bId": "emotions_societe__emotions_societe_amities__0591",
+      "aQuestion": "Est-ce qu'on peut être ami avec un adulte ?",
+      "bQuestion": "Est-ce qu'on peut être ami avec quelqu'un de différent ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_amities",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7311827956989247,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.4977956989247312,
+      "sharedTokens": [
+        "peut",
+        "etre",
+        "ami"
+      ],
+      "aOnlyTokens": [
+        "adulte"
+      ],
+      "bOnlyTokens": [
+        "quelqu",
+        "different"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_force_mouvement__1887",
+      "bId": "sciences__sciences_force_mouvement__1890",
+      "aQuestion": "Pourquoi les objets tombent toujours par terre ?",
+      "bQuestion": "Pourquoi les objets lourds ne tombent pas plus vite ?",
+      "category": "sciences",
+      "subTheme": "sciences_force_mouvement",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.6947368421052632,
+      "keywordOverlap": 0.4444444444444444,
+      "globalScore": 0.49749373433583954,
+      "sharedTokens": [
+        "pourquoi",
+        "objet",
+        "tombent"
+      ],
+      "aOnlyTokens": [
+        "toujour",
+        "terre"
+      ],
+      "bOnlyTokens": [
+        "lourd",
+        "vite"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_recyclage__1507",
+      "bId": "objets_quotidien__objets_recyclage__1508",
+      "aQuestion": "Comment le plastique redevient neuf ?",
+      "bQuestion": "Comment le vieux papier redevient neuf ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_recyclage",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.704225352112676,
+      "keywordOverlap": 0.14285714285714285,
+      "globalScore": 0.4974849094567404,
+      "sharedTokens": [
+        "comment",
+        "redevient",
+        "neuf"
+      ],
+      "aOnlyTokens": [
+        "plastique"
+      ],
+      "bOnlyTokens": [
+        "vieux",
+        "papier"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_partage__0504",
+      "bId": "emotions_societe__emotions_societe_tristesse__0577",
+      "aQuestion": "Pourquoi on se sent bien après avoir donné ?",
+      "bQuestion": "Pourquoi on se sent fatigué après avoir pleuré ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_partage",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7209302325581395,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.4968992248062015,
+      "sharedTokens": [
+        "pourquoi",
+        "sent",
+        "apre",
+        "avoir"
+      ],
+      "aOnlyTokens": [
+        "bien",
+        "donne"
+      ],
+      "bOnlyTokens": [
+        "fatigue",
+        "pleure"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_materiaux__1470",
+      "bId": "objets_quotidien__objets_materiaux__1485",
+      "aQuestion": "Comment on fabrique le verre ?",
+      "bQuestion": "Comment on fabrique la brique ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_materiaux",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7272727272727273,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.4968181818181818,
+      "sharedTokens": [
+        "comment",
+        "fabrique"
+      ],
+      "aOnlyTokens": [
+        "verre"
+      ],
+      "bOnlyTokens": [
+        "brique"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_moteurs__2298",
+      "bId": "transports__transports_routes__2300",
+      "aQuestion": "Comment on fabrique un moteur ?",
+      "bQuestion": "Comment on fabrique la route ?",
+      "category": "transports",
+      "subTheme": "transports_moteurs",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7272727272727273,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.4968181818181818,
+      "sharedTokens": [
+        "comment",
+        "fabrique"
+      ],
+      "aOnlyTokens": [
+        "moteur"
+      ],
+      "bOnlyTokens": [
+        "route"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_peur__0530",
+      "bId": "emotions_societe__emotions_societe_peur__0538",
+      "aQuestion": "Pourquoi on ferme les yeux quand on a peur ?",
+      "bQuestion": "Pourquoi on frissonne quand on a peur ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_peur",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7272727272727273,
+      "keywordOverlap": 0.09090909090909091,
+      "globalScore": 0.4954545454545454,
+      "sharedTokens": [
+        "pourquoi",
+        "quand",
+        "peur"
+      ],
+      "aOnlyTokens": [
+        "ferme",
+        "yeux"
+      ],
+      "bOnlyTokens": [
+        "frissonne"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_digestion__0240",
+      "bId": "corps_humain__corps_sommeil__0364",
+      "aQuestion": "Pourquoi on fait des prout ?",
+      "bQuestion": "Pourquoi on fait des cauchemars ?",
+      "category": "corps_humain",
+      "subTheme": "corps_digestion",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7272727272727273,
+      "keywordOverlap": 0.09090909090909091,
+      "globalScore": 0.4954545454545454,
+      "sharedTokens": [
+        "pourquoi",
+        "fait"
+      ],
+      "aOnlyTokens": [
+        "prout"
+      ],
+      "bOnlyTokens": [
+        "cauchemar"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_materiaux__1470",
+      "bId": "objets_quotidien__objets_vetements__1560",
+      "aQuestion": "Comment on fabrique le verre ?",
+      "bQuestion": "Comment on fabrique les t-shirts ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_materiaux",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7241379310344828,
+      "keywordOverlap": 0.09090909090909091,
+      "globalScore": 0.4946708463949843,
+      "sharedTokens": [
+        "comment",
+        "fabrique"
+      ],
+      "aOnlyTokens": [
+        "verre"
+      ],
+      "bOnlyTokens": [
+        "shirt"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_confiance__0426",
+      "bId": "emotions_societe__emotions_societe_amities__0597",
+      "aQuestion": "Comment on sait si quelqu'un dit la vérité ?",
+      "bQuestion": "Comment on sait si quelqu'un est un vrai ami ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_confiance",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7142857142857143,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.49357142857142855,
+      "sharedTokens": [
+        "comment",
+        "sait",
+        "si",
+        "quelqu"
+      ],
+      "aOnlyTokens": [
+        "dit",
+        "verite"
+      ],
+      "bOnlyTokens": [
+        "vrai",
+        "ami"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_bateau__2234",
+      "bId": "transports__transports_moteurs__2280",
+      "aQuestion": "Comment le bateau fait pour tourner ?",
+      "bQuestion": "Comment le moteur fait tourner les roues ?",
+      "category": "transports",
+      "subTheme": "transports_bateau",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7123287671232876,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.4930821917808219,
+      "sharedTokens": [
+        "comment",
+        "fait",
+        "tourner"
+      ],
+      "aOnlyTokens": [
+        "bateau"
+      ],
+      "bOnlyTokens": [
+        "moteur",
+        "roue"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_securite__2327",
+      "bId": "transports__transports_voiture__2390",
+      "aQuestion": "Est-ce que la voiture peut s'arrêter toute seule ?",
+      "bQuestion": "Est-ce que la voiture peut reculer sans s'arrêter avant ?",
+      "category": "transports",
+      "subTheme": "transports_securite",
+      "tokenJaccard": 0.4444444444444444,
+      "stringDice": 0.7722772277227723,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.49306930693069306,
+      "sharedTokens": [
+        "voiture",
+        "peut",
+        "s",
+        "arreter"
+      ],
+      "aOnlyTokens": [
+        "toute",
+        "seule"
+      ],
+      "bOnlyTokens": [
+        "reculer",
+        "sans",
+        "avant"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "technologies__technologies_gps__2066",
+      "bId": "technologies__technologies_gps__2166",
+      "aQuestion": "Comment le GPS sait qu'il y a des bouchons ?",
+      "bQuestion": "Comment le GPS sait que je roule à contresens ?",
+      "category": "technologies",
+      "subTheme": "technologies_gps",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6352941176470588,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.492156862745098,
+      "sharedTokens": [
+        "comment",
+        "gps",
+        "sait"
+      ],
+      "aOnlyTokens": [
+        "bouchon"
+      ],
+      "bOnlyTokens": [
+        "roule",
+        "contresen"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_etoiles__0624",
+      "bId": "espace__espace_fusees__0650",
+      "aQuestion": "Est-ce qu'on peut aller sur une étoile ?",
+      "bQuestion": "Est-ce qu'une fusée peut aller sur le Soleil ?",
+      "category": "espace",
+      "subTheme": "espace_etoiles",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.75,
+      "keywordOverlap": 0.42857142857142855,
+      "globalScore": 0.49178571428571427,
+      "sharedTokens": [
+        "peut",
+        "aller"
+      ],
+      "aOnlyTokens": [
+        "etoile"
+      ],
+      "bOnlyTokens": [
+        "fusee",
+        "soleil"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "technologies__technologies_electricite__2033",
+      "bId": "technologies__technologies_electricite__2045",
+      "aQuestion": "Comment l'électricité arrive dans la prise du mur ?",
+      "bQuestion": "Comment l'électricité arrive à chauffer le four ?",
+      "category": "technologies",
+      "subTheme": "technologies_electricite",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.6808510638297872,
+      "keywordOverlap": 0.42857142857142855,
+      "globalScore": 0.49164133738601823,
+      "sharedTokens": [
+        "comment",
+        "electricite",
+        "arrive"
+      ],
+      "aOnlyTokens": [
+        "prise",
+        "mur"
+      ],
+      "bOnlyTokens": [
+        "chauffer",
+        "four"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_materiaux__1486",
+      "bId": "objets_quotidien__objets_securite__1547",
+      "aQuestion": "Pourquoi le polystyrène fait du bruit ?",
+      "bQuestion": "Pourquoi le sifflet fait du bruit au loin ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_materiaux",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.631578947368421,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.49122807017543857,
+      "sharedTokens": [
+        "pourquoi",
+        "fait",
+        "bruit"
+      ],
+      "aOnlyTokens": [
+        "polystyrene"
+      ],
+      "bOnlyTokens": [
+        "sifflet",
+        "loin"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_defense__1633",
+      "bId": "plantes__plantes_fleurs__1651",
+      "aQuestion": "Comment les fleurs protègent leur nectar ?",
+      "bQuestion": "Comment les fleurs fabriquent leur parfum ?",
+      "category": "plantes",
+      "subTheme": "plantes_defense",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7088607594936709,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.4906080470162748,
+      "sharedTokens": [
+        "comment",
+        "fleur",
+        "leur"
+      ],
+      "aOnlyTokens": [
+        "protegent",
+        "nectar"
+      ],
+      "bOnlyTokens": [
+        "fabriquent",
+        "parfum"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_tristesse__0559",
+      "bId": "emotions_societe__emotions_societe_tristesse__0567",
+      "aQuestion": "Pourquoi on pleure quand on a de la peine ?",
+      "bQuestion": "Pourquoi on ne veut voir personne quand on pleure ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_tristesse",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7045454545454546,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.4895292207792208,
+      "sharedTokens": [
+        "pourquoi",
+        "pleure",
+        "quand"
+      ],
+      "aOnlyTokens": [
+        "peine"
+      ],
+      "bOnlyTokens": [
+        "veut",
+        "voir",
+        "personne"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_fleurs__1644",
+      "bId": "plantes__plantes_fleurs__1649",
+      "aQuestion": "Pourquoi les fleurs perdent leurs pétales ?",
+      "bQuestion": "Est-ce que les fleurs boivent par leurs pétales ?",
+      "category": "plantes",
+      "subTheme": "plantes_fleurs",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6976744186046512,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.4894186046511628,
+      "sharedTokens": [
+        "fleur",
+        "leur",
+        "petale"
+      ],
+      "aOnlyTokens": [
+        "pourquoi",
+        "perdent"
+      ],
+      "bOnlyTokens": [
+        "boivent"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "animaux__animaux_domestiques__0002",
+      "bId": "animaux__animaux_marins__0091",
+      "aQuestion": "Comment le poisson respire dans l'eau ?",
+      "bQuestion": "Comment la tortue respire quand elle est sous l'eau ?",
+      "category": "animaux",
+      "subTheme": "animaux_domestiques",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6046511627906976,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.4886627906976744,
+      "sharedTokens": [
+        "comment",
+        "respirer",
+        "eau"
+      ],
+      "aOnlyTokens": [
+        "poisson"
+      ],
+      "bOnlyTokens": [
+        "tortue",
+        "quand"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "geographie_cultures__geographie_cultures_monuments__0908",
+      "bId": "geographie_cultures__geographie_cultures_pays__0971",
+      "aQuestion": "Est-ce qu'il y a des monuments dans tous les pays du monde ?",
+      "bQuestion": "Est-ce que tous les pays du monde ont une capitale ?",
+      "category": "geographie_cultures",
+      "subTheme": "geographie_cultures_monuments",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6037735849056604,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.4884433962264151,
+      "sharedTokens": [
+        "tous",
+        "pays",
+        "monde"
+      ],
+      "aOnlyTokens": [
+        "monument"
+      ],
+      "bOnlyTokens": [
+        "ont",
+        "capitale"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_joie__0492",
+      "bId": "emotions_societe__emotions_societe_amities__0596",
+      "aQuestion": "Pourquoi on se sent léger quand on rit ?",
+      "bQuestion": "Pourquoi on rit plus quand on est ensemble ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_joie",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6923076923076923,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.4880769230769231,
+      "sharedTokens": [
+        "pourquoi",
+        "quand",
+        "rit"
+      ],
+      "aOnlyTokens": [
+        "sent",
+        "leger"
+      ],
+      "bOnlyTokens": [
+        "ensemble"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_etoiles__0630",
+      "bId": "espace__espace_soleil_lune__0789",
+      "aQuestion": "Comment se fabrique une étoile ?",
+      "bQuestion": "Comment le Soleil a été fabriqué ?",
+      "category": "espace",
+      "subTheme": "espace_etoiles",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.7333333333333333,
+      "keywordOverlap": 0.42857142857142855,
+      "globalScore": 0.4876190476190476,
+      "sharedTokens": [
+        "comment",
+        "fabrique"
+      ],
+      "aOnlyTokens": [
+        "etoile"
+      ],
+      "bOnlyTokens": [
+        "soleil",
+        "ete"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_coeur_sang__0221",
+      "bId": "corps_humain__corps_peau__0318",
+      "aQuestion": "Pourquoi le sang est rouge ?",
+      "bQuestion": "Pourquoi les lèvres sont plus rouges ?",
+      "category": "corps_humain",
+      "subTheme": "corps_coeur_sang",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.48749999999999993,
+      "sharedTokens": [
+        "pourquoi",
+        "rouge"
+      ],
+      "aOnlyTokens": [
+        "sang"
+      ],
+      "bOnlyTokens": [
+        "levre"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_outils__1498",
+      "bId": "objets_quotidien__objets_electricite__1568",
+      "aQuestion": "Pourquoi la meuleuse fait des étincelles ?",
+      "bQuestion": "Pourquoi la prise fait une étincelle au branchement ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_outils",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6292134831460674,
+      "keywordOverlap": 0.2,
+      "globalScore": 0.48730337078651687,
+      "sharedTokens": [
+        "pourquoi",
+        "fait",
+        "etincelle"
+      ],
+      "aOnlyTokens": [
+        "meuleuse"
+      ],
+      "bOnlyTokens": [
+        "prise",
+        "branchement"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_orage__1269",
+      "bId": "nature_meteo__nature_meteo_seismes__1349",
+      "aQuestion": "Comment l'orage fait pour s'arrêter à la fin ?",
+      "bQuestion": "Comment la terre fait pour s'arrêter de trembler ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_orage",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6888888888888889,
+      "keywordOverlap": 0.09090909090909091,
+      "globalScore": 0.4858585858585858,
+      "sharedTokens": [
+        "comment",
+        "fait",
+        "s",
+        "arreter"
+      ],
+      "aOnlyTokens": [
+        "orage",
+        "fin"
+      ],
+      "bOnlyTokens": [
+        "terre",
+        "trembler"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_galaxies__0677",
+      "bId": "espace__espace_galaxies__0678",
+      "aQuestion": "Comment on a découvert qu'on est dans une galaxie ?",
+      "bQuestion": "Comment on a trouvé les autres galaxies ?",
+      "category": "espace",
+      "subTheme": "espace_galaxies",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.5813953488372093,
+      "keywordOverlap": 0.6666666666666666,
+      "globalScore": 0.48534883720930233,
+      "sharedTokens": [
+        "comment",
+        "galaxie"
+      ],
+      "aOnlyTokens": [
+        "decouvert"
+      ],
+      "bOnlyTokens": [
+        "trouve",
+        "autre"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_etoiles__0639",
+      "bId": "espace__espace_saisons__0771",
+      "aQuestion": "Est-ce qu'il y a des planètes autour des autres étoiles ?",
+      "bQuestion": "Est-ce qu'il y a des saisons sur les autres planètes ?",
+      "category": "espace",
+      "subTheme": "espace_etoiles",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.780952380952381,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.4852380952380952,
+      "sharedTokens": [
+        "planete",
+        "autre"
+      ],
+      "aOnlyTokens": [
+        "autour",
+        "etoile"
+      ],
+      "bOnlyTokens": [
+        "saison"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_aimants__1809",
+      "bId": "sciences__sciences_aimants__1810",
+      "aQuestion": "Comment marche un aimant cassé en deux ?",
+      "bQuestion": "Comment marche la boussole avec son aimant ?",
+      "category": "sciences",
+      "subTheme": "sciences_aimants",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.5897435897435898,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.4849358974358974,
+      "sharedTokens": [
+        "comment",
+        "marche",
+        "aimant"
+      ],
+      "aOnlyTokens": [
+        "casse",
+        "deux"
+      ],
+      "bOnlyTokens": [
+        "boussole"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_materiaux__1485",
+      "bId": "objets_quotidien__objets_vetements__1560",
+      "aQuestion": "Comment on fabrique la brique ?",
+      "bQuestion": "Comment on fabrique les t-shirts ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_materiaux",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6779661016949152,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.4844915254237288,
+      "sharedTokens": [
+        "comment",
+        "fabrique"
+      ],
+      "aOnlyTokens": [
+        "brique"
+      ],
+      "bOnlyTokens": [
+        "shirt"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_materiaux__1486",
+      "bId": "objets_quotidien__objets_securite__1537",
+      "aQuestion": "Pourquoi le polystyrène fait du bruit ?",
+      "bQuestion": "Pourquoi l'alarme fait autant de bruit ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_materiaux",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6027397260273972,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.4840182648401826,
+      "sharedTokens": [
+        "pourquoi",
+        "fait",
+        "bruit"
+      ],
+      "aOnlyTokens": [
+        "polystyrene"
+      ],
+      "bOnlyTokens": [
+        "alarme",
+        "autant"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_galaxies__0674",
+      "bId": "espace__espace_galaxies__0678",
+      "aQuestion": "Comment on sait où commence une autre galaxie ?",
+      "bQuestion": "Comment on a trouvé les autres galaxies ?",
+      "category": "espace",
+      "subTheme": "espace_galaxies",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.5853658536585366,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.4838414634146341,
+      "sharedTokens": [
+        "comment",
+        "autre",
+        "galaxie"
+      ],
+      "aOnlyTokens": [
+        "sait",
+        "commence"
+      ],
+      "bOnlyTokens": [
+        "trouve"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_aimants__1800",
+      "bId": "sciences__sciences_aimants__1980",
+      "aQuestion": "Pourquoi l'aimant colle au frigo ?",
+      "bQuestion": "Pourquoi les pièces ne collent pas aux aimants ?",
+      "category": "sciences",
+      "subTheme": "sciences_aimants",
+      "tokenJaccard": 0.3333333333333333,
+      "stringDice": 0.631578947368421,
+      "keywordOverlap": 0.8333333333333334,
+      "globalScore": 0.48289473684210527,
+      "sharedTokens": [
+        "pourquoi",
+        "aimant"
+      ],
+      "aOnlyTokens": [
+        "colle",
+        "frigo"
+      ],
+      "bOnlyTokens": [
+        "piece",
+        "collent"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_coeur_sang__0228",
+      "bId": "corps_humain__corps_coeur_sang__0230",
+      "aQuestion": "Comment le sang remonte des pieds au cœur ?",
+      "bQuestion": "Comment le cœur pousse le sang ?",
+      "category": "corps_humain",
+      "subTheme": "corps_coeur_sang",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.5797101449275363,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.48242753623188406,
+      "sharedTokens": [
+        "comment",
+        "sang",
+        "cœur"
+      ],
+      "aOnlyTokens": [
+        "remonte",
+        "pied"
+      ],
+      "bOnlyTokens": [
+        "pousse"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_colere__0406",
+      "bId": "emotions_societe__emotions_societe_joie__0486",
+      "aQuestion": "Pourquoi on pleure parfois alors qu'on est en colère ?",
+      "bQuestion": "Pourquoi on pleure de joie parfois ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_colere",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.5952380952380952,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.4821428571428571,
+      "sharedTokens": [
+        "pourquoi",
+        "pleure",
+        "parfoi"
+      ],
+      "aOnlyTokens": [
+        "alor",
+        "colere"
+      ],
+      "bOnlyTokens": [
+        "joie"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_gravite__0684",
+      "bId": "espace__espace_gravite__0687",
+      "aQuestion": "Pourquoi on est plus léger sur la Lune ?",
+      "bQuestion": "Pourquoi la Lune ne tombe pas sur nous ?",
+      "category": "espace",
+      "subTheme": "espace_gravite",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.5945945945945946,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.48198198198198194,
+      "sharedTokens": [
+        "pourquoi",
+        "lune"
+      ],
+      "aOnlyTokens": [
+        "leger"
+      ],
+      "bOnlyTokens": [
+        "tombe"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_orage__1261",
+      "bId": "nature_meteo__nature_meteo_pluie__1285",
+      "aQuestion": "Comment se fabrique la foudre dans le ciel ?",
+      "bQuestion": "Comment la pluie se fabrique tout en haut dans le ciel ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_orage",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7659574468085106,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.4819655521783181,
+      "sharedTokens": [
+        "comment",
+        "fabrique",
+        "ciel"
+      ],
+      "aOnlyTokens": [
+        "foudre"
+      ],
+      "bOnlyTokens": [
+        "pluie",
+        "tout",
+        "haut"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_colere__0400",
+      "bId": "emotions_societe__emotions_societe_joie__0480",
+      "aQuestion": "Pourquoi on a envie de taper quand on est fâché ?",
+      "bQuestion": "Pourquoi on a envie de sauter quand on est content ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_colere",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7789473684210526,
+      "keywordOverlap": 0.2,
+      "globalScore": 0.48187969924812024,
+      "sharedTokens": [
+        "pourquoi",
+        "envie",
+        "quand"
+      ],
+      "aOnlyTokens": [
+        "taper",
+        "fache"
+      ],
+      "bOnlyTokens": [
+        "sauter",
+        "content"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_saisons__0763",
+      "bId": "espace__espace_soleil_lune__0793",
+      "aQuestion": "Est-ce que la Terre est plus loin du Soleil en hiver ?",
+      "bQuestion": "Est-ce que le Soleil est plus gros que la Terre ?",
+      "category": "espace",
+      "subTheme": "espace_saisons",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.7422680412371134,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.48181701030927837,
+      "sharedTokens": [
+        "terre",
+        "soleil"
+      ],
+      "aOnlyTokens": [
+        "loin",
+        "hiver"
+      ],
+      "bOnlyTokens": [
+        "gros"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_photosynthese__1740",
+      "bId": "plantes__plantes_photosynthese__1746",
+      "aQuestion": "Pourquoi les plantes mangent de la lumière ?",
+      "bQuestion": "Est-ce que les plantes mangent de la terre ?",
+      "category": "plantes",
+      "subTheme": "plantes_photosynthese",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.7073170731707317,
+      "keywordOverlap": 0.42857142857142855,
+      "globalScore": 0.4811149825783972,
+      "sharedTokens": [
+        "plante",
+        "mangent"
+      ],
+      "aOnlyTokens": [
+        "pourquoi",
+        "lumiere"
+      ],
+      "bOnlyTokens": [
+        "terre"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_arc_en_ciel__1200",
+      "bId": "nature_meteo__nature_meteo_arc_en_ciel__1208",
+      "aQuestion": "Pourquoi il y a un arc-en-ciel dans le ciel ?",
+      "bQuestion": "Pourquoi on ne voit pas d'arc-en-ciel à chaque pluie ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_arc_en_ciel",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6021505376344086,
+      "keywordOverlap": 0.2,
+      "globalScore": 0.4805376344086022,
+      "sharedTokens": [
+        "pourquoi",
+        "arc",
+        "ciel"
+      ],
+      "aOnlyTokens": [],
+      "bOnlyTokens": [
+        "voit",
+        "chaque",
+        "pluie"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_climat__1230",
+      "bId": "nature_meteo__nature_meteo_pluie__1288",
+      "aQuestion": "Pourquoi il y a des pays où il ne pleut jamais ?",
+      "bQuestion": "Pourquoi il ne pleut jamais de l'eau salée ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_climat",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.7209302325581395,
+      "keywordOverlap": 0,
+      "globalScore": 0.48023255813953486,
+      "sharedTokens": [
+        "pourquoi",
+        "pleut",
+        "jamai"
+      ],
+      "aOnlyTokens": [
+        "pays"
+      ],
+      "bOnlyTokens": [
+        "eau",
+        "salee"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_racines__1760",
+      "bId": "plantes__plantes_racines__1770",
+      "aQuestion": "Pourquoi les racines sont cachées sous la terre ?",
+      "bQuestion": "Pourquoi les racines sont toutes emmêlées ?",
+      "category": "plantes",
+      "subTheme": "plantes_racines",
+      "tokenJaccard": 0.3333333333333333,
+      "stringDice": 0.7209302325581395,
+      "keywordOverlap": 0.6666666666666666,
+      "globalScore": 0.4802325581395348,
+      "sharedTokens": [
+        "pourquoi",
+        "racine"
+      ],
+      "aOnlyTokens": [
+        "cachee",
+        "terre"
+      ],
+      "bOnlyTokens": [
+        "toute",
+        "emmelee"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_graines__1696",
+      "bId": "plantes__plantes_jardin__1718",
+      "aQuestion": "Pourquoi les graines ont besoin de terre ?",
+      "bQuestion": "Pourquoi les plantes ont besoin d'espace ?",
+      "category": "plantes",
+      "subTheme": "plantes_graines",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.6923076923076923,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.4802197802197802,
+      "sharedTokens": [
+        "pourquoi",
+        "ont",
+        "besoin"
+      ],
+      "aOnlyTokens": [
+        "graine",
+        "terre"
+      ],
+      "bOnlyTokens": [
+        "plante",
+        "espace"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_defense__1635",
+      "bId": "plantes__plantes_jardin__1717",
+      "aQuestion": "Est-ce que les plantes peuvent se cacher ?",
+      "bQuestion": "Est-ce que les plantes peuvent changer de place ?",
+      "category": "plantes",
+      "subTheme": "plantes_defense",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.8235294117647058,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.4792156862745098,
+      "sharedTokens": [
+        "plante",
+        "peuvent"
+      ],
+      "aOnlyTokens": [
+        "cacher"
+      ],
+      "bOnlyTokens": [
+        "changer",
+        "place"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_peau__0315",
+      "bId": "corps_humain__corps_sens__0344",
+      "aQuestion": "Comment la peau sent le chaud et le froid ?",
+      "bQuestion": "Comment la peau sent si c'est doux ?",
+      "category": "corps_humain",
+      "subTheme": "corps_peau",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.6301369863013698,
+      "keywordOverlap": 0.42857142857142855,
+      "globalScore": 0.4789628180039138,
+      "sharedTokens": [
+        "comment",
+        "peau",
+        "sent"
+      ],
+      "aOnlyTokens": [
+        "chaud",
+        "froid"
+      ],
+      "bOnlyTokens": [
+        "si",
+        "doux"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_peur__0520",
+      "bId": "emotions_societe__emotions_societe_peur__0525",
+      "aQuestion": "Pourquoi on a peur dans le noir ?",
+      "bQuestion": "Pourquoi on a peur des araignées ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_peur",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6557377049180327,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.4789344262295082,
+      "sharedTokens": [
+        "pourquoi",
+        "peur"
+      ],
+      "aOnlyTokens": [
+        "noir"
+      ],
+      "bOnlyTokens": [
+        "araignee"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "technologies__technologies_donnees__2004",
+      "bId": "technologies__technologies_donnees__2009",
+      "aQuestion": "Comment l'ordinateur fait pour cacher toute la musique ?",
+      "bQuestion": "Comment l'ordinateur fait pour effacer les choses ?",
+      "category": "technologies",
+      "subTheme": "technologies_donnees",
+      "tokenJaccard": 0.375,
+      "stringDice": 0.7128712871287128,
+      "keywordOverlap": 0.5,
+      "globalScore": 0.4782178217821782,
+      "sharedTokens": [
+        "comment",
+        "ordinateur",
+        "fait"
+      ],
+      "aOnlyTokens": [
+        "cacher",
+        "toute",
+        "musique"
+      ],
+      "bOnlyTokens": [
+        "effacer",
+        "chose"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_racines__1761",
+      "bId": "plantes__plantes_racines__1767",
+      "aQuestion": "Comment les racines boivent l'eau du sol ?",
+      "bQuestion": "Comment les racines trouvent l'eau dans le noir ?",
+      "category": "plantes",
+      "subTheme": "plantes_racines",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7294117647058823,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.4769957983193277,
+      "sharedTokens": [
+        "comment",
+        "racine",
+        "eau"
+      ],
+      "aOnlyTokens": [
+        "boivent",
+        "sol"
+      ],
+      "bOnlyTokens": [
+        "trouvent",
+        "noir"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_etoiles__0627",
+      "bId": "espace__espace_galaxies__0669",
+      "aQuestion": "Est-ce que les étoiles ont toutes la même taille ?",
+      "bQuestion": "Est-ce que toutes les galaxies ont la même forme ?",
+      "category": "espace",
+      "subTheme": "espace_etoiles",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7446808510638298,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.4766464032421479,
+      "sharedTokens": [
+        "ont",
+        "toute",
+        "meme"
+      ],
+      "aOnlyTokens": [
+        "etoile",
+        "taille"
+      ],
+      "bOnlyTokens": [
+        "galaxie",
+        "forme"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_avion__2203",
+      "bId": "transports__transports_futur__2269",
+      "aQuestion": "Pourquoi l'avion fait autant de bruit ?",
+      "bQuestion": "Pourquoi on ne fait pas des avions transparents ?",
+      "category": "transports",
+      "subTheme": "transports_avion",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.5853658536585366,
+      "keywordOverlap": 0.2,
+      "globalScore": 0.4763414634146341,
+      "sharedTokens": [
+        "pourquoi",
+        "avion",
+        "fait"
+      ],
+      "aOnlyTokens": [
+        "autant",
+        "bruit"
+      ],
+      "bOnlyTokens": [
+        "transparent"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_aimants__1802",
+      "bId": "sciences__sciences_matiere_melanges__1928",
+      "aQuestion": "Comment on fabrique un aimant ?",
+      "bQuestion": "Comment on fabrique le plastique ?",
+      "category": "sciences",
+      "subTheme": "sciences_aimants",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6440677966101694,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.47601694915254233,
+      "sharedTokens": [
+        "comment",
+        "fabrique"
+      ],
+      "aOnlyTokens": [
+        "aimant"
+      ],
+      "bOnlyTokens": [
+        "plastique"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "animaux__animaux_oiseaux__0112",
+      "bId": "animaux__animaux_savane__0180",
+      "aQuestion": "Pourquoi la cigogne a un bec si long ?",
+      "bQuestion": "Pourquoi la girafe a un cou si long ?",
+      "category": "animaux",
+      "subTheme": "animaux_oiseaux",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7246376811594203,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.4758022774327122,
+      "sharedTokens": [
+        "pourquoi",
+        "si",
+        "long"
+      ],
+      "aOnlyTokens": [
+        "cigogne",
+        "bec"
+      ],
+      "bOnlyTokens": [
+        "girafe",
+        "cou"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_arc_en_ciel__1200",
+      "bId": "nature_meteo__nature_meteo_arc_en_ciel__1211",
+      "aQuestion": "Pourquoi il y a un arc-en-ciel dans le ciel ?",
+      "bQuestion": "Pourquoi l'arc-en-ciel disparaît si vite ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_arc_en_ciel",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.5679012345679012,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.47530864197530864,
+      "sharedTokens": [
+        "pourquoi",
+        "arc",
+        "ciel"
+      ],
+      "aOnlyTokens": [],
+      "bOnlyTokens": [
+        "disparait",
+        "si",
+        "vite"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_astronautes__0605",
+      "bId": "espace__espace_astronautes__0615",
+      "aQuestion": "Comment les astronautes dorment dans l'espace ?",
+      "bQuestion": "Comment on soigne un astronaute malade dans l'espace ?",
+      "category": "espace",
+      "subTheme": "espace_astronautes",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.631578947368421,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.4745614035087719,
+      "sharedTokens": [
+        "comment",
+        "astronaute",
+        "espace"
+      ],
+      "aOnlyTokens": [
+        "dormir"
+      ],
+      "bOnlyTokens": [
+        "soigne",
+        "malade"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_electricite_simple__1878",
+      "bId": "sciences__sciences_force_mouvement__1891",
+      "aQuestion": "Comment l'électricité fait tourner les moteurs ?",
+      "bQuestion": "Comment le moteur fait avancer la voiture ?",
+      "category": "sciences",
+      "subTheme": "sciences_electricite_simple",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.611764705882353,
+      "keywordOverlap": 0.42857142857142855,
+      "globalScore": 0.47436974789915964,
+      "sharedTokens": [
+        "comment",
+        "fait",
+        "moteur"
+      ],
+      "aOnlyTokens": [
+        "electricite",
+        "tourner"
+      ],
+      "bOnlyTokens": [
+        "avancer",
+        "voiture"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_saisons__0770",
+      "bId": "espace__espace_soleil_lune__0790",
+      "aQuestion": "Est-ce que l'hiver tourne autour de la Terre ?",
+      "bQuestion": "Est-ce que la Lune tourne autour de nous ?",
+      "category": "espace",
+      "subTheme": "espace_saisons",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.7560975609756098,
+      "keywordOverlap": 0.3,
+      "globalScore": 0.4740243902439024,
+      "sharedTokens": [
+        "tourne",
+        "autour"
+      ],
+      "aOnlyTokens": [
+        "hiver",
+        "terre"
+      ],
+      "bOnlyTokens": [
+        "lune"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_cuisine__1407",
+      "bId": "objets_quotidien__objets_materiaux__1486",
+      "aQuestion": "Pourquoi la cocotte-minute fait du bruit ?",
+      "bQuestion": "Pourquoi le polystyrène fait du bruit ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_cuisine",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.64,
+      "keywordOverlap": 0.09090909090909091,
+      "globalScore": 0.4736363636363636,
+      "sharedTokens": [
+        "pourquoi",
+        "fait",
+        "bruit"
+      ],
+      "aOnlyTokens": [
+        "cocotte",
+        "minute"
+      ],
+      "bOnlyTokens": [
+        "polystyrene"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "animaux__animaux_domestiques__0002",
+      "bId": "animaux__animaux_sauvage__0167",
+      "aQuestion": "Comment le poisson respire dans l'eau ?",
+      "bQuestion": "Comment le crocodile respire caché sous l'eau ?",
+      "category": "animaux",
+      "subTheme": "animaux_domestiques",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.625,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.47291666666666665,
+      "sharedTokens": [
+        "comment",
+        "respirer",
+        "eau"
+      ],
+      "aOnlyTokens": [
+        "poisson"
+      ],
+      "bOnlyTokens": [
+        "crocodile",
+        "cache"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_astronautes__0600",
+      "bId": "espace__espace_astronautes__0617",
+      "aQuestion": "Comment les astronautes font pipi dans l'espace ?",
+      "bQuestion": "Pourquoi les astronautes font du sport dans l'espace ?",
+      "category": "espace",
+      "subTheme": "espace_astronautes",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7422680412371134,
+      "keywordOverlap": 0.2,
+      "globalScore": 0.4727098674521355,
+      "sharedTokens": [
+        "astronaute",
+        "font",
+        "espace"
+      ],
+      "aOnlyTokens": [
+        "comment",
+        "pipi"
+      ],
+      "bOnlyTokens": [
+        "pourquoi",
+        "sport"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_bateau__2238",
+      "bId": "transports__transports_ecologie__2253",
+      "aQuestion": "Pourquoi on met des pneus sur le côté des bateaux ?",
+      "bQuestion": "Pourquoi on ne met pas de voiles sur tous les bateaux ?",
+      "category": "transports",
+      "subTheme": "transports_bateau",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.8,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.47214285714285714,
+      "sharedTokens": [
+        "pourquoi",
+        "met",
+        "bateaux"
+      ],
+      "aOnlyTokens": [
+        "pneu",
+        "cote"
+      ],
+      "bOnlyTokens": [
+        "voile",
+        "tous"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_moteurs__2280",
+      "bId": "transports__transports_moteurs__2291",
+      "aQuestion": "Comment le moteur fait tourner les roues ?",
+      "bQuestion": "Comment un petit moteur fait bouger une voiture ?",
+      "category": "transports",
+      "subTheme": "transports_moteurs",
+      "tokenJaccard": 0.375,
+      "stringDice": 0.5882352941176471,
+      "keywordOverlap": 0.6666666666666666,
+      "globalScore": 0.47205882352941175,
+      "sharedTokens": [
+        "comment",
+        "moteur",
+        "fait"
+      ],
+      "aOnlyTokens": [
+        "tourner",
+        "roue"
+      ],
+      "bOnlyTokens": [
+        "petit",
+        "bouger",
+        "voiture"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "technologies__technologies_electricite__2035",
+      "bId": "technologies__technologies_electricite__2043",
+      "aQuestion": "Comment on fabrique l'électricité qui est dans les fils ?",
+      "bQuestion": "Comment les éoliennes fabriquent de l'électricité ?",
+      "category": "technologies",
+      "subTheme": "technologies_electricite",
+      "tokenJaccard": 0.3333333333333333,
+      "stringDice": 0.7450980392156863,
+      "keywordOverlap": 0.5714285714285714,
+      "globalScore": 0.4719887955182072,
+      "sharedTokens": [
+        "comment",
+        "electricite"
+      ],
+      "aOnlyTokens": [
+        "fabrique",
+        "fils"
+      ],
+      "bOnlyTokens": [
+        "eolienne",
+        "fabriquent"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "sciences__sciences_force_mouvement__1894",
+      "bId": "sciences__sciences_sons__1966",
+      "aQuestion": "Où va la force quand on arrête de pousser ?",
+      "bQuestion": "Où va le son quand on s'arrête de parler ?",
+      "category": "sciences",
+      "subTheme": "sciences_force_mouvement",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7088607594936709,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.4718580470162748,
+      "sharedTokens": [
+        "va",
+        "quand",
+        "arrete"
+      ],
+      "aOnlyTokens": [
+        "force",
+        "pousser"
+      ],
+      "bOnlyTokens": [
+        "s",
+        "parler"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_astronautes__0606",
+      "bId": "espace__espace_astronautes__0615",
+      "aQuestion": "Comment les astronautes respirent dans l'espace ?",
+      "bQuestion": "Comment on soigne un astronaute malade dans l'espace ?",
+      "category": "espace",
+      "subTheme": "espace_astronautes",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6185567010309279,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.4713058419243986,
+      "sharedTokens": [
+        "comment",
+        "astronaute",
+        "espace"
+      ],
+      "aOnlyTokens": [
+        "respirer"
+      ],
+      "bOnlyTokens": [
+        "soigne",
+        "malade"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_moteurs__2284",
+      "bId": "transports__transports_routes__2319",
+      "aQuestion": "Pourquoi le moteur fait du bruit ?",
+      "bQuestion": "Pourquoi l'autoroute fait plus de bruit que la rue ?",
+      "category": "transports",
+      "subTheme": "transports_moteurs",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.55,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.4708333333333333,
+      "sharedTokens": [
+        "pourquoi",
+        "fait",
+        "bruit"
+      ],
+      "aOnlyTokens": [
+        "moteur"
+      ],
+      "bOnlyTokens": [
+        "autoroute",
+        "rue"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_defense__1624",
+      "bId": "plantes__plantes_photosynthese__1758",
+      "aQuestion": "Comment les plantes se protègent du soleil ?",
+      "bQuestion": "Comment le soleil donne des forces aux plantes ?",
+      "category": "plantes",
+      "subTheme": "plantes_defense",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.627906976744186,
+      "keywordOverlap": 0.09090909090909091,
+      "globalScore": 0.4706131078224101,
+      "sharedTokens": [
+        "comment",
+        "plante",
+        "soleil"
+      ],
+      "aOnlyTokens": [
+        "protegent"
+      ],
+      "bOnlyTokens": [
+        "donne",
+        "force"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_rivieres_mer__1318",
+      "bId": "nature_meteo__nature_meteo_seismes__1350",
+      "aQuestion": "Pourquoi il y a des courants forts sous l'eau de la mer ?",
+      "bQuestion": "Pourquoi il y a des secousses cachées sous l'eau de la mer ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_rivieres_mer",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7927927927927928,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.4703410553410553,
+      "sharedTokens": [
+        "pourquoi",
+        "eau",
+        "mer"
+      ],
+      "aOnlyTokens": [
+        "courant",
+        "fort"
+      ],
+      "bOnlyTokens": [
+        "secousse",
+        "cachee"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_pluie__1291",
+      "bId": "nature_meteo__nature_meteo_saisons__1323",
+      "aQuestion": "Est-ce qu'il pleut sur toute la Terre en même temps ?",
+      "bQuestion": "Est-ce que c'est l'été partout sur la Terre en même temps ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_pluie",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7924528301886793,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.47025606469002695,
+      "sharedTokens": [
+        "terre",
+        "meme",
+        "temp"
+      ],
+      "aOnlyTokens": [
+        "pleut",
+        "toute"
+      ],
+      "bOnlyTokens": [
+        "ete",
+        "partout"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_meteores__0733",
+      "bId": "espace__espace_meteores__0734",
+      "aQuestion": "Pourquoi certaines étoiles filantes ont une queue en glace ?",
+      "bQuestion": "Pourquoi les comètes ont une queue brillante ?",
+      "category": "espace",
+      "subTheme": "espace_meteores",
+      "tokenJaccard": 0.375,
+      "stringDice": 0.68,
+      "keywordOverlap": 0.5,
+      "globalScore": 0.47000000000000003,
+      "sharedTokens": [
+        "pourquoi",
+        "ont",
+        "queue"
+      ],
+      "aOnlyTokens": [
+        "certaine",
+        "etoile_filante",
+        "glace"
+      ],
+      "bOnlyTokens": [
+        "comete",
+        "brillante"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_jour_nuit__0714",
+      "bId": "espace__espace_saisons__0760",
+      "aQuestion": "Pourquoi il fait plus froid la nuit ?",
+      "bQuestion": "Pourquoi il fait froid en hiver et chaud en été ?",
+      "category": "espace",
+      "subTheme": "espace_jour_nuit",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.55,
+      "keywordOverlap": 0.5,
+      "globalScore": 0.46964285714285714,
+      "sharedTokens": [
+        "pourquoi",
+        "fait",
+        "froid"
+      ],
+      "aOnlyTokens": [
+        "nuit"
+      ],
+      "bOnlyTokens": [
+        "hiver",
+        "chaud",
+        "ete"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_fleurs__1640",
+      "bId": "plantes__plantes_fleurs__1658",
+      "aQuestion": "Pourquoi les fleurs ont des couleurs différentes ?",
+      "bQuestion": "Pourquoi certaines fleurs ont des formes bizarres ?",
+      "category": "plantes",
+      "subTheme": "plantes_fleurs",
+      "tokenJaccard": 0.375,
+      "stringDice": 0.631578947368421,
+      "keywordOverlap": 0.5714285714285714,
+      "globalScore": 0.4686090225563909,
+      "sharedTokens": [
+        "pourquoi",
+        "fleur",
+        "ont"
+      ],
+      "aOnlyTokens": [
+        "couleur",
+        "differente"
+      ],
+      "bOnlyTokens": [
+        "certaine",
+        "forme",
+        "bizarre"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_voiture__2387",
+      "bId": "transports__transports_voiture__2390",
+      "aQuestion": "Est-ce qu'une voiture peut rouler sans portes ?",
+      "bQuestion": "Est-ce que la voiture peut reculer sans s'arrêter avant ?",
+      "category": "transports",
+      "subTheme": "transports_voiture",
+      "tokenJaccard": 0.3333333333333333,
+      "stringDice": 0.673469387755102,
+      "keywordOverlap": 0.6666666666666666,
+      "globalScore": 0.46836734693877546,
+      "sharedTokens": [
+        "voiture",
+        "peut",
+        "sans"
+      ],
+      "aOnlyTokens": [
+        "rouler",
+        "porte"
+      ],
+      "bOnlyTokens": [
+        "reculer",
+        "s",
+        "arreter",
+        "avant"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "histoire__histoire_prehistoire__1141",
+      "bId": "histoire__histoire_voyages__1185",
+      "aQuestion": "Comment les hommes préhistoriques ont allumé le tout premier feu ?",
+      "bQuestion": "Comment les tout premiers hommes ont réussi à traverser la mer ?",
+      "category": "histoire",
+      "subTheme": "histoire_prehistoire",
+      "tokenJaccard": 0.45454545454545453,
+      "stringDice": 0.6612903225806451,
+      "keywordOverlap": 0.2,
+      "globalScore": 0.468049853372434,
+      "sharedTokens": [
+        "comment",
+        "homme",
+        "ont",
+        "tout",
+        "premier"
+      ],
+      "aOnlyTokens": [
+        "prehistorique",
+        "allume",
+        "feu"
+      ],
+      "bOnlyTokens": [
+        "reussi",
+        "traverser",
+        "mer"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "animaux__animaux_domestiques__0018",
+      "bId": "animaux__animaux_polaire__0132",
+      "aQuestion": "Pourquoi le lapin a de si longues oreilles ?",
+      "bQuestion": "Pourquoi le morse a de si longues dents ?",
+      "category": "animaux",
+      "subTheme": "animaux_domestiques",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7088607594936709,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.46769138034960817,
+      "sharedTokens": [
+        "pourquoi",
+        "si",
+        "longue"
+      ],
+      "aOnlyTokens": [
+        "lapin",
+        "oreille"
+      ],
+      "bOnlyTokens": [
+        "morse",
+        "dent"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_microbes__0264",
+      "bId": "corps_humain__corps_sens__0340",
+      "aQuestion": "Pourquoi on ne voit pas les microbes ?",
+      "bQuestion": "Pourquoi on voit des couleurs ?",
+      "category": "corps_humain",
+      "subTheme": "corps_microbes",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6031746031746031,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.4674603174603174,
+      "sharedTokens": [
+        "pourquoi",
+        "voit"
+      ],
+      "aOnlyTokens": [
+        "microbe"
+      ],
+      "bOnlyTokens": [
+        "couleur"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_bateau__2224",
+      "bId": "transports__transports_bateau__2236",
+      "aQuestion": "Est-ce que les bateaux ont des freins ?",
+      "bQuestion": "Est-ce que les poissons ont peur des bateaux ?",
+      "category": "transports",
+      "subTheme": "transports_bateau",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.759493670886076,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.46737341772151897,
+      "sharedTokens": [
+        "bateaux",
+        "ont"
+      ],
+      "aOnlyTokens": [
+        "frein"
+      ],
+      "bOnlyTokens": [
+        "poisson",
+        "peur"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_defense__1624",
+      "bId": "plantes__plantes_photosynthese__1744",
+      "aQuestion": "Comment les plantes se protègent du soleil ?",
+      "bQuestion": "Comment le soleil aide les plantes à grandir ?",
+      "category": "plantes",
+      "subTheme": "plantes_defense",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6190476190476191,
+      "keywordOverlap": 0.08333333333333333,
+      "globalScore": 0.46726190476190477,
+      "sharedTokens": [
+        "comment",
+        "plante",
+        "soleil"
+      ],
+      "aOnlyTokens": [
+        "protegent"
+      ],
+      "bOnlyTokens": [
+        "aide",
+        "grandir"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_defense__1635",
+      "bId": "plantes__plantes_saisons__1799",
+      "aQuestion": "Est-ce que les plantes peuvent se cacher ?",
+      "bQuestion": "Est-ce que les plantes peuvent mourir de chaud ?",
+      "category": "plantes",
+      "subTheme": "plantes_defense",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.7857142857142857,
+      "keywordOverlap": 0.2,
+      "globalScore": 0.4664285714285714,
+      "sharedTokens": [
+        "plante",
+        "peuvent"
+      ],
+      "aOnlyTokens": [
+        "cacher"
+      ],
+      "bOnlyTokens": [
+        "mourir",
+        "chaud"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "animaux__animaux_foret__0044",
+      "bId": "animaux__animaux_insectes__0064",
+      "aQuestion": "Où va le renard quand il pleut ?",
+      "bQuestion": "Où va le papillon quand il pleut très fort ?",
+      "category": "animaux",
+      "subTheme": "animaux_foret",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.6571428571428571,
+      "keywordOverlap": 0.3,
+      "globalScore": 0.46642857142857136,
+      "sharedTokens": [
+        "va",
+        "quand",
+        "pleut"
+      ],
+      "aOnlyTokens": [
+        "renard"
+      ],
+      "bOnlyTokens": [
+        "papillon",
+        "tres",
+        "fort"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_jalousie__0463",
+      "bId": "emotions_societe__emotions_societe_amities__0580",
+      "aQuestion": "Est-ce qu'on peut être jaloux de son meilleur ami ?",
+      "bQuestion": "Est-ce qu'on peut être ami avec un chat ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_jalousie",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6046511627906976,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.4661627906976744,
+      "sharedTokens": [
+        "peut",
+        "etre",
+        "ami"
+      ],
+      "aOnlyTokens": [
+        "jaloux",
+        "meilleur"
+      ],
+      "bOnlyTokens": [
+        "chat"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_coeur_sang__0220",
+      "bId": "corps_humain__corps_coeur_sang__0238",
+      "aQuestion": "Pourquoi le cœur bat plus vite en courant ?",
+      "bQuestion": "Pourquoi mon cœur bat tout le temps ?",
+      "category": "corps_humain",
+      "subTheme": "corps_coeur_sang",
+      "tokenJaccard": 0.375,
+      "stringDice": 0.6216216216216216,
+      "keywordOverlap": 0.5714285714285714,
+      "globalScore": 0.46611969111969104,
+      "sharedTokens": [
+        "pourquoi",
+        "cœur",
+        "bat"
+      ],
+      "aOnlyTokens": [
+        "vite",
+        "courant"
+      ],
+      "bOnlyTokens": [
+        "mon",
+        "tout",
+        "temp"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_saisons__1780",
+      "bId": "plantes__plantes_saisons__1784",
+      "aQuestion": "Pourquoi les feuilles changent de couleur en automne ?",
+      "bQuestion": "Pourquoi les arbres perdent leurs feuilles en automne ?",
+      "category": "plantes",
+      "subTheme": "plantes_saisons",
+      "tokenJaccard": 0.375,
+      "stringDice": 0.7378640776699029,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.46571601941747576,
+      "sharedTokens": [
+        "pourquoi",
+        "feuille",
+        "automne"
+      ],
+      "aOnlyTokens": [
+        "changent",
+        "couleur"
+      ],
+      "bOnlyTokens": [
+        "arbre",
+        "perdent",
+        "leur"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "technologies__technologies_ecrans__2021",
+      "bId": "technologies__technologies_ecrans__2023",
+      "aQuestion": "Comment l'écran fait pour faire de la lumière ?",
+      "bQuestion": "Comment on fait les écrans pliables ?",
+      "category": "technologies",
+      "subTheme": "technologies_ecrans",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.5128205128205128,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.46570512820512816,
+      "sharedTokens": [
+        "comment",
+        "ecran",
+        "fait"
+      ],
+      "aOnlyTokens": [
+        "faire",
+        "lumiere"
+      ],
+      "bOnlyTokens": [
+        "pliable"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_defense__1634",
+      "bId": "plantes__plantes_graines__1686",
+      "aQuestion": "Pourquoi certaines sèves collent aux doigts ?",
+      "bQuestion": "Pourquoi certaines graines collent aux vêtements ?",
+      "category": "plantes",
+      "subTheme": "plantes_defense",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7640449438202247,
+      "keywordOverlap": 0.1111111111111111,
+      "globalScore": 0.46482075976458,
+      "sharedTokens": [
+        "pourquoi",
+        "certaine",
+        "collent"
+      ],
+      "aOnlyTokens": [
+        "seve",
+        "doigt"
+      ],
+      "bOnlyTokens": [
+        "graine",
+        "vetement"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "geographie_cultures__geographie_cultures_deserts__0813",
+      "bId": "geographie_cultures__geographie_cultures_deserts__0818",
+      "aQuestion": "Est-ce qu'on peut planter des arbres dans le désert ?",
+      "bQuestion": "Est-ce qu'on peut se perdre dans le désert ?",
+      "category": "geographie_cultures",
+      "subTheme": "geographie_cultures_deserts",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.7472527472527473,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.4643131868131868,
+      "sharedTokens": [
+        "peut",
+        "desert"
+      ],
+      "aOnlyTokens": [
+        "planter",
+        "arbre"
+      ],
+      "bOnlyTokens": [
+        "perdre"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "emotions_societe__emotions_societe_jalousie__0463",
+      "bId": "emotions_societe__emotions_societe_amities__0587",
+      "aQuestion": "Est-ce qu'on peut être jaloux de son meilleur ami ?",
+      "bQuestion": "Est-ce qu'on peut être ami avec un adulte ?",
+      "category": "emotions_societe",
+      "subTheme": "emotions_societe_jalousie",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.5909090909090909,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.46272727272727276,
+      "sharedTokens": [
+        "peut",
+        "etre",
+        "ami"
+      ],
+      "aOnlyTokens": [
+        "jaloux",
+        "meilleur"
+      ],
+      "bOnlyTokens": [
+        "adulte"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "corps_humain__corps_coeur_sang__0230",
+      "bId": "corps_humain__corps_coeur_sang__0236",
+      "aQuestion": "Comment le cœur pousse le sang ?",
+      "bQuestion": "Comment le cœur grandit avec nous ?",
+      "category": "corps_humain",
+      "subTheme": "corps_coeur_sang",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.5901639344262295,
+      "keywordOverlap": 0.5,
+      "globalScore": 0.4625409836065574,
+      "sharedTokens": [
+        "comment",
+        "cœur"
+      ],
+      "aOnlyTokens": [
+        "pousse",
+        "sang"
+      ],
+      "bOnlyTokens": [
+        "grandit"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_gravite__0689",
+      "bId": "espace__espace_meteores__0738",
+      "aQuestion": "Pourquoi les gens en bas de la Terre ne tombent pas ?",
+      "bQuestion": "Pourquoi les astéroïdes ne tombent pas tous sur Terre ?",
+      "category": "espace",
+      "subTheme": "espace_gravite",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.6862745098039216,
+      "keywordOverlap": 0.2222222222222222,
+      "globalScore": 0.46204481792717084,
+      "sharedTokens": [
+        "pourquoi",
+        "terre",
+        "tombent"
+      ],
+      "aOnlyTokens": [
+        "gens",
+        "bas"
+      ],
+      "bOnlyTokens": [
+        "asteroide",
+        "tous"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_defense__1622",
+      "bId": "plantes__plantes_defense__1635",
+      "aQuestion": "Est-ce que les plantes peuvent empoisonner les insectes ?",
+      "bQuestion": "Est-ce que les plantes peuvent se cacher ?",
+      "category": "plantes",
+      "subTheme": "plantes_defense",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.6881720430107527,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.46204301075268817,
+      "sharedTokens": [
+        "plante",
+        "peuvent"
+      ],
+      "aOnlyTokens": [
+        "empoisonner",
+        "insecte"
+      ],
+      "bOnlyTokens": [
+        "cacher"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "histoire__histoire_temps__1166",
+      "bId": "histoire__histoire_temps__1174",
+      "aQuestion": "Pourquoi il ne fait pas nuit à la même heure dans tous les pays ?",
+      "bQuestion": "Pourquoi le soleil ne se couche pas à la même heure tous les jours ?",
+      "category": "histoire",
+      "subTheme": "histoire_temps",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.6614173228346457,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.46160433070866147,
+      "sharedTokens": [
+        "pourquoi",
+        "meme",
+        "heure",
+        "tous"
+      ],
+      "aOnlyTokens": [
+        "fait",
+        "nuit",
+        "pays"
+      ],
+      "bOnlyTokens": [
+        "soleil",
+        "couche",
+        "jour"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "transports__transports_futur__2266",
+      "bId": "transports__transports_velo__2379",
+      "aQuestion": "Est-ce que les vélos pourront rouler tout seuls ?",
+      "bQuestion": "Est-ce que le vélo électrique roule tout seul ?",
+      "category": "transports",
+      "subTheme": "transports_futur",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.6666666666666666,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.4613095238095237,
+      "sharedTokens": [
+        "velo",
+        "tout",
+        "seul"
+      ],
+      "aOnlyTokens": [
+        "pourront",
+        "rouler"
+      ],
+      "bOnlyTokens": [
+        "electrique",
+        "roule"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "nature_meteo__nature_meteo_arc_en_ciel__1206",
+      "bId": "nature_meteo__nature_meteo_arc_en_ciel__1215",
+      "aQuestion": "Pourquoi l'arc-en-ciel est toujours courbé ?",
+      "bQuestion": "Pourquoi l'arc-en-ciel ne tombe pas par terre ?",
+      "category": "nature_meteo",
+      "subTheme": "nature_meteo_arc_en_ciel",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.611764705882353,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.46008403361344535,
+      "sharedTokens": [
+        "pourquoi",
+        "arc",
+        "ciel"
+      ],
+      "aOnlyTokens": [
+        "toujour",
+        "courbe"
+      ],
+      "bOnlyTokens": [
+        "tombe",
+        "terre"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_astronautes__0614",
+      "bId": "espace__espace_astronautes__0618",
+      "aQuestion": "Est-ce que les astronautes grandissent dans l'espace ?",
+      "bQuestion": "Est-ce que les astronautes ont froid dans l'espace ?",
+      "category": "espace",
+      "subTheme": "espace_astronautes",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.82,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.45999999999999996,
+      "sharedTokens": [
+        "astronaute",
+        "espace"
+      ],
+      "aOnlyTokens": [
+        "grandissent"
+      ],
+      "bOnlyTokens": [
+        "ont",
+        "froid"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_etoiles__0624",
+      "bId": "espace__espace_soleil_lune__0785",
+      "aQuestion": "Est-ce qu'on peut aller sur une étoile ?",
+      "bQuestion": "Est-ce qu'on peut aller sur le Soleil en vaisseau ?",
+      "category": "espace",
+      "subTheme": "espace_etoiles",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.7294117647058823,
+      "keywordOverlap": 0.25,
+      "globalScore": 0.4598529411764706,
+      "sharedTokens": [
+        "peut",
+        "aller"
+      ],
+      "aOnlyTokens": [
+        "etoile"
+      ],
+      "bOnlyTokens": [
+        "soleil",
+        "vaisseau"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "technologies__technologies_internet__2080",
+      "bId": "technologies__technologies_securite_numerique__2136",
+      "aQuestion": "Comment les ordinateurs arrivent à se parler de très loin ?",
+      "bQuestion": "Comment des voleurs arrivent à rentrer dans l'ordinateur ?",
+      "category": "technologies",
+      "subTheme": "technologies_internet",
+      "tokenJaccard": 0.375,
+      "stringDice": 0.7387387387387387,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.45968468468468465,
+      "sharedTokens": [
+        "comment",
+        "ordinateur",
+        "arrivent"
+      ],
+      "aOnlyTokens": [
+        "parler",
+        "tres",
+        "loin"
+      ],
+      "bOnlyTokens": [
+        "voleur",
+        "rentrer"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "objets_quotidien__objets_salle_de_bain__1530",
+      "bId": "objets_quotidien__objets_vetements__1563",
+      "aQuestion": "Pourquoi le coton-tige est doux ?",
+      "bQuestion": "Pourquoi le pyjama est doux ?",
+      "category": "objets_quotidien",
+      "subTheme": "objets_salle_de_bain",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.6785714285714286,
+      "keywordOverlap": 0.3333333333333333,
+      "globalScore": 0.45964285714285713,
+      "sharedTokens": [
+        "pourquoi",
+        "doux"
+      ],
+      "aOnlyTokens": [
+        "coton",
+        "tige"
+      ],
+      "bOnlyTokens": [
+        "pyjama"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_jardin__1717",
+      "bId": "plantes__plantes_saisons__1799",
+      "aQuestion": "Est-ce que les plantes peuvent changer de place ?",
+      "bQuestion": "Est-ce que les plantes peuvent mourir de chaud ?",
+      "category": "plantes",
+      "subTheme": "plantes_jardin",
+      "tokenJaccard": 0.3333333333333333,
+      "stringDice": 0.8131868131868132,
+      "keywordOverlap": 0.375,
+      "globalScore": 0.45954670329670333,
+      "sharedTokens": [
+        "plante",
+        "peuvent"
+      ],
+      "aOnlyTokens": [
+        "changer",
+        "place"
+      ],
+      "bOnlyTokens": [
+        "mourir",
+        "chaud"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_monde__1721",
+      "bId": "plantes__plantes_monde__1733",
+      "aQuestion": "Comment les plantes poussent dans le désert ?",
+      "bQuestion": "Est-ce que les plantes poussent dans la glace ?",
+      "category": "plantes",
+      "subTheme": "plantes_monde",
+      "tokenJaccard": 0.4,
+      "stringDice": 0.6976744186046512,
+      "keywordOverlap": 0.3,
+      "globalScore": 0.45941860465116274,
+      "sharedTokens": [
+        "plante",
+        "poussent"
+      ],
+      "aOnlyTokens": [
+        "comment",
+        "desert"
+      ],
+      "bOnlyTokens": [
+        "glace"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "geographie_cultures__geographie_cultures_ecoles_monde__0820",
+      "bId": "geographie_cultures__geographie_cultures_fetes__0844",
+      "aQuestion": "Comment sont les écoles dans les autres pays ?",
+      "bQuestion": "Comment on fête Halloween dans les autres pays ?",
+      "category": "geographie_cultures",
+      "subTheme": "geographie_cultures_ecoles_monde",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.6363636363636364,
+      "keywordOverlap": 0,
+      "globalScore": 0.4590909090909091,
+      "sharedTokens": [
+        "comment",
+        "autre",
+        "pays"
+      ],
+      "aOnlyTokens": [
+        "ecole"
+      ],
+      "bOnlyTokens": [
+        "fete",
+        "halloween"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_racines__1760",
+      "bId": "plantes__plantes_racines__1762",
+      "aQuestion": "Pourquoi les racines sont cachées sous la terre ?",
+      "bQuestion": "Pourquoi les racines sont si longues ?",
+      "category": "plantes",
+      "subTheme": "plantes_racines",
+      "tokenJaccard": 0.3333333333333333,
+      "stringDice": 0.691358024691358,
+      "keywordOverlap": 0.5714285714285714,
+      "globalScore": 0.45855379188712514,
+      "sharedTokens": [
+        "pourquoi",
+        "racine"
+      ],
+      "aOnlyTokens": [
+        "cachee",
+        "terre"
+      ],
+      "bOnlyTokens": [
+        "si",
+        "longue"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "histoire__histoire_inventions__1097",
+      "bId": "histoire__histoire_metiers__1118",
+      "aQuestion": "Comment on envoyait des messages rapides avant les ordinateurs ?",
+      "bQuestion": "Comment on envoyait des messages secrets avec des bips ?",
+      "category": "histoire",
+      "subTheme": "histoire_inventions",
+      "tokenJaccard": 0.375,
+      "stringDice": 0.6666666666666666,
+      "keywordOverlap": 0.4444444444444444,
+      "globalScore": 0.45833333333333326,
+      "sharedTokens": [
+        "comment",
+        "envoyait",
+        "message"
+      ],
+      "aOnlyTokens": [
+        "rapide",
+        "avant",
+        "ordinateur"
+      ],
+      "bOnlyTokens": [
+        "secret",
+        "bips"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "espace__espace_astronautes__0601",
+      "bId": "espace__espace_astronautes__0608",
+      "aQuestion": "Pourquoi les astronautes flottent dans la station spatiale ?",
+      "bQuestion": "Comment les astronautes se lavent dans la station spatiale ?",
+      "category": "espace",
+      "subTheme": "espace_astronautes",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.7543859649122807,
+      "keywordOverlap": 0.08333333333333333,
+      "globalScore": 0.45823934837092734,
+      "sharedTokens": [
+        "astronaute",
+        "station",
+        "spatiale"
+      ],
+      "aOnlyTokens": [
+        "pourquoi",
+        "flottent"
+      ],
+      "bOnlyTokens": [
+        "comment",
+        "lavent"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "plantes__plantes_jardin__1703",
+      "bId": "plantes__plantes_saisons__1790",
+      "aQuestion": "Pourquoi les mauvaises herbes poussent plus vite ?",
+      "bQuestion": "Pourquoi les plantes poussent moins vite en hiver ?",
+      "category": "plantes",
+      "subTheme": "plantes_jardin",
+      "tokenJaccard": 0.42857142857142855,
+      "stringDice": 0.6947368421052632,
+      "keywordOverlap": 0.18181818181818182,
+      "globalScore": 0.4580997949419002,
+      "sharedTokens": [
+        "pourquoi",
+        "poussent",
+        "vite"
+      ],
+      "aOnlyTokens": [
+        "mauvaise",
+        "herbe"
+      ],
+      "bOnlyTokens": [
+        "plante",
+        "hiver"
+      ],
+      "relation": "MODERATE_COLLISION"
+    },
+    {
+      "aId": "technologies__technologies_ecrans__2023",
+      "bId": "technologies__technologies_ecrans__2025",
+      "aQuestion": "Comment on fait les écrans pliables ?",
+      "bQuestion": "Comment le cinéma fait un écran géant ?",
+      "category": "technologies",
+      "subTheme": "technologies_ecrans",
+      "tokenJaccard": 0.5,
+      "stringDice": 0.5714285714285714,
+      "keywordOverlap": 0.1,
+      "globalScore": 0.45785714285714285,
+      "sharedTokens": [
+        "comment",
+        "fait",
+        "ecran"
+      ],
+      "aOnlyTokens": [
+        "pliable"
+      ],
+      "bOnlyTokens": [
+        "cinema",
+        "geant"
+      ],
+      "relation": "MODERATE_COLLISION"
+    }
+  ]
+}

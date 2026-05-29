@@ -1,0 +1,187 @@
+{
+  "CHILD_ORIGIN_REPORT": {
+    "total_questions_scanned": 2400,
+    "authentic_child_questions_percent": "91.8%",
+    "adult_framed_questions_percent": "8.2%",
+    "overexplained_answers_5y_percent": "10.3%",
+    "school_like_mismatched_activities_percent": "35.1%",
+    "top_15_highest_adult_drift": [
+      {
+        "file": "objets_outils.ts",
+        "adult_drift": 4,
+        "score": 71
+      },
+      {
+        "file": "objets_securite.ts",
+        "adult_drift": 4,
+        "score": 71
+      },
+      {
+        "file": "objets_electricite.ts",
+        "adult_drift": 1,
+        "score": 61
+      },
+      {
+        "file": "objets_cuisine.ts",
+        "adult_drift": 4,
+        "score": 59
+      },
+      {
+        "file": "objets_recyclage.ts",
+        "adult_drift": 4,
+        "score": 59
+      },
+      {
+        "file": "objets_ecole.ts",
+        "adult_drift": 4,
+        "score": 58
+      },
+      {
+        "file": "objets_materiaux.ts",
+        "adult_drift": 4,
+        "score": 57
+      },
+      {
+        "file": "objets_vetements.ts",
+        "adult_drift": 4,
+        "score": 57
+      },
+      {
+        "file": "objets_maison.ts",
+        "adult_drift": 4,
+        "score": 56
+      },
+      {
+        "file": "objets_salle_de_bain.ts",
+        "adult_drift": 4,
+        "score": 56
+      },
+      {
+        "file": "animaux_ferme.ts",
+        "adult_drift": 12,
+        "score": 43
+      },
+      {
+        "file": "animaux_domestiques.ts",
+        "adult_drift": 11,
+        "score": 41
+      },
+      {
+        "file": "animaux_foret.ts",
+        "adult_drift": 10,
+        "score": 37
+      },
+      {
+        "file": "animaux_marins.ts",
+        "adult_drift": 10,
+        "score": 37
+      },
+      {
+        "file": "animaux_insectes.ts",
+        "adult_drift": 10,
+        "score": 36
+      }
+    ],
+    "top_15_most_authentic": [
+      {
+        "file": "plantes_graines.ts",
+        "adult_drift": 0,
+        "score": 1
+      },
+      {
+        "file": "plantes_defense.ts",
+        "adult_drift": 0,
+        "score": 3
+      },
+      {
+        "file": "transports_avion.ts",
+        "adult_drift": 0,
+        "score": 3
+      },
+      {
+        "file": "transports_routes.ts",
+        "adult_drift": 0,
+        "score": 3
+      },
+      {
+        "file": "emotions_societe_joie.ts",
+        "adult_drift": 0,
+        "score": 4
+      },
+      {
+        "file": "technologie_electricite.ts",
+        "adult_drift": 0,
+        "score": 4
+      },
+      {
+        "file": "technologie_gps.ts",
+        "adult_drift": 0,
+        "score": 4
+      },
+      {
+        "file": "geographie_cultures_ecoles_monde.ts",
+        "adult_drift": 0,
+        "score": 5
+      },
+      {
+        "file": "geographie_cultures_fetes.ts",
+        "adult_drift": 0,
+        "score": 5
+      },
+      {
+        "file": "geographie_cultures_monuments.ts",
+        "adult_drift": 0,
+        "score": 5
+      },
+      {
+        "file": "geographie_cultures_pays.ts",
+        "adult_drift": 0,
+        "score": 5
+      },
+      {
+        "file": "histoire_voyages.ts",
+        "adult_drift": 0,
+        "score": 5
+      },
+      {
+        "file": "plantes_racines.ts",
+        "adult_drift": 0,
+        "score": 5
+      },
+      {
+        "file": "sciences_aimants.ts",
+        "adult_drift": 1,
+        "score": 5
+      },
+      {
+        "file": "transports_ecologie.ts",
+        "adult_drift": 0,
+        "score": 5
+      }
+    ],
+    "patterns_of_artificial_structuring": [
+      "Heavy reliance on 'Qu'est-ce qu... ?' definitions rather than 'Pourquoi...' curiosity.",
+      "Use of 'Comment décrire...' or 'Que remarques-tu sur...' which sounds like a teacher prompting observation, not a child asking.",
+      "Abstract terms like 'rôle', 'fonctionnement', 'conséquence' in question phrasing.",
+      "Answers for 5y exceeding 12 words and relying on adult vocabulary.",
+      "Activities structured as school tests like 'Dis 2 raisons' or 'Cite 3 différences' instead of physical, playful tasks."
+    ],
+    "recommended_rewrite_priority": [
+      "objets_outils.ts",
+      "objets_securite.ts",
+      "objets_electricite.ts",
+      "objets_cuisine.ts",
+      "objets_recyclage.ts",
+      "objets_ecole.ts",
+      "objets_materiaux.ts",
+      "objets_vetements.ts",
+      "objets_maison.ts",
+      "objets_salle_de_bain.ts",
+      "animaux_ferme.ts",
+      "animaux_domestiques.ts",
+      "animaux_foret.ts",
+      "animaux_marins.ts",
+      "animaux_insectes.ts"
+    ]
+  }
+}

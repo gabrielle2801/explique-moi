@@ -89,12 +89,13 @@ export function trackQuestionSubmitted(props?: AnalyticsProps) {
   return track(EVENTS.QUESTION_SUBMITTED, props);
 }
 
+let limitReachedFired = false;
+
 export function trackLimitReached(props?: AnalyticsProps) {
   if (typeof window !== "undefined") {
     // Guard: fire only once per session
-    const KEY = "gc_limit_reached_fired";
-    if (sessionStorage.getItem(KEY)) return;
-    sessionStorage.setItem(KEY, "true");
+    if (limitReachedFired) return;
+    limitReachedFired = true;
   }
   return track(EVENTS.LIMIT_REACHED, props);
 }

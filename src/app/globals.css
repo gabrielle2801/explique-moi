@@ -1,92 +1,115 @@
+/* =========================
+   Theme variables (utilisées dans page.module.css)
+   ========================= */
 :root {
-  --primary-color: #4A90E2;
-  /* Soft Blue */
-  --primary-gradient: linear-gradient(135deg, #4A90E2 0%, #007AFF 100%);
-  --secondary-color: #50E3C2;
-  /* Mint Green */
-  --accent-color: #F8E71C;
-  /* Warm Yellow */
-  --background-color: #F0F4F8;
-  /* Light Grey/Blue Premium */
-  --text-color: #2D3748;
-  --text-muted: #718096;
-  --card-bg: rgba(255, 255, 255, 0.95);
-  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
-  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --primary-color: #3B82F6;
+  /* bleu curiosité */
+  --primary-hover: #2563EB;
+  --primary-light: rgba(59, 130, 246, 0.08);
+
+  --secondary-color: #2DD4BF;
+  /* turquoise doux */
+  --secondary-hover: #14B8A6;
+  --secondary-light: rgba(45, 212, 191, 0.08);
+
+  --accent-color: #F59E0B;
+  /* jaune exploration */
+  --accent-hover: #D97706;
+  --accent-light: rgba(245, 158, 11, 0.08);
+
+  --premium-gold: #D4AF37;
+  --premium-gold-light: #FFFDF5;
+
+  --text-main: #1F2937;
+  /* gris très foncé */
+  --text-muted: #6B7280;
+  /* gris moyen */
+
+  --bg: #F8FAFC;
+  /* fond léger */
+  --card: #FFFFFF;
+  /* blanc pur */
+  --border: #E5E7EB;
+  /* bordure légère */
+  --border-focus: #3B82F6;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 12px 30px rgba(0, 0, 0, 0.08);
+  --shadow: var(--shadow-md); /* compatible fallback */
+
+  /* Border Radiuses */
+  --radius-sm: 8px;
+  --radius-md: 16px;
   --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  /* Transitions */
+  --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-* {
+/* =========================
+   Base reset (safe)
+   ========================= */
+*,
+*::before,
+*::after {
   box-sizing: border-box;
-  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
   margin: 0;
+  padding: 0;
 }
 
 body {
-  background-color: var(--background-color);
-  background-image: radial-gradient(circle at 10% 20%, rgba(74, 144, 226, 0.05) 0%, transparent 20%),
-    radial-gradient(circle at 90% 80%, rgba(80, 227, 194, 0.05) 0%, transparent 20%);
-  color: var(--text-color);
-  line-height: 1.6;
-  min-height: 100vh;
+  font-family: 'Nunito', 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--text-main);
+  line-height: 1.5;
+  background:
+    radial-gradient(900px 450px at 70% 25%, rgba(45, 212, 191, 0.10), transparent 60%),
+    radial-gradient(900px 450px at 25% 20%, rgba(47, 128, 237, 0.10), transparent 60%),
+    var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  display: block;
 }
 
 a {
-  text-decoration: none;
   color: inherit;
+  text-decoration: none;
 }
 
-/* Utilities */
-.container {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 2rem 1rem;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+a:hover {
+  text-decoration: none;
 }
 
-.btn {
-  border: none;
-  border-radius: 50px;
-  padding: 12px 24px;
-  font-size: 1rem;
-  font-weight: 700;
-  cursor: pointer;
-  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: var(--shadow-sm);
+:focus-visible {
+  outline: 3px solid var(--border-focus);
+  outline-offset: 2px;
 }
 
-.btn:active {
-  transform: scale(0.96);
+/* =========================
+   Global helpers used in page.tsx
+   ========================= */
+
+/* fade-in class is used: `${styles.cardAction} fade-in` */
+.fade-in {
+  animation: fadeIn 220ms ease-out both;
 }
 
-.btn-primary {
-  background: var(--primary-gradient);
-  color: white;
-  box-shadow: 0 4px 15px rgba(74, 144, 226, 0.3);
-}
-
-.btn-primary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(74, 144, 226, 0.4);
-}
-
-.card {
-  background: var(--card-bg);
-  border-radius: var(--radius-lg);
-  padding: 32px;
-  box-shadow: var(--shadow-md);
-  margin-bottom: 1.5rem;
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.5);
-}
-
-/* Animations */
 @keyframes fadeIn {
   from {
     opacity: 0;
-    transform: translateY(10px);
+    transform: translateY(6px);
   }
 
   to {
@@ -95,29 +118,84 @@ a {
   }
 }
 
-.fade-in {
-  animation: fadeIn 0.5s ease-out forwards;
-}
+/* pulse animation used in voice button inline style */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
 
-.bounce {
-  animation: bounce 2s infinite;
-}
+  50% {
+    transform: scale(1.08);
+    opacity: 0.85;
+  }
 
-@keyframes bounce {
-
-  0%,
-  20%,
-  50%,
-  80%,
   100% {
-    transform: translateY(0);
+    transform: scale(1);
+    opacity: 1;
   }
+}
 
-  40% {
-    transform: translateY(-10px);
-  }
+/* You also use: className="card fade-in" in limitReached UI */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  padding: 28px;
+}
 
-  60% {
-    transform: translateY(-5px);
-  }
+/* Buttons: you use "btn" and "btn btn-primary" a lot */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border);
+  background: #ffffff;
+  color: var(--text-main);
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-fast);
+}
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-primary {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(59, 130, 246, 0.2);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--primary-hover);
+  border-color: var(--primary-hover);
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.35);
+}
+
+.btn-primary:active:not(:disabled) {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
 }

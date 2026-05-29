@@ -14,16 +14,20 @@ export default function Footer() {
             gap: '10px',
             alignItems: 'center'
         }}>
-            <div style={{ display: 'flex', gap: '15px', flexWrap: 'wrap', justifyContent: 'center' }}>
-                <Link href="/mentions-legales" style={{ textDecoration: 'none', color: 'inherit' }}>
+             <div style={{ display: 'flex', gap: '8px 16px', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', lineHeight: '2' }}>
+                <Link href="/mentions-legales" style={{ textDecoration: 'none', color: 'inherit', padding: '6px 8px', borderRadius: '4px', transition: 'var(--transition-fast)' }}>
                     Mentions légales
                 </Link>
-                <span>•</span>
-                <Link href="/confidentialite" style={{ textDecoration: 'none', color: 'inherit' }}>
+                <span style={{ color: '#ccc', userSelect: 'none' }}>•</span>
+                <Link href="/confidentialite" style={{ textDecoration: 'none', color: 'inherit', padding: '6px 8px', borderRadius: '4px', transition: 'var(--transition-fast)' }}>
                     Politique de confidentialité
                 </Link>
-                <span>•</span>
-                <a href="mailto:contact@explique-moi.com" style={{ textDecoration: 'none', color: 'inherit' }}>
+                <span style={{ color: '#ccc', userSelect: 'none' }}>•</span>
+                <Link href="/conditions" style={{ textDecoration: 'none', color: 'inherit', padding: '6px 8px', borderRadius: '4px', transition: 'var(--transition-fast)' }}>
+                    Conditions d’utilisation
+                </Link>
+                <span style={{ color: '#ccc', userSelect: 'none' }}>•</span>
+                <a href="mailto:explique.moi.app@gmail.com" style={{ textDecoration: 'none', color: 'inherit', padding: '6px 8px', borderRadius: '4px', transition: 'var(--transition-fast)' }}>
                     Contact
                 </a>
             </div>

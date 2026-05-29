@@ -1,367 +1,524 @@
-'use client';
+"use client";
 
-import { useSearchParams, useRouter } from 'next/navigation';
-import Link from 'next/link';
-import { useEffect, useState, Suspense } from 'react';
-import styles from '../page.module.css';
-import Image from 'next/image';
+import { useSearchParams, useRouter } from "next/navigation";
+import { useEffect, useMemo, useState, Suspense } from "react";
+import Link from "next/link";
+import Image from "next/image";
+import type { MatchResponse, UXMode, QuestionSuggestion } from "../../lib/engine/types";
+import { getAnswer } from "../../lib/shared/answers";
+import type { QuestionItem, Age } from "../../data/questions/types";
+import styles from "./page.module.css";
 
-const categoryImages: Record<string, string> = {
-    nature: '/illustrations/Image 4.png',
-    animaux: '/illustrations/Image 7.png',
-    corps: '/illustrations/Image 12.png',
-    emotions: '/illustrations/Image 6.png',
-    univers: '/illustrations/Image 11.png',
-    societe: '/illustrations/Image 2.png', // Fallback
-    diverse: '/illustrations/Image 2.png'  // Fallback
-};
-import { findBestMatch, getAnswer, suggestQuestions } from '../../lib/questions';
-import { Age, QuestionItem } from '../../data/questions';
-import { useSpeech } from '../../hooks/useSpeech';
-import { canAskQuestionToday, markQuestionAskedToday, logLimitReached } from '../../lib/dailyLimit';
-import { track, trackLimitReached, trackPremiumClick } from '../../lib/analytics';
+function getCategoryMeta(category: string) {
+  switch (category) {
+    case "nature_meteo":
+      return { label: "Nature", emoji: "🌿" };
+    case "animaux":
+      return { label: "Animaux", emoji: "🐾" };
+    case "espace":
+      return { label: "Espace", emoji: "🌌" };
+    case "corps_humain":
+      return { label: "Corps humain", emoji: "🧠" };
+    case "sciences":
+      return { label: "Sciences", emoji: "🔬" };
+    case "technologies":
+      return { label: "Technologie", emoji: "🤖" };
+    case "plantes":
+      return { label: "Plantes", emoji: "🌱" };
+    case "transports":
+      return { label: "Transports", emoji: "🚗" };
+    case "emotions_societe":
+      return { label: "Émotions", emoji: "💛" };
+    case "histoire":
+      return { label: "Histoire", emoji: "🏰" };
+    case "geographie_cultures":
+      return { label: "Géographie", emoji: "🌍" };
+    case "objets_quotidien":
+      return { label: "Objets", emoji: "🧩" };
+    default:
+      return { label: category, emoji: "✨" };
+  }
+}
 
-const formatQuestion = (text: string) => {
-    if (!text) return '';
-    let formatted = text.trim();
-    // Capitalize first letter
-    formatted = formatted.charAt(0).toUpperCase() + formatted.slice(1);
+function getSuggestionTitle(mode: UXMode | null) {
+  if (mode === "DIRECT_ANSWER") return "Pour aller plus loin…";
+  if (mode === "AMBIGUITY") return "Tu voulais peut-être dire…";
+  return "Essaie plutôt avec ces questions…";
+}
 
-    // Add ? if interrogative start and missing ?
-    const isInterrogative = /^(Pourquoi|Comment|Quand|Où|Qui|Quel|Quelle)/i.test(formatted);
-    if (isInterrogative && !formatted.endsWith('?') && !formatted.endsWith('!') && !formatted.endsWith('.')) {
-        formatted += ' ?';
+function getBridgeMessage(result: MatchResponse): string | null {
+  const r = result as MatchResponse & {
+    debug?: {
+      reason?: string;
+      topScore?: number;
+      top1Score?: number;
+      score?: number;
+      finalScore?: number;
+      top1?: { score?: { final?: number; exactScore?: number } };
+    };
+    score?: { final?: number; exactScore?: number };
+  };
+
+  if (r.type !== "DIRECT_ANSWER") return null;
+
+  const reason = r.debug?.reason || "";
+  const exactScore =
+    r.score?.exactScore ??
+    r.debug?.top1?.score?.exactScore ??
+    undefined;
+
+  const finalScore =
+    r.score?.final ??
+    r.debug?.topScore ??
+    r.debug?.top1Score ??
+    r.debug?.score ??
+    r.debug?.finalScore ??
+    r.debug?.top1?.score?.final ??
+    undefined;
+
+  const lowExact = exactScore === 0;
+  const lowFinal = typeof finalScore === "number" && finalScore < 6;
+  const moderateFinal = typeof finalScore === "number" && finalScore < 8;
+
+  if (lowExact || lowFinal) {
+    return "Je n'ai pas la réponse exacte, mais j'ai trouvé ceci :";
+  }
+
+  if (reason === "DIRECT_HIGH_CONFIDENCE" && moderateFinal) {
+    return "J’ai trouvé une réponse très proche à ta question :";
+  }
+
+  return null;
+}
+
+function groupSuggestionsByCategory(items: QuestionSuggestion[]) {
+  const groups = new Map<string, QuestionSuggestion[]>();
+
+  for (const item of items) {
+    const category = item.category || "autres";
+    const current = groups.get(category) || [];
+    current.push(item);
+    groups.set(category, current);
+  }
+
+  return Array.from(groups.entries()).map(([category, suggestions]) => ({
+    category,
+    suggestions,
+    meta: getCategoryMeta(category),
+  }));
+}
+
+function SpeakButton({ text }: { text: string }) {
+  const [speaking, setSpeaking] = useState(false);
+  const [supported, setSupported] = useState(false);
+
+  useEffect(() => {
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      setSupported(true);
     }
+  }, []);
 
-    // Add space before ?
-    formatted = formatted.replace(/([^\s])\?$/, '$1 ?');
+  const toggleSpeak = () => {
+    if (!supported) return;
 
-    return formatted;
-};
+    if (speaking) {
+      window.speechSynthesis.cancel();
+      setSpeaking(false);
+    } else {
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = "fr-FR";
+      u.onend = () => setSpeaking(false);
+      window.speechSynthesis.speak(u);
+      setSpeaking(true);
+    }
+  };
+
+  useEffect(() => {
+    return () => {
+      if (typeof window !== "undefined" && "speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+    };
+  }, []);
+
+  if (!supported) return null;
+
+  return (
+    <div className={styles.audioBlock}>
+      <button onClick={toggleSpeak} className={styles.listenBtn}>
+        <span>{speaking ? "⏹️" : "🔊"}</span>
+        {speaking ? "Arrêter la lecture" : "Écouter la réponse"}
+      </button>
+    </div>
+  );
+}
 
 function ResultContent() {
-    const searchParams = useSearchParams();
-    const router = useRouter();
+  const searchParams = useSearchParams();
+  const router = useRouter();
+  const [copied, setCopied] = useState(false);
 
-    const ageParam = searchParams.get('age');
-    const qParam = searchParams.get('q');
+  const qParam = searchParams.get("q") || "";
+  const ageParam = searchParams.get("age") || "";
 
-    const [age, setAge] = useState<Age>(6);
-    const [match, setMatch] = useState<QuestionItem | null>(null);
-    const [suggestions, setSuggestions] = useState<QuestionItem[]>([]);
-    const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [match, setMatch] = useState<QuestionItem | null>(null);
+  const [suggestions, setSuggestions] = useState<QuestionSuggestion[]>([]);
+  const [mode, setMode] = useState<UXMode | null>(null);
+  const [age, setAge] = useState<Age>(7);
+  const [bridgeMessage, setBridgeMessage] = useState<string | null>(null);
+  const [isLimited, setIsLimited] = useState(false);
 
-    const { isSupported, isPlaying, isPaused, speak, pause, resume, cancel } = useSpeech();
+  const parsedAge = useMemo(() => Number(ageParam), [ageParam]);
+  const groupedSuggestions = useMemo(
+    () => groupSuggestionsByCategory(suggestions.slice(0, 3)),
+    [suggestions]
+  );
 
-    // Daily Limit Logic using top-level imports ensures consistent behavior
-    // and better tree-shaking.
+  useEffect(() => {
+    const fetchQuestion = async () => {
+      try {
+        setLoading(true);
+        setError(null);
+        setMatch(null);
+        setSuggestions([]);
+        setBridgeMessage(null);
 
-    useEffect(() => {
-        if (!qParam) {
-            router.push('/');
-            return;
+        if (!qParam.trim()) {
+          throw new Error("Missing query parameter 'q' (empty).");
         }
 
-        // Parse Age
-        let parsedAge: Age = 6;
-        if (ageParam && ['5', '6', '7', '8'].includes(ageParam)) {
-            parsedAge = parseInt(ageParam) as Age;
-        }
-        setAge(parsedAge);
-
-        // Find Match
-        // findBestMatch now returns { match: QuestionItem | null, suggestions: QuestionItem[] }
-        const { match: foundMatch, suggestions: searchSuggestions } = findBestMatch(qParam);
-
-        if (foundMatch) {
-            // Check limit using the MATCHED question TEXT
-            if (!canAskQuestionToday(foundMatch.question)) {
-                // Limit reached AND different question
-                console.log('[Result] Limit reached for new question, redirecting home.');
-                logLimitReached();
-                trackLimitReached();
-                router.push('/');
-                return;
-            }
-
-            // Allowed: Mark it as the daily question
-            markQuestionAskedToday(foundMatch.question);
-
-            setMatch(foundMatch);
-            // Storage.ts legacy counter removed as per audit.
-
-            // Track successful answer
-            track('question_answered_today', {
-                age: parsedAge,
-                category: foundMatch.category,
-                questionId: foundMatch.id
-            });
-            console.log('question_answered_today', { id: foundMatch.id, q: qParam });
+        const a = parsedAge;
+        if (a === 5 || a === 6 || a === 7 || a === 8) {
+          setAge(a);
         } else {
-            // No high-confidence match found
-            setMatch(null);
-            setSuggestions(searchSuggestions.length > 0 ? searchSuggestions : suggestQuestions(3));
+          setAge(7);
         }
 
-        setLoading(false);
+        console.log("[UI] URL query read:", qParam);
+        console.log("[UI] Request body mapped:", JSON.stringify({ query: qParam }));
 
-    }, [qParam, ageParam, router]);
+        const res = await fetch("/api/search", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ query: qParam }),
+        });
 
-    // Stop audio when content changes
-    useEffect(() => {
-        cancel();
-    }, [match, age, cancel]);
+        if (!res.ok) {
+          throw new Error(`Erreur réseau (${res.status})`);
+        }
 
-    const handleSpeak = () => {
-        if (!match) return;
+        const result = (await res.json()) as MatchResponse;
+        console.log("[UI] API Response mode:", result.type, "| reason:", result.debug?.reason || "N/A", "| isLimited:", result.quota?.isLimited);
 
-        track('tts_play_clicked');
+        setMode(result.type);
+        setBridgeMessage(getBridgeMessage(result));
+        setIsLimited(!!result.quota?.isLimited);
 
-        if (isPlaying) {
-            if (isPaused) {
-                resume();
-            } else {
-                pause();
-            }
+        if (result.type === "DIRECT_ANSWER") {
+          setMatch(result.match as QuestionItem);
+          setSuggestions((result.suggestions || []).slice(0, 3));
         } else {
-            const answerText = getAnswer(match, age);
-            // Combine answer and activity with a natural pause
-            const textToRead = `${answerText}. Petite activité : ${match.activity.prompt}`;
-            speak(textToRead);
+          setMatch(null);
+          setSuggestions((result.suggestions || []).slice(0, 3));
         }
-    };
+      } catch (err: unknown) {
+        console.error("Result error:", err);
+        const msg =
+          err instanceof Error ? err.message : typeof err === "string" ? err : JSON.stringify(err);
 
-    const handleSuggestionClick = (text: string) => {
-        // Redirect to result page with new question
-        const params = new URLSearchParams();
-        params.set('age', age.toString());
-        params.set('q', text);
-        router.push(`/result?${params.toString()}`);
-    };
-
-    if (loading) {
-        return (
-            <div className="card fade-in">
-                <p>Je cherche...</p>
-            </div>
+        setError(
+          process.env.NODE_ENV !== "production"
+            ? `Erreur (dev): ${msg}`
+            : "Oups ! J'ai eu un petit problème pour chercher ta réponse. Peux-tu réessayer ?"
         );
-    }
+      } finally {
+        setLoading(false);
+      }
+    };
 
-    return (
-        <div className={styles.wrapper}>
-            <header className={styles.header}>
-                <Link href="/" style={{ textDecoration: 'none' }}>
-                    <h1 className={styles.logo}>Explique-moi 🌟</h1>
-                </Link>
-                <Link
-                    href="/premium"
-                    className={styles.premiumLink}
-                    onClick={() => trackPremiumClick({ source: 'header' })}
-                >
-                    Passer Premium 👑
-                </Link>
-            </header>
+    fetchQuestion();
+  }, [qParam, parsedAge]);
 
-            {match ? (
-                <div className="card fade-in">
+  const activityText = match?.activity?.description || "";
+  const activityTitle = match?.activity?.title || "Petite activité :";
 
+  const answerText = match ? getAnswer(match, age) : "";
+  const speakText = match
+    ? `${match.question}. ${answerText}. Petite activité : ${activityTitle}. ${activityText}`
+    : "";
 
-                    {/* Category Badge + Image Area */}
-                    <div style={{
-                        display: 'flex',
-                        flexDirection: 'column',
-                        alignItems: 'center',
-                        marginBottom: '15px'
-                    }}>
-                        <div style={{ marginBottom: '10px' }}>
-                            <Image
-                                src={categoryImages[match.category] || categoryImages.nature}
-                                alt={`Illustration catégorie ${match.category}`}
-                                width={140}
-                                height={140}
-                                style={{
-                                    objectFit: 'contain',
-                                    width: match.category === 'emotions' ? '100px' : '140px'
-                                }}
-                            />
-                        </div>
+  return (
+    <div className={styles.resultCardWrapper}>
+      {loading && <p className={styles.messageText}>Je cherche...</p>}
 
-                        <div style={{
-                            display: 'inline-block',
-                            background: '#e0f7fa',
-                            color: '#006064',
-                            padding: '4px 8px',
-                            borderRadius: '12px',
-                            fontSize: '0.8rem',
-                            fontWeight: 'bold'
-                        }}>
-                            {({
-                                nature: "Nature 🌿",
-                                animaux: "Animaux 🐾",
-                                corps: "Le Corps 🦴",
-                                emotions: "Émotions 💖",
-                                univers: "L'Univers 🚀",
-                                societe: "Société 🤝",
-                                diverse: "Divers ✨"
-                            } as any)[match.category] || "Découverte 💡"}
-                        </div>
-                    </div>
-
-                    <p style={{ fontSize: '1.2rem', marginBottom: '5px', fontWeight: 'bold', color: 'var(--primary-color)' }}>
-                        Ta question : {formatQuestion(qParam || '')}
-                    </p>
-                    <p style={{ fontSize: '0.85rem', color: '#888', fontStyle: 'italic', marginBottom: '15px' }}>
-                        C’était la question du jour.
-                    </p>
-
-                    <div style={{ marginBottom: '20px', display: 'flex', gap: '5px', alignItems: 'center', justifyContent: 'center', flexWrap: 'wrap' }}>
-                        <span style={{ fontSize: '0.9rem', color: '#666' }}>Âge :</span>
-                        {([5, 6, 7, 8] as Age[]).map((a) => (
-                            <button
-                                key={a}
-                                onClick={() => {
-                                    const params = new URLSearchParams();
-                                    params.set('age', a.toString());
-                                    params.set('q', qParam || '');
-                                    router.push(`/result?${params.toString()}`);
-                                }}
-                                className="btn"
-                                style={{
-                                    padding: '5px 12px',
-                                    fontSize: '0.9rem',
-                                    background: age === a ? 'var(--primary-color)' : '#eee',
-                                    color: age === a ? 'white' : '#333',
-                                    minWidth: 'auto'
-                                }}
-                            >
-                                {a} ans
-                            </button>
-                        ))}
-                    </div>
-
-                    {/* Audio Player Control */}
-                    {isSupported && match && (
-                        <div style={{ margin: '10px 0', textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
-                            <div style={{ display: 'flex', gap: '10px' }}>
-                                <button
-                                    onClick={handleSpeak}
-                                    className="btn"
-                                    style={{
-                                        background: isPlaying && !isPaused ? '#e0f7fa' : '#fff',
-                                        border: '2px solid var(--primary-color)',
-                                        color: 'var(--primary-color)',
-                                        display: 'inline-flex',
-                                        alignItems: 'center',
-                                        gap: '8px',
-                                        padding: '8px 16px'
-                                    }}
-                                    aria-label={isPlaying && !isPaused ? "Mettre en pause la lecture" : "Lire la réponse à haute voix"}
-                                >
-                                    <span style={{ fontSize: '1.2rem' }}>
-                                        {isPlaying && !isPaused ? '⏸️' : (isPaused ? '▶️' : '🔊')}
-                                    </span>
-                                    {isPlaying && !isPaused ? 'Pause' : (isPaused ? 'Reprendre' : 'Écouter')}
-                                </button>
-
-                                {isPlaying && (
-                                    <button
-                                        onClick={cancel}
-                                        className="btn"
-                                        style={{
-                                            background: '#fff',
-                                            border: '2px solid #ef5350',
-                                            color: '#ef5350',
-                                            padding: '8px 12px',
-                                            display: 'flex',
-                                            alignItems: 'center',
-                                            justifyContent: 'center'
-                                        }}
-                                        aria-label="Arrêter la lecture"
-                                    >
-                                        <span style={{ fontSize: '1.2rem' }}>⏹</span>
-                                    </button>
-                                )}
-                            </div>
-                            <p style={{ fontSize: '0.75rem', color: '#888', marginTop: '5px' }}>
-                                Lecture audio, à utiliser avec un adulte 🎧
-                            </p>
-                        </div>
-                    )}
-
-                    <h2>Voici l'explication :</h2>
-                    <p className={styles.explanation}>
-                        {getAnswer(match, age)}
-                    </p>
-
-                    <div className={styles.activity}>
-                        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', marginBottom: '10px' }}>
-                            <h3 style={{ margin: 0 }}>Petite activité :</h3>
-                            <span style={{
-                                fontSize: '0.85rem',
-                                padding: '4px 8px',
-                                borderRadius: '12px',
-                                background: '#fff9c4',
-                                color: '#fbc02d',
-                                border: '1px solid #fbc02d',
-                                fontWeight: 'bold',
-                                display: 'inline-block'
-                            }}>
-                                {({
-                                    observation: "Observation 👀",
-                                    discussion: "Discussion 💬",
-                                    dessin: "Dessin 🎨",
-                                    'mini-defi': "Défi 🎯",
-                                    experience: "Expérience 🔬"
-                                } as any)[match.activity.type] || "Activité ✨"}
-                            </span>
-                        </div>
-                        <p>{match.activity.prompt}</p>
-                    </div>
-
-                    <p style={{ textAlign: 'center', marginTop: '30px', marginBottom: '5px', color: '#666' }}>Tu veux continuer ? 🙂</p>
-                    <Link href="/" className="btn" style={{ background: '#eee', width: '100%', textAlign: 'center', display: 'block', textDecoration: 'none' }}>
-                        Poser une autre question
-                    </Link>
-                    <div style={{ textAlign: 'center', marginTop: '10px' }}>
-                        <Link href="/" style={{ color: '#666', fontSize: '0.9rem', textDecoration: 'underline' }}>
-                            Retour à l'accueil
-                        </Link>
-                    </div>
-                </div>
-            ) : (
-                <div className="card fade-in">
-                    <h2>Mince ! 🤔</h2>
-                    <p>Je n’ai pas trouvé exactement cette question ✨ Essaie d’autres mots.</p>
-
-                    <div style={{ marginTop: '20px' }}>
-                        <p style={{ marginBottom: '10px', fontSize: '0.9rem', color: 'var(--text-muted)' }}>Essaie celles-ci :</p>
-                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
-                            {suggestions.map((s) => (
-                                <button
-                                    key={s.id}
-                                    className="btn"
-                                    style={{ fontSize: '0.9rem', padding: '8px 16px', background: 'var(--background-color)' }}
-                                    onClick={() => handleSuggestionClick(s.question)}
-                                >
-                                    {s.question}
-                                </button>
-                            ))}
-                        </div>
-                    </div>
-
-                    <Link href="/" className="btn btn-primary" style={{ marginTop: '20px', width: '100%', display: "block", textAlign: "center", textDecoration: "none" }}>
-                        Réessayer
-                    </Link>
-                </div>
-            )}
+      {!loading && error && (
+        <div className={styles.errorBlock}>
+          <h2 className={styles.messageTitle}>⚠️ Petit souci</h2>
+          <p className={styles.messageText}>{error}</p>
+          <div style={{ textAlign: "center", marginTop: "1rem" }}>
+            <button onClick={() => router.push("/")} className="btn btn-primary">
+              Retour
+            </button>
+          </div>
         </div>
-    );
+      )}
+
+      {!loading && !error && mode !== "DIRECT_ANSWER" && mode !== null && (
+        <div className={styles.nonDirectBlock}>
+          <h2 className={styles.messageTitle}>
+            {mode === "AMBIGUITY"
+              ? "J’hésite entre plusieurs questions proches."
+              : "Je n’ai pas trouvé exactement la bonne réponse, mais tu peux essayer l’une de ces questions."}
+          </h2>
+
+          <p className={styles.messageText}>
+            Choisis la question qui t&apos;intéresse le plus pour découvrir son explication :
+          </p>
+
+          <div className={styles.nonDirectList}>
+            {groupedSuggestions.map((group) => (
+              <div key={group.category} className={styles.nonDirectGroup}>
+                <div className={styles.nonDirectGroupTitle}>
+                  {group.meta.emoji} {group.meta.label}
+                </div>
+
+                {group.suggestions.map((s) => (
+                  <button
+                    key={s.id}
+                    className={styles.nonDirectButton}
+                    onClick={() =>
+                      router.push(`/result?q=${encodeURIComponent(s.question)}&age=${age}`)
+                    }
+                  >
+                    <span className={styles.nonDirectButtonText}>{s.question}</span>
+                    <span className={styles.nonDirectButtonIcon}>➔</span>
+                  </button>
+                ))}
+              </div>
+            ))}
+          </div>
+
+          <div className={styles.nonDirectActions}>
+            <button onClick={() => router.push("/")} className={styles.bigCta}>
+              Poser une autre question
+            </button>
+          </div>
+        </div>
+      )}
+
+      {!loading && !error && mode === "DIRECT_ANSWER" && match && (
+        <div className={styles.directAnswerContainer}>
+          
+          {/* Header Area */}
+          <div className={styles.resultHeader}>
+            <div className={styles.categoryPill}>
+              {getCategoryMeta(match.category).emoji} {getCategoryMeta(match.category).label}
+            </div>
+            <div className={styles.questionLine}>
+              <span className={styles.questionPrefix}>Ta question :</span>{" "}
+              <h2 className={styles.questionValue}>« {qParam} »</h2>
+            </div>
+            {isLimited && (
+              <div className={styles.quotaIndicator}>
+                <span>💡</span> C’est ta dernière découverte gratuite du jour ! Voici ton explication offerte avec plaisir. Pour continuer à explorer sans limite en famille, vous pouvez découvrir notre Version Premium.
+              </div>
+            )}
+          </div>
+
+          {/* Age Selector Section */}
+          <div className={styles.ageSelectorSection}>
+            <p className={styles.ageSelectorMicrocopy}>Choisis l’âge pour adapter l’explication :</p>
+            <div className={styles.agePills}>
+              {([5, 6, 7, 8] as Age[]).map((a) => (
+                <button
+                  key={a}
+                  type="button"
+                  className={`${styles.agePill} ${age === a ? styles.agePillActive : ""}`}
+                  onClick={() => setAge(a)}
+                >
+                  {a} ans
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {/* Core Content Grid */}
+          <div className={styles.gridContainer}>
+            
+            {/* Left Column (Primary Child Content) */}
+            <div className={styles.mainColumn}>
+              
+              {/* Answer Card */}
+              <div className={styles.answerCard}>
+                <div className={styles.answerCardTop}>
+                  <span className={styles.answerLabel}>Belle question ✨</span>
+                </div>
+
+                {bridgeMessage && (
+                  <p className={styles.bridgeMessage}>
+                    {bridgeMessage}
+                  </p>
+                )}
+
+                <p className={styles.answerText}>{answerText}</p>
+
+                {/* Speak TTS component */}
+                <SpeakButton text={speakText} />
+              </div>
+
+              {/* Activity Card */}
+              {match.activity && (activityTitle || activityText) && (
+                <div className={styles.activityBox}>
+                  <div className={styles.activityHeader}>
+                    <span className={styles.activityIcon}>🧩</span>
+                    <h3 className={styles.activityBoxTitle}>Petite activité</h3>
+                  </div>
+                  
+                  {activityTitle && <h4 className={styles.activityItemTitle}>{activityTitle}</h4>}
+                  {activityText && <p className={styles.activityText}>{activityText}</p>}
+                </div>
+              )}
+            </div>
+
+            {/* Right Column (Secondary & Parent Content) */}
+            <div className={styles.sideColumn}>
+              
+              {/* Discrete Parent Notice */}
+              <div className={styles.parentNoticeCard}>
+                <h4 className={styles.parentNoticeTitle}>👨‍👩‍👧‍👦 Coin des Parents</h4>
+                <p className={styles.parentNoticeText}>
+                  Cette réponse est adaptée à l’âge sélectionné et formulée pour rester simple, claire et rassurante.
+                </p>
+              </div>
+
+              {/* Discrete Premium CTA Block */}
+              <div className={styles.premiumTeaserCard}>
+                <h4 className={styles.premiumTeaserTitle}>👑 Version Premium</h4>
+                <p className={styles.premiumTeaserIntro}>
+                  Avec Premium, continuez à explorer sans limite :
+                </p>
+                <ul className={styles.premiumTeaserFeatures}>
+                  <li>✨ Questions illimitées</li>
+                  <li>🗺️ Missions thématiques</li>
+                  <li>🎨 Activités simples</li>
+                </ul>
+                <div className={styles.premiumTeaserPrice}>
+                  <span>3,99 €/mois</span> ou <span>30 €/an</span>
+                </div>
+                <Link href="/premium" className={styles.premiumTeaserCta}>
+                  Découvrir Premium
+                </Link>
+              </div>
+
+              {/* Suggestions Section */}
+              {suggestions.length > 0 && (
+                <div className={styles.suggestionsBlock}>
+                  <h4 className={styles.suggestionsTitle}>{getSuggestionTitle(mode)}</h4>
+                  <div className={styles.suggestionsList}>
+                    {suggestions.slice(0, 3).map((s) => {
+                      const meta = getCategoryMeta(s.category || "");
+                      return (
+                        <button
+                          key={s.id}
+                          onClick={() =>
+                            router.push(`/result?q=${encodeURIComponent(s.question)}&age=${age}`)
+                          }
+                          className={styles.suggestionButton}
+                        >
+                          <div className={styles.suggestionCategory}>
+                            {meta.emoji} {meta.label}
+                          </div>
+                          <div className={styles.suggestionQuestion}>
+                            {s.question}
+                          </div>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+
+            </div>
+
+          </div>
+
+          {/* Bottom Actions */}
+          <div className={styles.bottomActionsArea}>
+            <p className={styles.continueText}>Tu veux continuer ? 🙂</p>
+            <div className={styles.actionsBlock}>
+              <button onClick={() => router.push("/")} className={styles.bigCta}>
+                Poser une autre question
+              </button>
+
+              <button
+                className={styles.copyBtn}
+                onClick={async () => {
+                  try {
+                    await navigator.clipboard.writeText(
+                      `${match?.question}\n\n${answerText}\n\nPetite activité :\n${
+                        activityTitle ? activityTitle + "\n" : ""
+                      }${activityText}`
+                    );
+                    setCopied(true);
+                    setTimeout(() => setCopied(false), 1500);
+                  } catch (e) {
+                    console.error("Copy failed", e);
+                  }
+                }}
+              >
+                📋 Copier la réponse
+              </button>
+
+              <button onClick={() => router.push("/")} className={styles.backLink}>
+                Retour à l&apos;accueil
+              </button>
+            </div>
+            {copied && <div className={styles.copyFeedback}>Copié avec succès ! ✅</div>}
+          </div>
+
+        </div>
+      )}
+    </div>
+  );
 }
 
 export default function ResultPage() {
-    return (
-        <Suspense fallback={<div>Chargement...</div>}>
-            <ResultContent />
+  return (
+    <div className={styles.wrapper}>
+      <header className={styles.header}>
+        <Link href="/" className={styles.logo}>
+          Explique-moi 🌟
+        </Link>
+        <div style={{ display: 'flex', gap: '16px', alignItems: 'center' }}>
+          <Link
+            href="/parent"
+            style={{
+              fontSize: '0.95rem',
+              color: 'var(--text-muted)',
+              fontWeight: '700',
+              textDecoration: 'none',
+              transition: 'var(--transition-fast)',
+              cursor: 'pointer'
+            }}
+            onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--primary-color)' }}
+            onMouseLeave={(e) => { e.currentTarget.style.color = 'var(--text-muted)' }}
+          >
+            👨‍👩‍👧‍👦 Espace parent
+          </Link>
+          <Link href="/premium" className={styles.premiumLink}>
+            Passer Premium 👑
+          </Link>
+        </div>
+      </header>
+
+      <main className={styles.resultContainer}>
+        <Suspense fallback={<p className={styles.messageText}>Chargement...</p>}>
+          <ResultContent />
         </Suspense>
-    );
+      </main>
+    </div>
+  );
 }

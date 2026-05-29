@@ -20,46 +20,48 @@
 }
 
 .logo {
-    font-size: 1.5rem;
+    font-size: 2.2rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
     color: var(--primary-color);
+    margin: 0;
 }
 
+
 .premiumLink {
-    font-size: 0.9rem;
-    color: #4A5568; /* Dark neutral text */
-    font-weight: 600;
-    background: #FFFFFF; /* White base */
-    padding: 8px 20px;
-    border-radius: 9999px; /* Full pill */
-    border: 2px solid #F0D7A8; /* Soft pastel gold */
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-size: 0.95rem;
+    color: var(--text-main);
+    font-weight: 700;
+    background: var(--premium-gold-light);
+    padding: 8px 16px;
+    border-radius: var(--radius-xl);
+    border: 2px solid var(--premium-gold);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-normal);
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    text-decoration: none; /* Ensure no underline */
+    text-decoration: none;
 }
 
 .premiumLink:hover {
-    border-color: #D4AF37; /* Richer gold on hover */
-    background: #FFFCF5; /* Very subtle warm tint */
     transform: translateY(-2px);
-    box-shadow: 0 6px 15px rgba(212, 175, 55, 0.15); /* Soft gold shadow */
+    box-shadow: var(--shadow-md);
+    border-color: var(--premium-gold);
+    background: #FFFDF0;
 }
 
 .premiumLink:active {
-    transform: translateY(1px);
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    transform: translateY(0);
 }
 
 .hero {
     text-align: center;
     margin-bottom: 0;
-    /* Overlap handling */
-    padding: 2rem 1.5rem 6rem;
-    /* Extra bottom padding for overlap space */
-    background: radial-gradient(circle at 50% 50%, rgba(255, 241, 118, 0.15) 0%, rgba(255, 255, 255, 0) 70%);
-    /* Subtle glow behind hero */
+    padding: 2rem 1.5rem 3rem;
+    /* Compact padding! */
+    background: transparent;
+    /* Rely on body background instead of heavy gradient */
 }
 
 .twoColumnHero {
@@ -96,16 +98,16 @@
 
 .cardAction {
     background: white;
-    border-radius: 24px;
+    border-radius: var(--radius-lg);
     padding: 2.5rem;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.05);
+    box-shadow: var(--shadow-lg);
     width: 100%;
     max-width: 550px;
     margin: -4rem auto 0;
     /* The Overlap! */
     position: relative;
     z-index: 10;
-    border: 1px solid rgba(0, 0, 0, 0.02);
+    border: 1px solid var(--border);
 }
 
 @media (min-width: 768px) {
@@ -236,9 +238,22 @@
 }
 
 .ages button {
-    background: #eee;
     flex: 1;
-    color: #555;
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    font-size: 1.1rem;
+    border: 2px solid var(--border);
+    background: var(--card);
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.ages button:hover {
+    background: var(--bg);
+    border-color: var(--primary-color);
+    color: var(--primary-color);
 }
 
 .activeAge {
@@ -249,24 +264,52 @@
 
 .textarea {
     width: 100%;
-    padding: 15px;
-    border-radius: 15px;
-    border: 2px solid #eee;
+    padding: 16px;
+    border-radius: var(--radius-md);
+    font-size: 1.1rem;
+    margin-bottom: 16px;
+    background: #f9fafb;
+    border: 2px solid var(--border);
     font-family: inherit;
-    font-size: 1rem;
-    margin-bottom: 1.5rem;
     resize: none;
+    transition: var(--transition-fast);
+    box-sizing: border-box;
 }
 
 .textarea:focus {
     outline: none;
     border-color: var(--primary-color);
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
 }
 
 .submitBtn {
     width: 100%;
-    padding: 15px;
+    background: var(--primary-color);
+    color: #fff;
+    border-radius: var(--radius-md);
+    padding: 15px 24px;
+    font-weight: 800;
     font-size: 1.2rem;
+    border: none;
+    cursor: pointer;
+    transition: var(--transition-fast);
+    box-shadow: 0 4px 14px rgba(59, 130, 246, 0.2);
+}
+
+.submitBtn:hover:not(:disabled) {
+    background: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.35);
+}
+
+.submitBtn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.submitBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
 }
 
 .explanation {

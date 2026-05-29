@@ -1,0 +1,5 @@
+-- Migration to add cancellation fields to subscriptions table
+alter table public.subscriptions
+add column if not exists cancel_at_period_end boolean default false,
+add column if not exists cancel_at timestamptz,
+add column if not exists canceled_at timestamptz;

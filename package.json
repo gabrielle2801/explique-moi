@@ -4,15 +4,27 @@
     "private": true,
     "scripts": {
         "dev": "next dev",
+        "prebuild": "npm run rebuild:questions && npx tsx scripts/verify_index_alignment.ts",
         "build": "next build",
         "start": "next start",
+        "generate:questions": "npx tsx scripts/generate_questions.ts",
+        "rebuild:questions": "npx tsx scripts/rebuild_index.ts && npx tsx scripts/rebuild_imports.ts",
+        "validate:questions": "npx tsx scripts/validate_questions.ts",
+        "validate:datasets": "npx tsx scripts/validate_datasets.ts",
+        "audit:chunks": "npx tsx scripts/audit/auditChunks.ts --dir src/data/questions/chunks --mode structure",
+        "audit:chunks:quality": "npx tsx scripts/audit/auditChunks.ts --dir src/data/questions/chunks --mode quality",
+        "benchmark": "npx tsx src/lib/engine/benchmark.ts",
         "lint": "next lint"
     },
     "dependencies": {
+        "@supabase/ssr": "^0.10.3",
+        "@supabase/supabase-js": "^2.106.1",
+        "@vercel/kv": "^3.0.0",
         "next": "14.2.0",
         "posthog-js": "^1.324.1",
         "react": "^18",
-        "react-dom": "^18"
+        "react-dom": "^18",
+        "stripe": "^22.1.1"
     },
     "devDependencies": {
         "@types/node": "^25.0.8",
@@ -20,6 +32,7 @@
         "@types/react-dom": "^19.2.3",
         "eslint": "^8",
         "eslint-config-next": "14.2.0",
-        "typescript": "^5.9.3"
+        "typescript": "^5.9.3",
+        "vitest": "^4.0.18"
     }
 }
